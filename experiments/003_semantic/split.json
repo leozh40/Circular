@@ -1,0 +1,118 @@
+{
+  "source_sha256": "4a3292d1abb7503afecb63a4b325aa0b2f4b965bc0a32ac2233a52564e185bd7",
+  "source_rows": 33679,
+  "ineligible_rows": 686,
+  "rules": {
+    "buckets": "Original input hash. Bucket 0 reserved, bucket 1 development, buckets 2\u20134 train candidates.",
+    "paper_ids": "DOIs after removing chunk suffixes. Train rows disjoint from all original buckets 0 and 1 paper IDs. Dev edges disjoint from bucket 0 paper IDs across all rows for each normalized input/output pair.",
+    "families": "Unicode compatibility normalization and case folding, alphanumeric tokens in original order, limited plural handling, and final waste/residue equivalence after a qualifier. Train excludes all original buckets 0 and 1 families; dev excludes bucket 0 families.",
+    "limitations": "Lexical groups can miss aliases and can conflate different materials. DOI isolation is limited to parsed DOI references. Counts are in-domain and contain no reserved labels."
+  },
+  "stages": {
+    "test_reserved": {
+      "rows": 7262,
+      "edges": 7262,
+      "inputs": 709,
+      "families": 707,
+      "paper_ids": 1799
+    },
+    "train_candidates": {
+      "rows": 19430,
+      "edges": 19429,
+      "inputs": 2058,
+      "families": 2034,
+      "paper_ids": 3340
+    },
+    "train_after_paper_purge": {
+      "rows": 5498,
+      "edges": 5498,
+      "inputs": 991,
+      "families": 979,
+      "paper_ids": 1478
+    },
+    "train_final": {
+      "rows": 5254,
+      "edges": 5254,
+      "inputs": 974,
+      "families": 962,
+      "paper_ids": 1441
+    },
+    "dev_original": {
+      "rows": 6301,
+      "edges": 6301,
+      "inputs": 700,
+      "families": 696,
+      "paper_ids": 1469
+    },
+    "dev_after_paper_purge": {
+      "rows": 2397,
+      "edges": 2397,
+      "inputs": 432,
+      "families": 428,
+      "paper_ids": 830
+    },
+    "dev_final": {
+      "rows": 2387,
+      "edges": 2387,
+      "inputs": 430,
+      "families": 426,
+      "paper_ids": 825
+    }
+  },
+  "attrition": {
+    "train_paper_purge": {
+      "rows": 13932,
+      "edges": 13931,
+      "inputs": 1067,
+      "families": 1055
+    },
+    "train_family_purge": {
+      "rows": 244,
+      "edges": 244,
+      "inputs": 17,
+      "families": 17
+    },
+    "dev_paper_purge": {
+      "rows": 3904,
+      "edges": 3904,
+      "inputs": 268,
+      "families": 268
+    },
+    "dev_family_purge": {
+      "rows": 10,
+      "edges": 10,
+      "inputs": 2,
+      "families": 2
+    }
+  },
+  "overlap_before": {
+    "train_dev": {
+      "paper_ids": 0,
+      "families": 7
+    },
+    "train_test": {
+      "paper_ids": 0,
+      "families": 10
+    },
+    "dev_test": {
+      "paper_ids": 598,
+      "families": 5
+    }
+  },
+  "overlap_after": {
+    "train_dev": {
+      "paper_ids": 0,
+      "families": 0
+    },
+    "train_test": {
+      "paper_ids": 0,
+      "families": 0
+    },
+    "dev_test": {
+      "paper_ids": 0,
+      "families": 0
+    }
+  },
+  "candidate_outputs": 1869,
+  "dev_inputs_with_candidate": 356
+}

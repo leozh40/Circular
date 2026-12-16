@@ -1,0 +1,108 @@
+# Circular
+
+**Experiment 003** — Frequency still leads on 430 development queries. Ridge regression with Apple or MiniLM sentence embeddings found 25 hits apiece that frequency missed. The Apple models ranked collagen first for fish bone. The next question is whether the suggestions describe products that someone could actually use.
+
+[Experiment 003 report](experiments/003_semantic/README.md) · [Network maths](docs/FIRST_NETWORK.md) · [Roadmap](docs/ROADMAP.md)
+
+## Reproduce experiment 003
+
+Clone the private repository using the URL under **Code** on GitHub, then open a terminal in the project root. Create a Python 3.14 virtual environment and install [the dependencies](requirements.txt).
+
+```sh
+python3.14 -m venv .venv
+source .venv/bin/activate
+python3.14 -m pip install -r requirements.txt
+```
+
+Follow the [data instructions](data/README.md) to obtain the research input. Run the commands below from the project root. They regenerate the reported experiments and replace local outputs with the same name. Training data, checkpoints and per-query predictions are excluded from Git.
+
+```sh
+python3.14 -m unittest discover -s tests
+python3.14 -m scripts.split003 data/w2r.json
+python3.14 -m scripts.compare003 data/w2r.json --baseline-only
+python3.14 -m scripts.transformer003
+python3.14 -m scripts.sample003 data/w2r.json
+```
+
+The split command prints the audit. Compare it with [split.json](experiments/003_semantic/split.json). The last command recreates the private training sample in row order. Match its IDs to the [two AI reviews](experiments/003_semantic/label_review.json).
+
+### Frozen Apple features
+
+On macOS with Swift and the English NaturalLanguage sentence embedding installed, use these two commands. The revision and OS can affect results.
+
+```sh
+python3.14 -m scripts.apple003
+python3.14 -m scripts.compare003 data/w2r.json --embeddings data/003_apple.npz --metrics experiments/003_semantic/apple.json --predictions data/003_apple_predictions.json
+```
+
+### Frozen MiniLM features
+
+The [MiniLM run](experiments/003_semantic/minilm.json) used transformers 5.4.0 and the [official pinned model directory](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41). Download the six checkpoint files into `data/003_encoder`, then encode and compare. The loader checks the weights digest before loading and runs offline.
+
+```sh
+python3.14 -m pip install transformers==5.4.0
+mkdir -p data/003_encoder
+for file in model.safetensors config.json tokenizer.json tokenizer_config.json special_tokens_map.json vocab.txt
+do
+  curl --fail --location --output "data/003_encoder/$file" \
+    "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/$file" || break
+done
+python3.14 -m scripts.encode003
+python3.14 -m scripts.compare003 data/w2r.json --embeddings data/003_embeddings.npz --metrics experiments/003_semantic/minilm.json --predictions data/003_minilm_predictions.json
+```
+
+## Experiment 002
+
+**Earlier result** — On 700 development names, the five most frequent outputs achieved a 25.86% hit rate. The character-based neural model averaged 17.54% across five runs. The model predicts labels from research papers. It cannot confirm a local exchange.
+
+[Read the experiment](experiments/002_neural/README.md) · [Learn the maths](docs/FIRST_NETWORK.md) · [View the roadmap](docs/ROADMAP.md)
+
+## Run the first network
+
+Use the same Python environment and [research input](data/README.md). Run these commands from the project root. Training overwrites the local experiment outputs. If you already have the checkpoint, you can run prediction directly.
+
+```sh
+python3.14 -m unittest discover -s tests -v
+python3.14 scripts/train.py data/w2r.json
+python3.14 scripts/diagnose.py
+python3.14 scripts/predict.py "wood waste"
+```
+
+The first saved checkpoint uses seed 17. The coverage percentage measures the fraction of distinct nonblank character fragments recognised. It is **not a confidence score**. Unsupported text triggers an abstention. The example above has complete feature coverage and zero exact hits.
+
+## London pilot
+
+Start with a question a workshop can answer. Could it use a batch of untreated solid hardwood offcuts for a job it already does, at a lower total cost than its current option? Start around Blackhorse Lane in Walthamstow. Secure a repeat requirement before asking joiners to sort any wood.
+
+**First field milestone** — One producer and one independent recipient confirm the same batch, its intended use, timing, costs and lawful route. Each should be at least as well off as before, with a positive combined saving. Track a completed collection and a repeat separately.
+
+**First technical milestone** — Predict a documented material relationship for an unseen input better than the strongest simple baseline. [The first experiment and its code](experiments/001_baseline/README.md) are available. No local match or partnership has been established. The first neural model fell short of the benchmark.
+
+## Reproduce experiment 001
+
+Use Node and Python 3. The [data instructions](data/README.md) explain how to restore the excluded research snapshot. From the project root run
+
+```sh
+node scripts/audit.mjs data/w2r.json
+python3 tests/replay.py
+```
+
+[Experiment notes](experiments/001_baseline/README.md) · [Roadmap](docs/ROADMAP.md)
+
+## Start a new experiment
+
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/004-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main` for review.
+
+## Project documents
+
+- [Project vision](docs/PROJECT_VISION.md)
+- [Competitive position](docs/COMPETITOR_ANALYSIS.md)
+- [Research review](docs/RESEARCH.md)
+- [Data sources and permissions](docs/DATA_SOURCES.md)
+- [Data dictionary](docs/DATA_DICTIONARY.md)
+- [Model experiments](docs/MODEL_EXPERIMENTS.md)
+- [Architecture and repository](docs/ARCHITECTURE.md)
+- [Outreach](docs/OUTREACH.md)
+- [Roadmap](docs/ROADMAP.md)
+- [Decisions](docs/DECISIONS.md)
+- [Backlog](docs/BACKLOG.md)

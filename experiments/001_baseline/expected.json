@@ -1,0 +1,24 @@
+{
+  "rows": 33679,
+  "wastes": 3518,
+  "outputs": 4471,
+  "noReference": 686,
+  "noProcess": 7,
+  "exactWoodScraps": 6,
+  "withReferences": 32993,
+  "trainRows": 5498,
+  "trainInputs": 991,
+  "devRows": 6301,
+  "devInputs": 700,
+  "possible": 606,
+  "metrics": {
+    "popular": [
+      181,
+      0.05366585956403933
+    ],
+    "neighbours": [
+      87,
+      0.02271850953912771
+    ]
+  }
+}

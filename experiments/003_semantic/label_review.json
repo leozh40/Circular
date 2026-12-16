@@ -1,0 +1,534 @@
+{
+  "source": "scripts/sample003.py",
+  "sample_seed": 17,
+  "sample_size": 100,
+  "strata": [
+    {
+      "id_range": "003-001 to 003-050",
+      "output_training_inputs": "one",
+      "population_pairs": 833,
+      "sampled_pairs": 50
+    },
+    {
+      "id_range": "003-051 to 003-100",
+      "output_training_inputs": "multiple",
+      "population_pairs": 4421,
+      "sampled_pairs": 50
+    }
+  ],
+  "evaluation": "Independent AI screening of output names with input and short process excerpt. No paper verification, human judgement, or label filtering in model evaluation.",
+  "labels": {
+    "P": "named material, product, substance, component or energy carrier",
+    "B": "broad class or vague endpoint",
+    "X": "property, process, performance, disposal or other non-resource",
+    "U": "unclear label"
+  },
+  "reviewers": [
+    "gpt-6.1-terra",
+    "gpt-6.2-sol"
+  ],
+  "agreement": 88,
+  "both_nonresource": 13,
+  "rows": [
+    {
+      "id": "003-001",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-002",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-003",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-004",
+      "terra": "B",
+      "sol": "P"
+    },
+    {
+      "id": "003-005",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-006",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-007",
+      "terra": "U",
+      "sol": "P"
+    },
+    {
+      "id": "003-008",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-009",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-010",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-011",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-012",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-013",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-014",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-015",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-016",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-017",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-018",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-019",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-020",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-021",
+      "terra": "B",
+      "sol": "P"
+    },
+    {
+      "id": "003-022",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-023",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-024",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-025",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-026",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-027",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-028",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-029",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-030",
+      "terra": "P",
+      "sol": "U"
+    },
+    {
+      "id": "003-031",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-032",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-033",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-034",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-035",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-036",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-037",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-038",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-039",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-040",
+      "terra": "P",
+      "sol": "B"
+    },
+    {
+      "id": "003-041",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-042",
+      "terra": "B",
+      "sol": "P"
+    },
+    {
+      "id": "003-043",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-044",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-045",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-046",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-047",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-048",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-049",
+      "terra": "B",
+      "sol": "P"
+    },
+    {
+      "id": "003-050",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-051",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-052",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-053",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-054",
+      "terra": "B",
+      "sol": "P"
+    },
+    {
+      "id": "003-055",
+      "terra": "U",
+      "sol": "U"
+    },
+    {
+      "id": "003-056",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-057",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-058",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-059",
+      "terra": "B",
+      "sol": "P"
+    },
+    {
+      "id": "003-060",
+      "terra": "B",
+      "sol": "P"
+    },
+    {
+      "id": "003-061",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-062",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-063",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-064",
+      "terra": "B",
+      "sol": "U"
+    },
+    {
+      "id": "003-065",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-066",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-067",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-068",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-069",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-070",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-071",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-072",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-073",
+      "terra": "U",
+      "sol": "U"
+    },
+    {
+      "id": "003-074",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-075",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-076",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-077",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-078",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-079",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-080",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-081",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-082",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-083",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-084",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-085",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-086",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-087",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-088",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-089",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-090",
+      "terra": "B",
+      "sol": "B"
+    },
+    {
+      "id": "003-091",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-092",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-093",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-094",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-095",
+      "terra": "B",
+      "sol": "P"
+    },
+    {
+      "id": "003-096",
+      "terra": "X",
+      "sol": "X"
+    },
+    {
+      "id": "003-097",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-098",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-099",
+      "terra": "P",
+      "sol": "P"
+    },
+    {
+      "id": "003-100",
+      "terra": "P",
+      "sol": "P"
+    }
+  ]
+}

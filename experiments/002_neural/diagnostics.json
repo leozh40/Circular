@@ -1,0 +1,397 @@
+{
+  "development_queries": 700,
+  "neural_by_model": {
+    "linear": {
+      "17": {
+        "by_observed_label_count": {
+          "1_to_2": {
+            "hit_at_5": 0.04591836734693878,
+            "hits": 9
+          },
+          "3_or_more": {
+            "hit_at_5": 0.2222222222222222,
+            "hits": 112
+          }
+        },
+        "distinct_ranked_top_five_lists": 699,
+        "hit_at_5": 0.17285714285714285,
+        "hits": 121,
+        "paired_hit_at_5": {
+          "both_hit": 79,
+          "both_miss": 477,
+          "neural_only": 42,
+          "popularity_only": 102
+        },
+        "popularity_overlap": {
+          "mean_shared_outputs_per_query": 0.9628571428571429,
+          "queries_by_number_of_shared_outputs": {
+            "0": 267,
+            "1": 247,
+            "2": 136,
+            "3": 45,
+            "4": 5,
+            "5": 0
+          },
+          "queries_with_identical_ranked_list": 0
+        },
+        "prediction_slots_absent_from_training": 0,
+        "unique_predicted_outputs": 619,
+        "unique_predicted_outputs_absent_from_training": 0
+      },
+      "23": {
+        "by_observed_label_count": {
+          "1_to_2": {
+            "hit_at_5": 0.04591836734693878,
+            "hits": 9
+          },
+          "3_or_more": {
+            "hit_at_5": 0.2222222222222222,
+            "hits": 112
+          }
+        },
+        "distinct_ranked_top_five_lists": 698,
+        "hit_at_5": 0.17285714285714285,
+        "hits": 121,
+        "paired_hit_at_5": {
+          "both_hit": 80,
+          "both_miss": 478,
+          "neural_only": 41,
+          "popularity_only": 101
+        },
+        "popularity_overlap": {
+          "mean_shared_outputs_per_query": 0.9657142857142857,
+          "queries_by_number_of_shared_outputs": {
+            "0": 265,
+            "1": 247,
+            "2": 139,
+            "3": 45,
+            "4": 4,
+            "5": 0
+          },
+          "queries_with_identical_ranked_list": 0
+        },
+        "prediction_slots_absent_from_training": 0,
+        "unique_predicted_outputs": 626,
+        "unique_predicted_outputs_absent_from_training": 0
+      },
+      "41": {
+        "by_observed_label_count": {
+          "1_to_2": {
+            "hit_at_5": 0.04081632653061224,
+            "hits": 8
+          },
+          "3_or_more": {
+            "hit_at_5": 0.2222222222222222,
+            "hits": 112
+          }
+        },
+        "distinct_ranked_top_five_lists": 699,
+        "hit_at_5": 0.17142857142857143,
+        "hits": 120,
+        "paired_hit_at_5": {
+          "both_hit": 78,
+          "both_miss": 477,
+          "neural_only": 42,
+          "popularity_only": 103
+        },
+        "popularity_overlap": {
+          "mean_shared_outputs_per_query": 0.95,
+          "queries_by_number_of_shared_outputs": {
+            "0": 275,
+            "1": 240,
+            "2": 135,
+            "3": 45,
+            "4": 5,
+            "5": 0
+          },
+          "queries_with_identical_ranked_list": 0
+        },
+        "prediction_slots_absent_from_training": 0,
+        "unique_predicted_outputs": 631,
+        "unique_predicted_outputs_absent_from_training": 0
+      },
+      "53": {
+        "by_observed_label_count": {
+          "1_to_2": {
+            "hit_at_5": 0.04591836734693878,
+            "hits": 9
+          },
+          "3_or_more": {
+            "hit_at_5": 0.23015873015873015,
+            "hits": 116
+          }
+        },
+        "distinct_ranked_top_five_lists": 699,
+        "hit_at_5": 0.17857142857142858,
+        "hits": 125,
+        "paired_hit_at_5": {
+          "both_hit": 83,
+          "both_miss": 477,
+          "neural_only": 42,
+          "popularity_only": 98
+        },
+        "popularity_overlap": {
+          "mean_shared_outputs_per_query": 0.9642857142857143,
+          "queries_by_number_of_shared_outputs": {
+            "0": 261,
+            "1": 255,
+            "2": 137,
+            "3": 42,
+            "4": 5,
+            "5": 0
+          },
+          "queries_with_identical_ranked_list": 0
+        },
+        "prediction_slots_absent_from_training": 0,
+        "unique_predicted_outputs": 622,
+        "unique_predicted_outputs_absent_from_training": 0
+      },
+      "67": {
+        "by_observed_label_count": {
+          "1_to_2": {
+            "hit_at_5": 0.04081632653061224,
+            "hits": 8
+          },
+          "3_or_more": {
+            "hit_at_5": 0.2261904761904762,
+            "hits": 114
+          }
+        },
+        "distinct_ranked_top_five_lists": 700,
+        "hit_at_5": 0.1742857142857143,
+        "hits": 122,
+        "paired_hit_at_5": {
+          "both_hit": 79,
+          "both_miss": 476,
+          "neural_only": 43,
+          "popularity_only": 102
+        },
+        "popularity_overlap": {
+          "mean_shared_outputs_per_query": 0.9457142857142857,
+          "queries_by_number_of_shared_outputs": {
+            "0": 270,
+            "1": 250,
+            "2": 134,
+            "3": 40,
+            "4": 6,
+            "5": 0
+          },
+          "queries_with_identical_ranked_list": 0
+        },
+        "prediction_slots_absent_from_training": 0,
+        "unique_predicted_outputs": 627,
+        "unique_predicted_outputs_absent_from_training": 0
+      }
+    },
+    "mlp": {
+      "17": {
+        "by_observed_label_count": {
+          "1_to_2": {
+            "hit_at_5": 0.03571428571428571,
+            "hits": 7
+          },
+          "3_or_more": {
+            "hit_at_5": 0.21825396825396826,
+            "hits": 110
+          }
+        },
+        "distinct_ranked_top_five_lists": 700,
+        "hit_at_5": 0.16714285714285715,
+        "hits": 117,
+        "paired_hit_at_5": {
+          "both_hit": 69,
+          "both_miss": 471,
+          "neural_only": 48,
+          "popularity_only": 112
+        },
+        "popularity_overlap": {
+          "mean_shared_outputs_per_query": 0.6471428571428571,
+          "queries_by_number_of_shared_outputs": {
+            "0": 352,
+            "1": 251,
+            "2": 90,
+            "3": 6,
+            "4": 1,
+            "5": 0
+          },
+          "queries_with_identical_ranked_list": 0
+        },
+        "prediction_slots_absent_from_training": 0,
+        "unique_predicted_outputs": 627,
+        "unique_predicted_outputs_absent_from_training": 0
+      },
+      "23": {
+        "by_observed_label_count": {
+          "1_to_2": {
+            "hit_at_5": 0.03571428571428571,
+            "hits": 7
+          },
+          "3_or_more": {
+            "hit_at_5": 0.21428571428571427,
+            "hits": 108
+          }
+        },
+        "distinct_ranked_top_five_lists": 699,
+        "hit_at_5": 0.16428571428571428,
+        "hits": 115,
+        "paired_hit_at_5": {
+          "both_hit": 73,
+          "both_miss": 477,
+          "neural_only": 42,
+          "popularity_only": 108
+        },
+        "popularity_overlap": {
+          "mean_shared_outputs_per_query": 0.8542857142857143,
+          "queries_by_number_of_shared_outputs": {
+            "0": 308,
+            "1": 219,
+            "2": 141,
+            "3": 31,
+            "4": 1,
+            "5": 0
+          },
+          "queries_with_identical_ranked_list": 0
+        },
+        "prediction_slots_absent_from_training": 0,
+        "unique_predicted_outputs": 634,
+        "unique_predicted_outputs_absent_from_training": 0
+      },
+      "41": {
+        "by_observed_label_count": {
+          "1_to_2": {
+            "hit_at_5": 0.04081632653061224,
+            "hits": 8
+          },
+          "3_or_more": {
+            "hit_at_5": 0.25396825396825395,
+            "hits": 128
+          }
+        },
+        "distinct_ranked_top_five_lists": 700,
+        "hit_at_5": 0.19428571428571428,
+        "hits": 136,
+        "paired_hit_at_5": {
+          "both_hit": 87,
+          "both_miss": 470,
+          "neural_only": 49,
+          "popularity_only": 94
+        },
+        "popularity_overlap": {
+          "mean_shared_outputs_per_query": 0.9285714285714286,
+          "queries_by_number_of_shared_outputs": {
+            "0": 274,
+            "1": 245,
+            "2": 145,
+            "3": 29,
+            "4": 7,
+            "5": 0
+          },
+          "queries_with_identical_ranked_list": 0
+        },
+        "prediction_slots_absent_from_training": 0,
+        "unique_predicted_outputs": 607,
+        "unique_predicted_outputs_absent_from_training": 0
+      },
+      "53": {
+        "by_observed_label_count": {
+          "1_to_2": {
+            "hit_at_5": 0.04081632653061224,
+            "hits": 8
+          },
+          "3_or_more": {
+            "hit_at_5": 0.22023809523809523,
+            "hits": 111
+          }
+        },
+        "distinct_ranked_top_five_lists": 700,
+        "hit_at_5": 0.17,
+        "hits": 119,
+        "paired_hit_at_5": {
+          "both_hit": 76,
+          "both_miss": 476,
+          "neural_only": 43,
+          "popularity_only": 105
+        },
+        "popularity_overlap": {
+          "mean_shared_outputs_per_query": 0.7342857142857143,
+          "queries_by_number_of_shared_outputs": {
+            "0": 322,
+            "1": 265,
+            "2": 91,
+            "3": 21,
+            "4": 1,
+            "5": 0
+          },
+          "queries_with_identical_ranked_list": 0
+        },
+        "prediction_slots_absent_from_training": 0,
+        "unique_predicted_outputs": 601,
+        "unique_predicted_outputs_absent_from_training": 0
+      },
+      "67": {
+        "by_observed_label_count": {
+          "1_to_2": {
+            "hit_at_5": 0.04591836734693878,
+            "hits": 9
+          },
+          "3_or_more": {
+            "hit_at_5": 0.23412698412698413,
+            "hits": 118
+          }
+        },
+        "distinct_ranked_top_five_lists": 699,
+        "hit_at_5": 0.18142857142857144,
+        "hits": 127,
+        "paired_hit_at_5": {
+          "both_hit": 83,
+          "both_miss": 475,
+          "neural_only": 44,
+          "popularity_only": 98
+        },
+        "popularity_overlap": {
+          "mean_shared_outputs_per_query": 0.9585714285714285,
+          "queries_by_number_of_shared_outputs": {
+            "0": 262,
+            "1": 259,
+            "2": 131,
+            "3": 42,
+            "4": 6,
+            "5": 0
+          },
+          "queries_with_identical_ranked_list": 0
+        },
+        "prediction_slots_absent_from_training": 0,
+        "unique_predicted_outputs": 601,
+        "unique_predicted_outputs_absent_from_training": 0
+      }
+    }
+  },
+  "observed_development_outputs": {
+    "distinct_outputs": 2304,
+    "distinct_outputs_absent_from_training": 1541,
+    "queries_with_all_outputs_absent_from_training": 94,
+    "queries_with_any_output_absent_from_training": 581,
+    "query_output_pairs": 6301,
+    "query_output_pairs_absent_from_training": 2527,
+    "share_of_pairs_absent_from_training": 0.40104745278527215
+  },
+  "popularity": {
+    "by_observed_label_count": {
+      "1_to_2": {
+        "hit_at_5": 0.09693877551020408,
+        "hits": 19,
+        "queries": 196
+      },
+      "3_or_more": {
+        "hit_at_5": 0.32142857142857145,
+        "hits": 162,
+        "queries": 504
+      }
+    },
+    "distinct_ranked_top_five_lists": 1,
+    "hit_at_5": 0.25857142857142856,
+    "hits": 181,
+    "unique_predicted_outputs": 5
+  },
+  "training_vocabulary_size": 1902
+}

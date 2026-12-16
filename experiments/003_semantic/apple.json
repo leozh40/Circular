@@ -1,0 +1,108 @@
+{
+  "source_sha256": "4a3292d1abb7503afecb63a4b325aa0b2f4b965bc0a32ac2233a52564e185bd7",
+  "runtime": {
+    "python": "3.14.6",
+    "torch": "2.11.0",
+    "numpy": "2.4.2",
+    "platform": "Darwin",
+    "machine": "arm64",
+    "device": "cpu",
+    "torch_threads": 2
+  },
+  "dimensions": {
+    "train_inputs": 974,
+    "dev_inputs": 430,
+    "train_families": 962,
+    "dev_families": 426,
+    "train_outputs": 1869,
+    "char_features": 4634,
+    "dev_inputs_with_known_output": 356,
+    "dev_inputs_with_nonzero_char_vector": 430
+  },
+  "settings": {
+    "top_k": 5,
+    "ngram_range": [
+      2,
+      4
+    ],
+    "min_document_frequency": 2,
+    "neighbors": 10,
+    "ridge_alpha": 1.0,
+    "family_bootstrap_seed": 17,
+    "family_bootstrap_draws": 10000
+  },
+  "encoder": {
+    "model": "Apple NaturalLanguage English sentence embedding (revision 1)",
+    "files_sha256": "7dd44b4b30cfc008e17c26535df4b5b564d2bbd65f4e89796ea201a1ee1911b4",
+    "features": 512
+  },
+  "methods": {
+    "frequency": {
+      "hits_at_5": 74,
+      "hit_at_5": 0.17209302325581396,
+      "macro_recall_at_5": 0.046716534329663426,
+      "mrr": 0.11278854463365737
+    },
+    "char_neighbors": {
+      "hits_at_5": 31,
+      "hit_at_5": 0.07209302325581396,
+      "macro_recall_at_5": 0.01677973851533863,
+      "mrr": 0.06373337314504451
+    },
+    "char_ridge": {
+      "hits_at_5": 36,
+      "hit_at_5": 0.08372093023255814,
+      "macro_recall_at_5": 0.022901320421804254,
+      "mrr": 0.05773444187814598
+    },
+    "semantic_neighbors": {
+      "hits_at_5": 20,
+      "hit_at_5": 0.046511627906976744,
+      "macro_recall_at_5": 0.006908610934908724,
+      "mrr": 0.04395671042856022
+    },
+    "semantic_ridge": {
+      "hits_at_5": 48,
+      "hit_at_5": 0.11162790697674418,
+      "macro_recall_at_5": 0.022143600885158952,
+      "mrr": 0.07086206368660604
+    }
+  },
+  "hit_at_5_differences": {
+    "char_neighbors_minus_frequency": {
+      "difference": -0.1,
+      "ci_95": [
+        -0.14084588361578246,
+        -0.05840781103631576
+      ]
+    },
+    "char_ridge_minus_frequency": {
+      "difference": -0.08837209302325581,
+      "ci_95": [
+        -0.13023255813953488,
+        -0.046511627906976744
+      ]
+    },
+    "semantic_neighbors_minus_frequency": {
+      "difference": -0.12558139534883722,
+      "ci_95": [
+        -0.16317016317016317,
+        -0.08857808857808858
+      ]
+    },
+    "semantic_ridge_minus_frequency": {
+      "difference": -0.06046511627906977,
+      "ci_95": [
+        -0.10023895497026339,
+        -0.02097902097902098
+      ]
+    },
+    "semantic_ridge_minus_char_ridge": {
+      "difference": 0.027906976744186046,
+      "ci_95": [
+        -0.004662004662004662,
+        0.06046511627906977
+      ]
+    }
+  }
+}
