@@ -1,0 +1,81 @@
+{
+  "input_sha256": "c6dda00bbf099037d247004607b04de2774d6038a9e34a3010003ee27bfb2e0f",
+  "rules_sha256": {
+    "labels005": "efba37474411811e13cd331b233198d524263bc27f1ac4a568ca792df8276b48",
+    "materials005": "513a0d26fbf4ecadfb6e2d816cf239898eef8ab257fd9377f194de7e636d3304",
+    "quality005": "575deb41cbe5c1ff184f90d476563cbc6f3d7dc4adcad319f9fb45f7508992ce"
+  },
+  "candidate_rows": 239,
+  "repeated_source_keys": 0,
+  "original_labels_by_decision": {
+    "kept": 30,
+    "merged": 41,
+    "unresolved": 11
+  },
+  "nonblank_rows": {
+    "kept": 79,
+    "unresolved": 21,
+    "merged": 95
+  },
+  "blank_rows": {
+    "unresolved": 37,
+    "recovered": 7
+  },
+  "reasons": {
+    "recognizable_industry_or_activity": 79,
+    "product_only_or_activity_unspecified": 8,
+    "canonicalized_activity": 95,
+    "organization_name_only": 11,
+    "no_explicit_raw_activity": 37,
+    "explicit_raw_activity": 7,
+    "activity_unspecified": 2
+  },
+  "material_rules": {
+    "vector term": 195,
+    "raw fallback": 11,
+    "explicit alias": 16,
+    "raw override: preserve source detail or correct vector": 17
+  },
+  "families_by_source_row": {
+    "oil and fuel": 8,
+    "other": 21,
+    "plastic and rubber": 19,
+    "water": 20,
+    "mineral": 46,
+    "chemicals": 47,
+    "sludge": 18,
+    "biomass": 29,
+    "energy": 9,
+    "metal": 18,
+    "process gas": 2,
+    "batteries": 2
+  },
+  "all_candidate_material_names_before": 130,
+  "all_candidate_material_names_after": 127,
+  "eligible_rows": 181,
+  "collapsed_training_assignments": 36,
+  "unique_training_assignments": 145,
+  "activities": 66,
+  "original_questions": 128,
+  "clean_questions": 120,
+  "original_coverage_transition": {
+    "previously_uncovered": {
+      "covered_by_reviewed_terms": 22,
+      "no_retained_activity": 13,
+      "still_absent": 42
+    },
+    "previously_covered": {
+      "covered_by_reviewed_terms": 51
+    }
+  },
+  "newly_covered_activity_counts": {
+    "agriculture": 2,
+    "animal feed": 7,
+    "boiler operations": 2,
+    "cement production": 2,
+    "construction materials production": 1,
+    "fertilizer production": 1,
+    "oil refinery": 6,
+    "wastewater treatment": 1
+  }
+}
