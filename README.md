@@ -1,5 +1,9 @@
 # Circular
 
+**Experiment 005** — Reviewing recipient names restored coverage for 22 of 77 previously unanswerable questions. On 112 comparable questions the trained model found one fewer recorded answer after retraining. We will test new sources on independent cases.
+
+[Read the results](experiments/005_quality/README.md) · [Inspect the label audit](experiments/005_quality/audit.json) · [Run 005](experiments/005_quality/README.md#reproduce-locally)
+
 **Experiment 004** — Which businesses might use a by-product? On 128 historical questions across 14 industrial parks, similarity search found a recorded recipient label in its top five 23 times. A trained model did so 24 times. We also tested waste-code prediction across years, checked a research ranking and built a searchable collection of 175 source-linked entries. The next priority is to distinguish direct reuse from processing and test real requirements.
 
 [Results and next steps](experiments/004_evidence/README.md) · [Run locally](experiments/004_evidence/REPRODUCE.md) · [Data sources](docs/DATA_SOURCES.md)
@@ -95,7 +99,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/005-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main` for review.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/006-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 

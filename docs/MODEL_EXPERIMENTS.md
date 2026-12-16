@@ -1,5 +1,7 @@
 # Model experiments
 
+**Experiment 005 complete.** [The activity review](../experiments/005_quality/README.md) recovered seven missing labels and identified 22 original questions where vocabulary was the obstacle. After harmonising the scoring of 112 comparable questions, ridge went from 45 to 44 hits. Keep similarity search as the reference method for external evaluation.
+
 **Experiment 004 complete.** [Independent tests for supply, recipients and published outputs](../experiments/004_evidence/README.md) also compare a trained ranker with nearest-material search. Keep search as the reference method. Separate activity labels from names, measure vocabulary coverage and check performance on independent business cases before adding model complexity.
 
 **Experiment 003 complete.** [The new comparison](../experiments/003_semantic/README.md) isolates parsed papers and lexical groups, reruns the MLP and compares a transformer trained from scratch with frozen Apple and MiniLM sentence embeddings and simpler controls. The 709 reserved inputs remain unscored.

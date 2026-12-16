@@ -1,0 +1,79 @@
+{
+  "collections": {
+    "illustration": 8,
+    "symba": 165,
+    "disclosure": 2,
+    "isdata": 239
+  },
+  "evidence_types": {
+    "research_demonstration": 2,
+    "company_report": 4,
+    "business_case": 2,
+    "company_product_announcement": 1,
+    "government_case": 1,
+    "scheme_or_initiative": 115,
+    "methodology": 26,
+    "platform": 24,
+    "research_case_candidate": 239
+  },
+  "use_statuses": {
+    "demonstrated_conversion": 2,
+    "reported_conversion": 4,
+    "reported_substrate_use": 1,
+    "announced_conversion": 1,
+    "unknown": 404,
+    "reported_mixed_routes": 1,
+    "reported_intended_reuse": 1
+  },
+  "process_families": {
+    "material_forming": 1,
+    "feed_processing": 1,
+    "substrate_use": 1,
+    "carbonisation": 1,
+    "fibre_blending": 1,
+    "fermentation_and_formulation": 1,
+    "metal_reworking": 1,
+    "joinery": 1,
+    "unknown": 404,
+    "mixed": 1,
+    "direct_reuse": 1
+  },
+  "output_families": {
+    "moulded_components": 1,
+    "animal_feed": 1,
+    "food": 1,
+    "water_treatment_material": 1,
+    "paper_packaging": 1,
+    "cleaning_product": 1,
+    "metal_components": 1,
+    "furniture": 1,
+    "unknown": 404,
+    "mixed": 1,
+    "construction_and_training_material": 1
+  },
+  "duplicate_claim_groups": 0,
+  "duplicate_claim_groups_by_collection": {},
+  "shared_reference_groups": {
+    "url": 5
+  },
+  "shared_project_groups": 8,
+  "cross_collection_project_groups": 4,
+  "limitations": [
+    "This audit uses local source summaries and references. Current operations, purchasing, and availability are unknown.",
+    "Illustration and company-report use labels describe the documented scope. SYMBA rows and candidate exchanges are context and receive no verified use label.",
+    "Repeated URLs and DOIs indicate shared references. Bibliographies, registers and dataset landing pages can cover many different claims.",
+    "Project overlap groups flag named matches for review. A project can describe many different exchanges and the inventory is not exhaustive.",
+    "Duplicate claim candidates use exact normalized fields only. Paraphrases and materially different descriptions of the same exchange may remain.",
+    "W2RKG was excluded to preserve the evaluation boundary. Its coverage and overlap are unassessed."
+  ],
+  "inputs": {
+    "context": {
+      "file": "context.json",
+      "sha256": "2be31dadad8fd3eb8853467412cd685988c070f3c6e884363947ae4a117abc6d"
+    },
+    "byproduct_candidates": {
+      "file": "byproduct_candidates.csv",
+      "sha256": "c6dda00bbf099037d247004607b04de2774d6038a9e34a3010003ee27bfb2e0f"
+    }
+  }
+}

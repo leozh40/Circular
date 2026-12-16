@@ -1,6 +1,6 @@
 # Backlog
 
-**Experiment 005** — [Follow the 004 evidence plan](../experiments/004_evidence/README.md). Review 82 recipient terms and 44 missing labels, retain unresolved cases, separate direct reuse from processing and freeze an independent test. Check whether additional sources improve on similar-material search. Keep the London requirement check running in parallel.
+**Experiment 006** — [Test new sources independently](../experiments/005_quality/README.md#experiment-006--independent-validation). Keep the 005 mapping fixed, select external cases, exclude overlaps and freeze an independent group before training. Start with documented material flows from EU and Japanese sources. Keep the London requirement check running in parallel.
 
 **ML priority** — Resolve disputed training labels, distinguish material outputs from outcomes and validate against underlying papers before training a combined ranking model. Keep the same grouped comparison and withhold the test partition.
 
