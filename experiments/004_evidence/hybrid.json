@@ -1,0 +1,58 @@
+{
+  "source_sha256": "4a3292d1abb7503afecb63a4b325aa0b2f4b965bc0a32ac2233a52564e185bd7",
+  "encoder": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "weights_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "files_sha256": "07e776bafafc9d6b52a3d77663d1531c6df62e576dace0f49d867d09790c27d8",
+    "pooling_sha256": "77851b6223e81be534fcf70d42a0207f263d936640d87f597f7e8c167d63eb5e"
+  },
+  "train_inputs": 974,
+  "dev_inputs": 430,
+  "definition": "Top 3 global frequency outputs followed by nonduplicate semantic ridge outputs",
+  "methods": {
+    "frequency": {
+      "hits_at_5": 74,
+      "hit_at_5": 0.17209302325581396,
+      "macro_recall_at_5": 0.046716534329663426,
+      "mrr": 0.11278854463365737
+    },
+    "semantic_ridge": {
+      "hits_at_5": 47,
+      "hit_at_5": 0.10930232558139535,
+      "macro_recall_at_5": 0.025461552044368597,
+      "mrr": 0.08832883289749656
+    },
+    "hybrid": {
+      "hits_at_5": 71,
+      "hit_at_5": 0.16511627906976745,
+      "macro_recall_at_5": 0.04296125923951824,
+      "mrr": 0.10593889386305401
+    }
+  },
+  "hit_at_5_differences": {
+    "hybrid_minus_frequency": {
+      "difference": -0.0069767441860465115,
+      "ci_95": [
+        -0.0351288056206089,
+        0.02102803738317757
+      ]
+    },
+    "semantic_ridge_minus_frequency": {
+      "difference": -0.06279069767441861,
+      "ci_95": [
+        -0.10306054997355896,
+        -0.023310023310023312
+      ]
+    }
+  },
+  "paired_vs_frequency": {
+    "hybrid": {
+      "wins": 19,
+      "losses": 22
+    },
+    "semantic_ridge": {
+      "wins": 25,
+      "losses": 52
+    }
+  }
+}

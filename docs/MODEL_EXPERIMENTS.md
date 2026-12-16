@@ -1,5 +1,7 @@
 # Model experiments
 
+**Experiment 004 complete.** [Independent tests for supply, recipients and published outputs](../experiments/004_evidence/README.md) also compare a trained ranker with nearest-material search. Keep search as the reference method. Separate activity labels from names, measure vocabulary coverage and check performance on independent business cases before adding model complexity.
+
 **Experiment 003 complete.** [The new comparison](../experiments/003_semantic/README.md) isolates parsed papers and lexical groups, reruns the MLP and compares a transformer trained from scratch with frozen Apple and MiniLM sentence embeddings and simpler controls. The 709 reserved inputs remain unscored.
 
 **Experiment 002 complete.** The [results](../experiments/002_neural/README.md) compare a linear model and a small neural network using TF-IDF and a softmax output. Start with [the worked example](FIRST_NETWORK.md) to understand the learning objective. Both models underperformed the frequency baseline. The final test bucket is still reserved.

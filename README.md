@@ -1,5 +1,9 @@
 # Circular
 
+**Experiment 004** — Which businesses might use a by-product? On 128 historical questions across 14 industrial parks, similarity search found a recorded recipient label in its top five 23 times. A trained model did so 24 times. We also tested waste-code prediction across years, checked a research ranking and built a searchable collection of 175 source-linked entries. The next priority is to distinguish direct reuse from processing and test real requirements.
+
+[Results and next steps](experiments/004_evidence/README.md) · [Run locally](experiments/004_evidence/REPRODUCE.md) · [Data sources](docs/DATA_SOURCES.md)
+
 **Experiment 003** — Frequency still leads on 430 development queries. Ridge regression with Apple or MiniLM sentence embeddings found 25 hits apiece that frequency missed. The Apple models ranked collagen first for fish bone. The next question is whether the suggestions describe products that someone could actually use.
 
 [Experiment 003 report](experiments/003_semantic/README.md) · [Network maths](docs/FIRST_NETWORK.md) · [Roadmap](docs/ROADMAP.md)
@@ -91,7 +95,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/004-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main` for review.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/005-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main` for review.
 
 ## Project documents
 
