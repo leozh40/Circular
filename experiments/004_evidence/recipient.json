@@ -1,0 +1,852 @@
+{
+  "source_sha256": "c6dda00bbf099037d247004607b04de2774d6038a9e34a3010003ee27bfb2e0f",
+  "encoder": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "weights_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "files_sha256": "07e776bafafc9d6b52a3d77663d1531c6df62e576dace0f49d867d09790c27d8",
+    "pooling_sha256": "77851b6223e81be534fcf70d42a0207f263d936640d87f597f7e8c167d63eb5e"
+  },
+  "ridge_alpha": 1.0,
+  "audit": {
+    "source_rows": 239,
+    "eligible_rows_before_deduplication": 195,
+    "duplicate_park_material_label_rows": 40,
+    "raw_material_fallback_rows": 9,
+    "missing_target_rows": 44,
+    "queries": 128,
+    "unique_park_material_label_observations": 155,
+    "unique_proxy_labels": 82
+  },
+  "missing_target_rows_by_park": {
+    "Chamusca": 1,
+    "Kalundborg": 3,
+    "Kwinana": 23,
+    "Lubei": 1,
+    "Nanning": 1,
+    "ShanxiCoal": 1,
+    "Styria": 1,
+    "TEDA": 11,
+    "Tiexi": 2
+  },
+  "protocol": [
+    "Historical Accepter_word_vector_term is a proxy for recipient activity. Blank target rows were excluded. The proxy includes company names, such as CSBP and Air Liquide, and non-activity terms.",
+    "Material-only query per park, using normalized Transaction_word_vector_term with raw Transaction fallback. Kwinana years were merged and repeated park/material/label observations were deduplicated.",
+    "Each fold trains on all other parks. Frequency counts positive training queries per label. Exact material ranks labels by training park count for that normalized material, then by global training query frequency, then lexically. It falls back to frequency when the material is unseen. Semantic max cosine ranks each label by its best MiniLM cosine among positive training queries, then by global training query frequency and lexically.",
+    "Frozen MiniLM features and centered ridge are fit with binary multilabel targets, using the 003 ridge penalty.",
+    "Exact proxy-label matches only. Unseen targets remain in the recall denominator and count as misses. Label coverage averages each query's fraction of training-seen targets; query coverage requires at least one.",
+    "Each fold averages over its queries. Park macro averages folds equally. Intervals resample whole parks with replacement in 10,000 draws, using the same draws for paired model differences."
+  ],
+  "folds": {
+    "Brownsville": {
+      "training_queries": 119,
+      "training_labels": 77,
+      "queries": 9,
+      "target_assignments": 10,
+      "training_seen_target_assignments": 4,
+      "label_coverage": 0.3888888888888889,
+      "query_coverage": 0.4444444444444444,
+      "frequency": {
+        "recall_at_5": 0.16666666666666666,
+        "hit_at_5": 0.2222222222222222
+      },
+      "exact_material": {
+        "recall_at_5": 0.16666666666666666,
+        "hit_at_5": 0.2222222222222222
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.2777777777777778,
+        "hit_at_5": 0.3333333333333333
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.3888888888888889,
+        "hit_at_5": 0.4444444444444444
+      }
+    },
+    "Chamusca": {
+      "training_queries": 121,
+      "training_labels": 79,
+      "queries": 7,
+      "target_assignments": 7,
+      "training_seen_target_assignments": 4,
+      "label_coverage": 0.5714285714285714,
+      "query_coverage": 0.5714285714285714,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.14285714285714285,
+        "hit_at_5": 0.14285714285714285
+      }
+    },
+    "FinnishForest": {
+      "training_queries": 122,
+      "training_labels": 81,
+      "queries": 6,
+      "target_assignments": 8,
+      "training_seen_target_assignments": 7,
+      "label_coverage": 0.9166666666666666,
+      "query_coverage": 1.0,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.3333333333333333,
+        "hit_at_5": 0.3333333333333333
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.3333333333333333,
+        "hit_at_5": 0.3333333333333333
+      }
+    },
+    "Guitang": {
+      "training_queries": 117,
+      "training_labels": 79,
+      "queries": 11,
+      "target_assignments": 12,
+      "training_seen_target_assignments": 7,
+      "label_coverage": 0.5454545454545454,
+      "query_coverage": 0.5454545454545454,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.5,
+        "hit_at_5": 0.5454545454545454
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.4090909090909091,
+        "hit_at_5": 0.45454545454545453
+      }
+    },
+    "Kalundborg": {
+      "training_queries": 115,
+      "training_labels": 72,
+      "queries": 13,
+      "target_assignments": 14,
+      "training_seen_target_assignments": 0,
+      "label_coverage": 0.0,
+      "query_coverage": 0.0,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      }
+    },
+    "Kwinana": {
+      "training_queries": 116,
+      "training_labels": 75,
+      "queries": 12,
+      "target_assignments": 15,
+      "training_seen_target_assignments": 3,
+      "label_coverage": 0.25,
+      "query_coverage": 0.25,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      }
+    },
+    "Lubei": {
+      "training_queries": 125,
+      "training_labels": 80,
+      "queries": 3,
+      "target_assignments": 3,
+      "training_seen_target_assignments": 0,
+      "label_coverage": 0.0,
+      "query_coverage": 0.0,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      }
+    },
+    "Nanhai": {
+      "training_queries": 120,
+      "training_labels": 73,
+      "queries": 8,
+      "target_assignments": 16,
+      "training_seen_target_assignments": 3,
+      "label_coverage": 0.10833333333333334,
+      "query_coverage": 0.375,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.025,
+        "hit_at_5": 0.125
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.06666666666666667,
+        "hit_at_5": 0.25
+      }
+    },
+    "Nanning": {
+      "training_queries": 122,
+      "training_labels": 79,
+      "queries": 6,
+      "target_assignments": 6,
+      "training_seen_target_assignments": 3,
+      "label_coverage": 0.5,
+      "query_coverage": 0.5,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.16666666666666666,
+        "hit_at_5": 0.16666666666666666
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.3333333333333333,
+        "hit_at_5": 0.3333333333333333
+      }
+    },
+    "Norrkoping": {
+      "training_queries": 125,
+      "training_labels": 79,
+      "queries": 3,
+      "target_assignments": 5,
+      "training_seen_target_assignments": 1,
+      "label_coverage": 0.16666666666666666,
+      "query_coverage": 0.3333333333333333,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.16666666666666666,
+        "hit_at_5": 0.3333333333333333
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.16666666666666666,
+        "hit_at_5": 0.3333333333333333
+      }
+    },
+    "ShanxiCoal": {
+      "training_queries": 120,
+      "training_labels": 78,
+      "queries": 8,
+      "target_assignments": 11,
+      "training_seen_target_assignments": 6,
+      "label_coverage": 0.5625,
+      "query_coverage": 0.75,
+      "frequency": {
+        "recall_at_5": 0.1875,
+        "hit_at_5": 0.25
+      },
+      "exact_material": {
+        "recall_at_5": 0.1875,
+        "hit_at_5": 0.25
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.0625,
+        "hit_at_5": 0.125
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      }
+    },
+    "Styria": {
+      "training_queries": 113,
+      "training_labels": 76,
+      "queries": 15,
+      "target_assignments": 20,
+      "training_seen_target_assignments": 7,
+      "label_coverage": 0.3222222222222222,
+      "query_coverage": 0.4666666666666667,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.12222222222222222,
+        "hit_at_5": 0.26666666666666666
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.06666666666666667,
+        "hit_at_5": 0.13333333333333333
+      }
+    },
+    "TEDA": {
+      "training_queries": 116,
+      "training_labels": 74,
+      "queries": 12,
+      "target_assignments": 12,
+      "training_seen_target_assignments": 3,
+      "label_coverage": 0.25,
+      "query_coverage": 0.25,
+      "frequency": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "exact_material": {
+        "recall_at_5": 0.0,
+        "hit_at_5": 0.0
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.08333333333333333,
+        "hit_at_5": 0.08333333333333333
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.08333333333333333,
+        "hit_at_5": 0.08333333333333333
+      }
+    },
+    "Tiexi": {
+      "training_queries": 113,
+      "training_labels": 77,
+      "queries": 15,
+      "target_assignments": 16,
+      "training_seen_target_assignments": 5,
+      "label_coverage": 0.3,
+      "query_coverage": 0.3333333333333333,
+      "frequency": {
+        "recall_at_5": 0.16666666666666666,
+        "hit_at_5": 0.2
+      },
+      "exact_material": {
+        "recall_at_5": 0.13333333333333333,
+        "hit_at_5": 0.13333333333333333
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.2,
+        "hit_at_5": 0.2
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.23333333333333334,
+        "hit_at_5": 0.26666666666666666
+      }
+    }
+  },
+  "pooled_queries": {
+    "queries": 128,
+    "target_assignments": 155,
+    "training_seen_target_assignments": 53,
+    "label_coverage": 0.3375,
+    "query_coverage": 0.3984375,
+    "frequency": {
+      "recall_at_5": 0.04296875,
+      "hit_at_5": 0.0546875
+    },
+    "exact_material": {
+      "recall_at_5": 0.0390625,
+      "hit_at_5": 0.046875
+    },
+    "semantic_max_cosine": {
+      "recall_at_5": 0.14088541666666665,
+      "hit_at_5": 0.1796875
+    },
+    "minilm_ridge": {
+      "recall_at_5": 0.15260416666666665,
+      "hit_at_5": 0.1875
+    }
+  },
+  "pooled_by_material_seen_in_training": {
+    "seen": {
+      "queries": 26,
+      "target_assignments": 30,
+      "training_seen_target_assignments": 14,
+      "label_coverage": 0.4423076923076923,
+      "query_coverage": 0.5,
+      "frequency": {
+        "recall_at_5": 0.057692307692307696,
+        "hit_at_5": 0.07692307692307693
+      },
+      "exact_material": {
+        "recall_at_5": 0.038461538461538464,
+        "hit_at_5": 0.038461538461538464
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.17307692307692307,
+        "hit_at_5": 0.19230769230769232
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.23076923076923078,
+        "hit_at_5": 0.2692307692307692
+      }
+    },
+    "unseen": {
+      "queries": 102,
+      "target_assignments": 125,
+      "training_seen_target_assignments": 39,
+      "label_coverage": 0.31078431372549015,
+      "query_coverage": 0.37254901960784315,
+      "frequency": {
+        "recall_at_5": 0.0392156862745098,
+        "hit_at_5": 0.049019607843137254
+      },
+      "exact_material": {
+        "recall_at_5": 0.0392156862745098,
+        "hit_at_5": 0.049019607843137254
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": 0.1326797385620915,
+        "hit_at_5": 0.17647058823529413
+      },
+      "minilm_ridge": {
+        "recall_at_5": 0.1326797385620915,
+        "hit_at_5": 0.16666666666666666
+      }
+    }
+  },
+  "park_macro": {
+    "parks": 14,
+    "label_coverage": {
+      "mean": 0.34872577819006384,
+      "park_bootstrap_95": [
+        0.2289958900226757,
+        0.48078305375180364
+      ]
+    },
+    "query_coverage": {
+      "mean": 0.4156900639043496,
+      "park_bootstrap_95": [
+        0.2885609925788497,
+        0.5537160508142651
+      ]
+    },
+    "frequency": {
+      "recall_at_5": {
+        "mean": 0.037202380952380945,
+        "park_bootstrap_95": [
+          0.0,
+          0.07589285714285714
+        ]
+      },
+      "hit_at_5": {
+        "mean": 0.04801587301587302,
+        "park_bootstrap_95": [
+          0.0,
+          0.10119047619047618
+        ]
+      }
+    },
+    "exact_material": {
+      "recall_at_5": {
+        "mean": 0.034821428571428566,
+        "park_bootstrap_95": [
+          0.0,
+          0.07440476190476189
+        ]
+      },
+      "hit_at_5": {
+        "mean": 0.04325396825396825,
+        "park_bootstrap_95": [
+          0.0,
+          0.09285714285714285
+        ]
+      }
+    },
+    "semantic_max_cosine": {
+      "recall_at_5": {
+        "mean": 0.13839285714285715,
+        "park_bootstrap_95": [
+          0.06864831349206349,
+          0.21944692460317453
+        ]
+      },
+      "hit_at_5": {
+        "mean": 0.17943722943722945,
+        "park_bootstrap_95": [
+          0.09999999999999999,
+          0.2674783549783549
+        ]
+      }
+    },
+    "minilm_ridge": {
+      "recall_at_5": {
+        "mean": 0.1588693052978767,
+        "park_bootstrap_95": [
+          0.08520408163265306,
+          0.23690231395588537
+        ]
+      },
+      "hit_at_5": {
+        "mean": 0.19822716965574108,
+        "park_bootstrap_95": [
+          0.11547619047619047,
+          0.2820707070707071
+        ]
+      }
+    },
+    "ridge_minus_frequency": {
+      "recall_at_5": {
+        "mean": 0.12166692434549577,
+        "park_bootstrap_95": [
+          0.04105442176870749,
+          0.20298698077715935
+        ]
+      },
+      "hit_at_5": {
+        "mean": 0.15021129663986807,
+        "park_bootstrap_95": [
+          0.05255024737167593,
+          0.2418779633065348
+        ]
+      }
+    },
+    "ridge_minus_exact_material": {
+      "recall_at_5": {
+        "mean": 0.12404787672644815,
+        "park_bootstrap_95": [
+          0.04389066043083899,
+          0.20471768063285922
+        ]
+      },
+      "hit_at_5": {
+        "mean": 0.15497320140177284,
+        "park_bootstrap_95": [
+          0.05814677386105956,
+          0.2451659451659452
+        ]
+      }
+    },
+    "ridge_minus_semantic_max_cosine": {
+      "recall_at_5": {
+        "mean": 0.020476448155019582,
+        "park_bootstrap_95": [
+          -0.01616197047000618,
+          0.05907029478458049
+        ]
+      },
+      "hit_at_5": {
+        "mean": 0.01878994021851165,
+        "park_bootstrap_95": [
+          -0.0297077922077922,
+          0.06545132446918156
+        ]
+      }
+    }
+  },
+  "park_macro_by_material_seen_in_training": {
+    "seen": {
+      "parks": 12,
+      "label_coverage": {
+        "mean": 0.34027777777777773,
+        "park_bootstrap_95": [
+          0.1597222222222222,
+          0.5277777777777778
+        ]
+      },
+      "query_coverage": {
+        "mean": 0.4166666666666667,
+        "park_bootstrap_95": [
+          0.2083333333333333,
+          0.638888888888889
+        ]
+      },
+      "frequency": {
+        "recall_at_5": {
+          "mean": 0.08333333333333333,
+          "park_bootstrap_95": [
+            0.0,
+            0.20833333333333334
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.125,
+          "park_bootstrap_95": [
+            0.0,
+            0.3333333333333333
+          ]
+        }
+      },
+      "exact_material": {
+        "recall_at_5": {
+          "mean": 0.041666666666666664,
+          "park_bootstrap_95": [
+            0.0,
+            0.125
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.041666666666666664,
+          "park_bootstrap_95": [
+            0.0,
+            0.125
+          ]
+        }
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": {
+          "mean": 0.1111111111111111,
+          "park_bootstrap_95": [
+            0.0,
+            0.24999999999999997
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.12499999999999999,
+          "park_bootstrap_95": [
+            0.0,
+            0.2638888888888889
+          ]
+        }
+      },
+      "minilm_ridge": {
+        "recall_at_5": {
+          "mean": 0.19444444444444442,
+          "park_bootstrap_95": [
+            0.05555555555555555,
+            0.34722222222222215
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.25,
+          "park_bootstrap_95": [
+            0.08333333333333333,
+            0.4444444444444444
+          ]
+        }
+      },
+      "ridge_minus_frequency": {
+        "recall_at_5": {
+          "mean": 0.1111111111111111,
+          "park_bootstrap_95": [
+            0.0,
+            0.24999999999999997
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.12499999999999999,
+          "park_bootstrap_95": [
+            0.0,
+            0.2638888888888889
+          ]
+        }
+      },
+      "ridge_minus_exact_material": {
+        "recall_at_5": {
+          "mean": 0.15277777777777776,
+          "park_bootstrap_95": [
+            0.027777777777777776,
+            0.3055555555555555
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.20833333333333334,
+          "park_bootstrap_95": [
+            0.041666666666666664,
+            0.40277777777777785
+          ]
+        }
+      },
+      "ridge_minus_semantic_max_cosine": {
+        "recall_at_5": {
+          "mean": 0.08333333333333333,
+          "park_bootstrap_95": [
+            0.0,
+            0.20833333333333334
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.125,
+          "park_bootstrap_95": [
+            0.0,
+            0.3333333333333333
+          ]
+        }
+      }
+    },
+    "unseen": {
+      "parks": 14,
+      "label_coverage": {
+        "mean": 0.33983972376829513,
+        "park_bootstrap_95": [
+          0.2257772237682952,
+          0.46123898423005555
+        ]
+      },
+      "query_coverage": {
+        "mean": 0.41557668521954233,
+        "park_bootstrap_95": [
+          0.2846320346320347,
+          0.5593738404452688
+        ]
+      },
+      "frequency": {
+        "recall_at_5": {
+          "mean": 0.033163265306122444,
+          "park_bootstrap_95": [
+            0.0,
+            0.07653061224489796
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.04421768707482993,
+          "park_bootstrap_95": [
+            0.0,
+            0.1020408163265306
+          ]
+        }
+      },
+      "exact_material": {
+        "recall_at_5": {
+          "mean": 0.033163265306122444,
+          "park_bootstrap_95": [
+            0.0,
+            0.07653061224489796
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.04421768707482993,
+          "park_bootstrap_95": [
+            0.0,
+            0.1020408163265306
+          ]
+        }
+      },
+      "semantic_max_cosine": {
+        "recall_at_5": {
+          "mean": 0.1204249123891981,
+          "park_bootstrap_95": [
+            0.055045802411873845,
+            0.19443416950113376
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.16491187384044528,
+          "park_bootstrap_95": [
+            0.08418096784168212,
+            0.25289946660482376
+          ]
+        }
+      },
+      "minilm_ridge": {
+        "recall_at_5": {
+          "mean": 0.1357026901669759,
+          "park_bootstrap_95": [
+            0.06620651669758812,
+            0.21061900896722324
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.17324520717377864,
+          "park_bootstrap_95": [
+            0.09025200989486705,
+            0.2556994047619047
+          ]
+        }
+      },
+      "ridge_minus_frequency": {
+        "recall_at_5": {
+          "mean": 0.10253942486085343,
+          "park_bootstrap_95": [
+            0.018513450834879406,
+            0.18405718537414967
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.12902752009894863,
+          "park_bootstrap_95": [
+            0.02372642238713668,
+            0.22262542517006795
+          ]
+        }
+      },
+      "ridge_minus_exact_material": {
+        "recall_at_5": {
+          "mean": 0.10253942486085343,
+          "park_bootstrap_95": [
+            0.018513450834879406,
+            0.18405718537414967
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.12902752009894863,
+          "park_bootstrap_95": [
+            0.02372642238713668,
+            0.22262542517006795
+          ]
+        }
+      },
+      "ridge_minus_semantic_max_cosine": {
+        "recall_at_5": {
+          "mean": 0.01527777777777778,
+          "park_bootstrap_95": [
+            -0.030753968253968256,
+            0.06825396825396825
+          ]
+        },
+        "hit_at_5": {
+          "mean": 0.008333333333333331,
+          "park_bootstrap_95": [
+            -0.05061011904761904,
+            0.07023809523809524
+          ]
+        }
+      }
+    }
+  }
+}
