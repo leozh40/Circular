@@ -1,0 +1,8 @@
+{
+  "scripts/names008b.py": "f785aa54ed652366eb84530485a02f25bf7881e3e957efb0c31bd8573002af11",
+  "experiments/008b_material_names/protocol.md": "9a224bdb0767c63cec9b1f6b435255836438c4d782f6044251922d1b5845cbcf",
+  "experiments/008b_material_names/cases.json": "56ca20d26149ef9c493793ea89afa929666126bc7820f5bcf9f9901ef7a0573f",
+  "scripts/evaluate008.py": "d91a2ba324a9303ecd44fe264662b11db8e0b5fee869e6134de8976e0539dfb7",
+  "scripts/ranker008.py": "da27ae02c8f46bd9ce6d31f91c52aebcac3639a1d00893dfc33b2e40702df15e",
+  "experiments/008_neural_ranking/results.json": "b1700ce47ee71f9b870ab2837a2259ff1594adb47bbe5180cf28abeba7b94278"
+}
