@@ -1,0 +1,340 @@
+{
+  "lock_sha256": "fc8c34a85d5dd281a9e4b1ef67545e2e0f36964e35ec65deed3395d79cb2605d",
+  "base_source_sha256": "c6dda00bbf099037d247004607b04de2774d6038a9e34a3010003ee27bfb2e0f",
+  "encoder": {
+    "weights_sha256": "53aa51172d142c89d9012cce15ae4d6cc0ca6895895114379cacb4fab128d9db",
+    "model_revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "files_sha256": "07e776bafafc9d6b52a3d77663d1531c6df62e576dace0f49d867d09790c27d8",
+    "pooling_sha256": "77851b6223e81be534fcf70d42a0207f263d936640d87f597f7e8c167d63eb5e"
+  },
+  "ridge_alpha": 1.0,
+  "case_count": 33,
+  "eu_included": 14,
+  "prior_overlap_flags": 5,
+  "flagged_ids": [
+    "ef03"
+  ],
+  "test_projects": 16,
+  "training": {
+    "original": {
+      "questions": 120,
+      "labels": 66,
+      "groups": 14
+    },
+    "known_only": {
+      "questions": 125,
+      "labels": 66,
+      "groups": 19
+    },
+    "expanded": {
+      "questions": 134,
+      "labels": 73,
+      "groups": 27
+    }
+  },
+  "all": {
+    "original": {
+      "questions": 16,
+      "covered": 8,
+      "known_material": 0,
+      "frequency": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.125,
+        "mrr_at_5": 0.08333333333333333
+      },
+      "exact_material": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.125,
+        "mrr_at_5": 0.08333333333333333
+      },
+      "semantic_max_cosine": {
+        "hits_at_1": 3,
+        "hits_at_5": 5,
+        "hit_at_5": 0.3125,
+        "mrr_at_5": 0.234375
+      },
+      "minilm_ridge": {
+        "hits_at_1": 3,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.20833333333333334
+      }
+    },
+    "known_only": {
+      "questions": 16,
+      "covered": 8,
+      "known_material": 0,
+      "frequency": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.125,
+        "mrr_at_5": 0.08333333333333333
+      },
+      "exact_material": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.125,
+        "mrr_at_5": 0.08333333333333333
+      },
+      "semantic_max_cosine": {
+        "hits_at_1": 3,
+        "hits_at_5": 5,
+        "hit_at_5": 0.3125,
+        "mrr_at_5": 0.23958333333333334
+      },
+      "minilm_ridge": {
+        "hits_at_1": 3,
+        "hits_at_5": 5,
+        "hit_at_5": 0.3125,
+        "mrr_at_5": 0.23958333333333334
+      }
+    },
+    "expanded": {
+      "questions": 16,
+      "covered": 12,
+      "known_material": 0,
+      "frequency": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.125,
+        "mrr_at_5": 0.08333333333333333
+      },
+      "exact_material": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.125,
+        "mrr_at_5": 0.08333333333333333
+      },
+      "semantic_max_cosine": {
+        "hits_at_1": 6,
+        "hits_at_5": 9,
+        "hit_at_5": 0.5625,
+        "mrr_at_5": 0.4583333333333333
+      },
+      "minilm_ridge": {
+        "hits_at_1": 5,
+        "hits_at_5": 8,
+        "hit_at_5": 0.5,
+        "mrr_at_5": 0.390625
+      }
+    }
+  },
+  "already_covered": {
+    "original": {
+      "questions": 8,
+      "covered": 8,
+      "known_material": 0,
+      "frequency": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.16666666666666666
+      },
+      "exact_material": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.16666666666666666
+      },
+      "semantic_max_cosine": {
+        "hits_at_1": 3,
+        "hits_at_5": 5,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.46875
+      },
+      "minilm_ridge": {
+        "hits_at_1": 3,
+        "hits_at_5": 4,
+        "hit_at_5": 0.5,
+        "mrr_at_5": 0.4166666666666667
+      }
+    },
+    "known_only": {
+      "questions": 8,
+      "covered": 8,
+      "known_material": 0,
+      "frequency": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.16666666666666666
+      },
+      "exact_material": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.16666666666666666
+      },
+      "semantic_max_cosine": {
+        "hits_at_1": 3,
+        "hits_at_5": 5,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.4791666666666667
+      },
+      "minilm_ridge": {
+        "hits_at_1": 3,
+        "hits_at_5": 5,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.4791666666666667
+      }
+    },
+    "expanded": {
+      "questions": 8,
+      "covered": 8,
+      "known_material": 0,
+      "frequency": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.16666666666666666
+      },
+      "exact_material": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.16666666666666666
+      },
+      "semantic_max_cosine": {
+        "hits_at_1": 3,
+        "hits_at_5": 5,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.4791666666666667
+      },
+      "minilm_ridge": {
+        "hits_at_1": 3,
+        "hits_at_5": 5,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.46875
+      }
+    }
+  },
+  "without_internal_or_one_off": {
+    "original": {
+      "questions": 12,
+      "covered": 5,
+      "known_material": 0,
+      "frequency": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.1111111111111111
+      },
+      "exact_material": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.1111111111111111
+      },
+      "semantic_max_cosine": {
+        "hits_at_1": 3,
+        "hits_at_5": 3,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.25
+      },
+      "minilm_ridge": {
+        "hits_at_1": 3,
+        "hits_at_5": 3,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.25
+      }
+    },
+    "known_only": {
+      "questions": 12,
+      "covered": 5,
+      "known_material": 0,
+      "frequency": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.1111111111111111
+      },
+      "exact_material": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.1111111111111111
+      },
+      "semantic_max_cosine": {
+        "hits_at_1": 3,
+        "hits_at_5": 3,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.25
+      },
+      "minilm_ridge": {
+        "hits_at_1": 3,
+        "hits_at_5": 3,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.25
+      }
+    },
+    "expanded": {
+      "questions": 12,
+      "covered": 8,
+      "known_material": 0,
+      "frequency": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.1111111111111111
+      },
+      "exact_material": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.16666666666666666,
+        "mrr_at_5": 0.1111111111111111
+      },
+      "semantic_max_cosine": {
+        "hits_at_1": 5,
+        "hits_at_5": 6,
+        "hit_at_5": 0.5,
+        "mrr_at_5": 0.4583333333333333
+      },
+      "minilm_ridge": {
+        "hits_at_1": 4,
+        "hits_at_5": 5,
+        "hit_at_5": 0.4166666666666667,
+        "mrr_at_5": 0.375
+      }
+    }
+  },
+  "expanded_minus_original": {
+    "frequency": {
+      "wins": 0,
+      "losses": 0,
+      "project_mean_delta": 0.0,
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "exact_material": {
+      "wins": 0,
+      "losses": 0,
+      "project_mean_delta": 0.0,
+      "bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "semantic_max_cosine": {
+      "wins": 4,
+      "losses": 0,
+      "project_mean_delta": 0.25,
+      "bootstrap_95": [
+        0.0625,
+        0.5
+      ]
+    },
+    "minilm_ridge": {
+      "wins": 4,
+      "losses": 0,
+      "project_mean_delta": 0.25,
+      "bootstrap_95": [
+        0.0625,
+        0.5
+      ]
+    }
+  }
+}

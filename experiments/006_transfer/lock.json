@@ -1,0 +1,31 @@
+{
+  "eu_food.json": "07c38454dcba663827e8c7594c8fed4f72b96adbcdf4de68b635a6f4e6c7b633",
+  "eu_industry.json": "e2c0e7d9bf5abe27202e2c0b1203fd72f96b8286b18b87a47b4dcf522b194689",
+  "jp_food.json": "9446278cdf83d5750480154943adfa945ee322fa1bafb4ae5aa30c26a70653ff",
+  "jp_industry.json": "ab86cf1425cdb9ad4006926da85eb7e11628520397e3d81b33446ad443b1829b",
+  "protocol.md": "12c144256ffeb5d7d050eeee1b18cd37d3d48202342b7330fd4c3329ee070446",
+  "excluded_eu_ids": [
+    "ef03",
+    "ef07",
+    "ef08"
+  ],
+  "japan_test_ids": [
+    "jf01",
+    "jf02",
+    "jf03",
+    "jf04",
+    "jf05",
+    "jf06",
+    "jf07",
+    "ji01",
+    "ji02",
+    "ji03",
+    "ji04",
+    "ji05",
+    "ji06",
+    "ji07",
+    "ji08",
+    "ji09"
+  ],
+  "base_commit": "6c183950011a97528b0e1ee24efdbe487dcac056"
+}

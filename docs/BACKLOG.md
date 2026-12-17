@@ -1,6 +1,6 @@
 # Backlog
 
-**Experiment 006** — [Test new sources independently](../experiments/005_quality/README.md#experiment-006--independent-validation). Keep the 005 mapping fixed, select external cases, exclude overlaps and freeze an independent group before training. Start with documented material flows from EU and Japanese sources. Keep the London requirement check running in parallel.
+**Experiment 007** — [Follow up the international test](../experiments/006_transfer/README.md). Build a small evidence graph and test material compatibility on fresh examples. Preserve the 006 Japanese cohort as an evaluation set. Record missing specifications explicitly and keep direct reuse separate from processing.
 
 **ML priority** — Resolve disputed training labels, distinguish material outputs from outcomes and validate against underlying papers before training a combined ranking model. Keep the same grouped comparison and withhold the test partition.
 

@@ -1,5 +1,7 @@
 # Model experiments
 
+**Experiment 006 complete.** [The European-to-Japanese transfer test](../experiments/006_transfer/README.md) compares 005 with two larger training sets. Similarity search improved from five to nine hits in 16 questions. New activity coverage accounted for every extra search hit. The 005 checkpoint remains unchanged.
+
 **Experiment 005 complete.** [The activity review](../experiments/005_quality/README.md) recovered seven missing labels and identified 22 original questions where vocabulary was the obstacle. After harmonising the scoring of 112 comparable questions, ridge went from 45 to 44 hits. Keep similarity search as the reference method for external evaluation.
 
 **Experiment 004 complete.** [Independent tests for supply, recipients and published outputs](../experiments/004_evidence/README.md) also compare a trained ranker with nearest-material search. Keep search as the reference method. Separate activity labels from names, measure vocabulary coverage and check performance on independent business cases before adding model complexity.
