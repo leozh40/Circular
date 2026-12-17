@@ -1,0 +1,348 @@
+{
+  "direction_rule": "Resumen documents tipo_recepcion 1 as trace facility to reporter and 2 as reporter to trace facility. A trace facility can be an intermediary.",
+  "generator": {
+    "counts": {
+      "missing_or_invalid_endpoint_rows": 7465,
+      "recycling_rows": 55190,
+      "rows": 261011,
+      "self_pair_rows": 1081,
+      "valid_directed_pair_rows": 252465,
+      "wood_and_recycling_rows": 2191,
+      "wood_rows": 8462
+    },
+    "directions": {
+      "outgoing": 261011
+    },
+    "distinct_directed_pairs": {
+      "all": 32553,
+      "recycling": 10185,
+      "wood": 1757,
+      "wood_and_recycling": 526
+    },
+    "distinct_ler_codes": 335,
+    "distinct_wood_ler_codes": 9,
+    "endpoint_status": {
+      "reporting_valid": 261011,
+      "trace_missing": 7465,
+      "trace_valid": 253546
+    },
+    "filename": "generators.xlsx",
+    "positive_tonnage": {
+      "170201_recycling": {
+        "destinations": 27,
+        "origins": 93,
+        "pairs": 103,
+        "rows": 274
+      },
+      "all": {
+        "destinations": 946,
+        "origins": 9360,
+        "pairs": 32552,
+        "rows": 252403
+      },
+      "recycling": {
+        "destinations": 498,
+        "origins": 4562,
+        "pairs": 10185,
+        "rows": 53728
+      },
+      "wood": {
+        "destinations": 232,
+        "origins": 1200,
+        "pairs": 1757,
+        "rows": 8119
+      },
+      "wood_and_recycling": {
+        "destinations": 85,
+        "origins": 422,
+        "pairs": 526,
+        "rows": 2149
+      },
+      "wood_recycling_treatment": {
+        "destinations": 5,
+        "origins": 23,
+        "pairs": 23,
+        "rows": 45
+      }
+    },
+    "roles": {
+      "Generador Industrial": 261011
+    },
+    "rows_by_role_and_direction": {
+      "Generador Industrial / outgoing": {
+        "distinct_directed_pairs": 32553,
+        "missing_or_invalid_endpoint_rows": 7465,
+        "rows": 261011,
+        "self_pair_rows": 1081,
+        "valid_directed_pair_rows": 252465
+      }
+    },
+    "sha256": "8eecb7b48ca84bd02e0646e605257c466cd543a585f295d327245513505df0dc",
+    "sheet": "Datos",
+    "treatment_label_rows_by_level": {
+      "tratamiento_n1_name": {
+        "Eliminación": 99556,
+        "Recepción y Almacenamiento": 91252,
+        "Reciclaje": 17,
+        "Valorización": 70186
+      },
+      "tratamiento_n2_name": {
+        "(missing)": 4272,
+        "Aplicación al Suelo": 3064,
+        "Disposición final": 92286,
+        "Incineración sin recuperación de energía": 17,
+        "Pirólisis": 834,
+        "Preparación para reutilización": 6361,
+        "Pretratamiento": 6966,
+        "Pretratamiento (I.R.A.R.)": 91146,
+        "Recauchaje": 21,
+        "Recepción de Lodos de PTAS": 393,
+        "Reciclaje": 55173,
+        "Reciclaje de conchillas de moluscos": 17,
+        "Recuperación de energía": 461
+      },
+      "tratamiento_n3_name": {
+        "(missing)": 12527,
+        "Aplicación a Suelo": 376,
+        "Aplicación a suelo": 6,
+        "Aplicación al suelo": 2459,
+        "Basural": 1525,
+        "Biodigestión Anaeróbica.": 2630,
+        "Co-incineración": 58,
+        "Co-procesamiento": 2687,
+        "Compostaje": 9175,
+        "Depósito de Cenizas": 181,
+        "Depósito de Seguridad": 1004,
+        "Incineración con recuperación de energía": 396,
+        "Incineración sin recuperación de energía": 5,
+        "Lombricultura": 3,
+        "Monorelleno": 1284,
+        "Pirólisis": 829,
+        "Preparación de productos alimenticios para consumo animal": 237,
+        "Preparación para la reutilización": 857,
+        "Pretratamiento de Aparatos Eléctricos y Electrónicos": 351,
+        "Pretratamiento de Equipos de Refrigeración": 11,
+        "Pretratamiento de Equipos eléctricos y electrónicos desechados que no contienen componentes peligrosos": 136,
+        "Pretratamiento de Materiales eléctricos": 15,
+        "Pretratamiento de Metales": 6330,
+        "Pretratamiento de Neumáticos Fuera de Uso": 610,
+        "Pretratamiento de Residuos Agroalimentarios": 212,
+        "Pretratamiento de Residuos Voluminosos": 252,
+        "Pretratamiento de Vidrio": 1675,
+        "Pretratamiento de aceites y grasas comestibles": 7320,
+        "Pretratamiento de caucho y goma": 82,
+        "Pretratamiento de cenizas y escorias": 5,
+        "Pretratamiento de detergentes que no contienen sustancias peligrosas": 3,
+        "Pretratamiento de escombros y carpeta asfáltica, libre de otros residuos": 36,
+        "Pretratamiento de hormigón endurecido": 20,
+        "Pretratamiento de insumos y mermas de alimentos": 5,
+        "Pretratamiento de ladrillos refractarios": 1,
+        "Pretratamiento de madera que no contiene sustancias peligrosas": 3875,
+        "Pretratamiento de papel, cartón y productos de papel": 38753,
+        "Pretratamiento de pinturas, tintas, adhesivos y resinas que no contienen sustancias peligrosas": 32,
+        "Pretratamiento de plásticos": 30546,
+        "Pretratamiento de residuos municipales asimilables a domiciliarios": 261,
+        "Pretratamiento de ropa": 27,
+        "Pretratamiento de textil, cuero y piel": 34,
+        "Recauchaje": 21,
+        "Recepción de Lodos en PTAS": 1104,
+        "Reciclaje de Aparatos eléctricos y electrónicos": 145,
+        "Reciclaje de Ladrillos Refractarios": 3,
+        "Reciclaje de Neumáticos Fuera de Uso": 949,
+        "Reciclaje de Residuos voluminosos": 1277,
+        "Reciclaje de aceites y grasas comestibles": 2771,
+        "Reciclaje de caucho y goma": 34,
+        "Reciclaje de escombros y carpeta asfáltica": 548,
+        "Reciclaje de filtros de cigarrillo de descarte industrial.": 3,
+        "Reciclaje de hormigón endurecido": 2,
+        "Reciclaje de madera que no contiene sustancias peligrosas": 70,
+        "Reciclaje de metales": 5888,
+        "Reciclaje de papel, cartón y productos de papel": 7656,
+        "Reciclaje de plásticos": 11734,
+        "Reciclaje de residuos de pastas y/o productos alimenticios para consumo animal": 3181,
+        "Reciclaje de residuos hidrobiológicos para consumo animal": 3763,
+        "Reciclaje de restos de animal para consumo animal": 256,
+        "Reciclaje de silicato de hierro": 1,
+        "Reciclaje de textiles": 25,
+        "Reciclaje de vidrio": 1250,
+        "Reducción de residuos orgánicos en base a larvas de insectos": 737,
+        "Relleno sanitario": 70316,
+        "Residuos Voluminosos": 81,
+        "Residuos municipales asimilables a domiciliarios": 6134,
+        "Sitio de Escombros de la Construcción": 6919,
+        "Vertedero": 8852,
+        "Área de Disposición Controlada": 460
+      }
+    },
+    "years": {
+      "2025": 261011
+    }
+  },
+  "pair_rule": "As-listed direction with two positive integral VU identifiers, excluding self-links. Positive format alone does not establish registry validity.",
+  "positive_tonnage_rule": "Finite, positive reported or estimated tonnes plus the same pair test. wood_recycling_treatment requires the explicit nonhazardous wood recycling label. 170201_recycling requires that LER code and a recycling label.",
+  "recipient": {
+    "counts": {
+      "missing_or_invalid_endpoint_rows": 589,
+      "recycling_rows": 15074,
+      "rows": 39395,
+      "self_pair_rows": 36851,
+      "valid_directed_pair_rows": 1955,
+      "wood_and_recycling_rows": 698,
+      "wood_rows": 2547
+    },
+    "directions": {
+      "incoming": 36834,
+      "outgoing": 2561
+    },
+    "distinct_directed_pairs": {
+      "all": 331,
+      "recycling": 171,
+      "wood": 15,
+      "wood_and_recycling": 1
+    },
+    "distinct_ler_codes": 292,
+    "distinct_wood_ler_codes": 9,
+    "endpoint_status": {
+      "reporting_valid": 39395,
+      "trace_missing": 589,
+      "trace_valid": 38806
+    },
+    "filename": "chile.xlsx",
+    "positive_tonnage": {
+      "all": {
+        "destinations": 155,
+        "origins": 79,
+        "pairs": 331,
+        "rows": 1955
+      },
+      "recycling": {
+        "destinations": 90,
+        "origins": 58,
+        "pairs": 171,
+        "rows": 916
+      },
+      "wood": {
+        "destinations": 11,
+        "origins": 9,
+        "pairs": 15,
+        "rows": 133
+      },
+      "wood_and_recycling": {
+        "destinations": 1,
+        "origins": 1,
+        "pairs": 1,
+        "rows": 11
+      }
+    },
+    "roles": {
+      "Destinatario Final": 39395
+    },
+    "rows_by_role_and_direction": {
+      "Destinatario Final / incoming": {
+        "distinct_directed_pairs": 0,
+        "rows": 36834,
+        "self_pair_rows": 36834
+      },
+      "Destinatario Final / outgoing": {
+        "distinct_directed_pairs": 331,
+        "missing_or_invalid_endpoint_rows": 589,
+        "rows": 2561,
+        "self_pair_rows": 17,
+        "valid_directed_pair_rows": 1955
+      }
+    },
+    "sha256": "792fab77333a2276e2d1da97a893d5ba0bafee2514dbf593c913a07cc8fcf64e",
+    "sheet": "Datos",
+    "treatment_label_rows_by_level": {
+      "tratamiento_n1_name": {
+        "(missing)": 72,
+        "Eliminación": 14772,
+        "Recepción y Almacenamiento": 6149,
+        "Valorización": 18402
+      },
+      "tratamiento_n2_name": {
+        "(missing)": 670,
+        "Aplicación al Suelo": 432,
+        "Disposición final": 14377,
+        "Incineración sin recuperación de energía": 3,
+        "Pirólisis": 30,
+        "Preparación para reutilización": 2282,
+        "Pretratamiento": 231,
+        "Pretratamiento (I.R.A.R.)": 6109,
+        "Recepción de Lodos de PTAS": 5,
+        "Reciclaje": 15050,
+        "Reciclaje de conchillas de moluscos": 24,
+        "Recuperación de energía": 182
+      },
+      "tratamiento_n3_name": {
+        "(missing)": 4035,
+        "Aplicación a Suelo": 5,
+        "Aplicación al suelo": 162,
+        "Basural": 266,
+        "Co-incineración": 40,
+        "Co-procesamiento": 969,
+        "Compostaje": 2903,
+        "Degradación Anaeróbica": 784,
+        "Depósito de Cenizas": 135,
+        "Depósito de Seguridad": 867,
+        "Incineración con recuperación de energía": 142,
+        "Incineración sin recuperación de energía": 3,
+        "Monorelleno": 343,
+        "Pirólisis": 27,
+        "Preparación de productos alimenticios para consumo animal": 1,
+        "Preparación para la reutilización": 90,
+        "Pretratamiento de Aparatos Eléctricos y Electrónicos": 135,
+        "Pretratamiento de Equipos de Refrigeración": 4,
+        "Pretratamiento de Equipos eléctricos y electrónicos desechados que no contienen componentes peligrosos": 40,
+        "Pretratamiento de Materiales eléctricos": 2,
+        "Pretratamiento de Metales": 1038,
+        "Pretratamiento de Neumáticos Fuera de Uso": 107,
+        "Pretratamiento de Residuos Agroalimentarios": 13,
+        "Pretratamiento de Residuos Voluminosos": 52,
+        "Pretratamiento de Vidrio": 126,
+        "Pretratamiento de aceites y grasas comestibles": 211,
+        "Pretratamiento de caucho y goma": 19,
+        "Pretratamiento de detergentes que no contienen sustancias peligrosas": 6,
+        "Pretratamiento de escombros y carpeta asfáltica, libre de otros residuos": 13,
+        "Pretratamiento de madera que no contiene sustancias peligrosas": 704,
+        "Pretratamiento de papel, cartón y productos de papel": 1658,
+        "Pretratamiento de pinturas, tintas, adhesivos y resinas que no contienen sustancias peligrosas": 15,
+        "Pretratamiento de plásticos": 1737,
+        "Pretratamiento de residuos municipales asimilables a domiciliarios": 15,
+        "Pretratamiento de ropa": 5,
+        "Pretratamiento de textil, cuero y piel": 1,
+        "Recepción de Lodos en PTAS": 249,
+        "Reciclaje de Aparatos eléctricos y electrónicos": 129,
+        "Reciclaje de Neumáticos Fuera de Uso": 242,
+        "Reciclaje de Residuos voluminosos": 443,
+        "Reciclaje de aceites y grasas comestibles": 106,
+        "Reciclaje de caucho y goma": 1,
+        "Reciclaje de cenizas volantes de carbón": 4,
+        "Reciclaje de escombros y carpeta asfáltica": 81,
+        "Reciclaje de filtros de cigarrillo de descarte industrial.": 8,
+        "Reciclaje de madera que no contiene sustancias peligrosas": 2,
+        "Reciclaje de metales": 2777,
+        "Reciclaje de papel, cartón y productos de papel": 1906,
+        "Reciclaje de plásticos": 2881,
+        "Reciclaje de residuos de pastas y/o productos alimenticios para consumo animal": 333,
+        "Reciclaje de residuos hidrobiológicos para consumo animal": 414,
+        "Reciclaje de restos de animal para consumo animal": 122,
+        "Reciclaje de textiles": 15,
+        "Reciclaje de vidrio": 553,
+        "Reducción de residuos orgánicos en base a larvas de insectos": 94,
+        "Relleno sanitario": 8486,
+        "Residuos Voluminosos": 45,
+        "Residuos municipales asimilables a domiciliarios": 170,
+        "Sitio de Escombros de la Construcción": 1321,
+        "Vertedero": 2125,
+        "Área de Disposición Controlada": 215
+      }
+    },
+    "years": {
+      "2024": 39395
+    }
+  },
+  "recycling_rule": "Word reciclaje in a treatment label at any level. Other valorización labels are not assumed to be recycling.",
+  "scope": "Independent worksheet profiles. Rows are declarations or waste lines, and pair counts represent reported connections rather than verified reuse.",
+  "wood_rule": "Word madera in the LER waste description; may include mixtures or treated wood."
+}

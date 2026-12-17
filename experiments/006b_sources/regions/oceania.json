@@ -1,0 +1,93 @@
+[
+  {
+    "name": "ASPIRE resource exchange",
+    "geography": "Australia",
+    "language": "English",
+    "role": "discovery",
+    "evidence": "Business marketplace listings and matching of unwanted materials to potential users and recyclers",
+    "scale": "Not established",
+    "access": "Online marketplace; visibility and access conditions for listings require verification",
+    "rights": "Unconfirmed",
+    "limitation": "Listings or matches alone do not prove that material was transferred or reused.",
+    "url": "https://www.csiro.au/en/research/technology-space/ai/aspire",
+    "resource": ""
+  },
+  {
+    "name": "Circulate NSW Industrial Ecology Program",
+    "geography": "New South Wales, Australia",
+    "language": "English",
+    "role": "exchange",
+    "evidence": "Program project case studies, participants, material types and reported landfill diversion",
+    "scale": "61 projects; over 115,000 tonnes diverted, program total",
+    "access": "Public programme webpage with downloadable case studies",
+    "rights": "Unconfirmed",
+    "limitation": "Diversion includes recovery and recycling; project totals do not establish reuse quantities or a complete transaction database.",
+    "url": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/business-government-recycling/circulate-business",
+    "resource": ""
+  },
+  {
+    "name": "Circulate Industrial Ecology Grant Program project register",
+    "geography": "New South Wales, Australia",
+    "language": "English",
+    "role": "discovery",
+    "evidence": "Funded project descriptions, recipients, grants and proposed material recovery activities",
+    "scale": "Not established",
+    "access": "Public HTML project tables",
+    "rights": "Unconfirmed",
+    "limitation": "Grant descriptions may describe intended activities rather than completed material flows.",
+    "url": "https://www.epa.nsw.gov.au/Working-together/Grants/business-recycling/circulate-grant",
+    "resource": ""
+  },
+  {
+    "name": "National Waste and Resource Recovery Database 2024",
+    "geography": "Australia",
+    "language": "English",
+    "role": "supply",
+    "evidence": "Tonnes of waste generation, recovery and fate by material, waste stream, jurisdiction and year",
+    "scale": "2006–07 to 2022–23. Database sheet inspected. 15,057 rows with year, jurisdiction, type and tonnes across 14 reporting years and 81 type labels.",
+    "access": "Public downloadable Excel workbook and national report data viewers",
+    "rights": "Unconfirmed",
+    "limitation": "State and national rows coexist. Filter the geographic level and headline-scope flags before summing. Does not identify individual suppliers or recipients.",
+    "url": "https://www.dcceew.gov.au/environment/protection/waste/publication/national-waste-resource-recovery-report-2024",
+    "resource": "https://data.gov.au/data/dataset/32412c88-2a44-4aeb-856b-b717e34e0d27/resource/a109a9e5-8945-4de6-8951-e2d687586e5d/download/national-waste-and-resource-recovery-database-2024.xlsx"
+  },
+  {
+    "name": "Waste facilities and disposal",
+    "geography": "New Zealand",
+    "language": "English",
+    "role": "supply",
+    "evidence": "Waste disposal facility reporting and disposal quantities under the waste levy reporting system",
+    "scale": "Not established",
+    "access": "Public government webpage and waste statistics dashboards",
+    "rights": "Unconfirmed",
+    "limitation": "Disposal data does not measure material available for reuse; facility coverage changed as reporting expanded.",
+    "url": "https://environment.govt.nz/facts-and-science/waste/waste-facilities-and-disposal/",
+    "resource": ""
+  },
+  {
+    "name": "New Zealand waste statistics dashboard",
+    "geography": "New Zealand",
+    "language": "English",
+    "role": "context",
+    "evidence": "Waste management statistics including facilities registered with the Online Waste Levy System and waste sector emissions",
+    "scale": "Not established",
+    "access": "Public interactive dashboard; downloadable data and machine access require verification",
+    "rights": "Unconfirmed",
+    "limitation": "Levy data covers regulated facilities and cannot establish individual reuse exchanges.",
+    "url": "https://environment.govt.nz/facts-and-science/waste/waste-statistics/",
+    "resource": ""
+  },
+  {
+    "name": "SPREP Pacific Environment Data Portal waste audit",
+    "geography": "Pacific region",
+    "language": "English",
+    "role": "context",
+    "evidence": "Waste audit report listed by the Secretariat of the Pacific Regional Environment Programme.",
+    "scale": "2025 listing",
+    "access": "Portal with PDF resource.",
+    "rights": "SPREP Public Licence as listed",
+    "limitation": "Check the actual audit window. Portal dates and the month in the description differ. Regional listing does not establish island-level coverage.",
+    "url": "https://pacific-data.sprep.org/dataset/waste-audit-2025",
+    "resource": ""
+  }
+]

@@ -1,5 +1,9 @@
 # Circular
 
+**006B · Worldwide data search** — We catalogued 64 sources and inspected six files. Chile's 2025 industrial waste records link 32,552 distinct pairs of facilities reporting positive tonnage. Generators reported sending nonhazardous wood to five destinations for recycling. We will check what they produce before using these cases. Training is unchanged.
+
+[Read the findings](experiments/006b_sources/README.md) · [Explore the catalogue](experiments/006b_sources/sources.csv)
+
 **Experiment 006** — With 14 European examples added, similarity search found the recorded activity in 9 of 16 Japanese cases, up from 5. All four gains involved new activity labels. The model also suggested a glass processor for wood offcuts. We will test material compatibility before treating suggestions as leads.
 
 [Read the transfer test](experiments/006_transfer/README.md) · [Review the inputs](experiments/006_transfer/lock.json) · [Run 006](experiments/006_transfer/README.md#reproduce)

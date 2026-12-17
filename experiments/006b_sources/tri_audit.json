@@ -1,0 +1,23 @@
+{
+  "archive_sha256": "04b1e19daa7e4844ae6bdaf6de2d198024037db25c28e949f5ff2f909bd97e97",
+  "distinct_plausible_rcra_receiver_ids": 3695,
+  "distinct_reporting_trifids": 12857,
+  "distinct_trifid_to_plausible_rcra_receiver_id_pairs": 24838,
+  "header_date_token": "20261021",
+  "limitations": [
+    "Counts refer to chemical-by-reported-offsite-location records, not shipments, businesses, or verified supply matches.",
+    "Names count as reported when nonblank and outside a short list of generic placeholders. Names and identities are not independently verified.",
+    "RCRA IDs are screened for two letters, one alphanumeric character, and nine digits, excluding repeated-digit suffixes. This is a conservative format check with no registry validation or inferred IDs.",
+    "The method columns identify reported off-site management categories and units such as pounds or grams via the unit field. BOE columns indicate basis of estimate. No quantities are summed.",
+    "Recovery and recycling labels can include brokers and do not confirm final use by the named receiver. TRI covers reportable chemicals under applicable thresholds rather than total material or waste mass."
+  ],
+  "member": "US_3a_2024.txt",
+  "reporting_year": 2024,
+  "rows": 107613,
+  "rows_by_reported_unit": {
+    "GRAMS": 286,
+    "POUNDS": 107327
+  },
+  "rows_with_plausible_rcra_receiver_id": 84396,
+  "rows_with_reported_receiver_name": 107613
+}
