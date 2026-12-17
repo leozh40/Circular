@@ -1,0 +1,16 @@
+{
+  "2024": {
+    "included": 234240,
+    "ineligible": 7447,
+    "read": 241687,
+    "sha256": "40a038ef66cd66170ab9b04097c05a6c11862cd5e3720b5916148fe620176c13",
+    "source_sha256": "d027976f501dba2d152bffb87734980d491ff9f18940394142079a2c0c97ffcb"
+  },
+  "2025": {
+    "included": 252403,
+    "ineligible": 8608,
+    "read": 261011,
+    "sha256": "be0aa328ecbd7bcf587593347277c687741f08c79e184a83a7c40c42e7d80c4f",
+    "source_sha256": "8eecb7b48ca84bd02e0646e605257c466cd543a585f295d327245513505df0dc"
+  }
+}

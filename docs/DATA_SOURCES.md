@@ -1,5 +1,9 @@
 # Data sources and permissions
 
+## 006D · Training choices
+
+[Source decisions and five wood destination checks](../experiments/006d_retrain/README.md#how-we-used-the-source-evidence). Only the two Chilean generator releases entered the destination fits. Eight [case annotations](../experiments/006d_retrain/additions.json) entered the separate recipient activity experiment. The staged US and vocabulary sources stayed out of both models.
+
 ## 006C · Local review files
 
 [Extraction rules, provenance, translation limits and checksums](../experiments/006c_pipeline/README.md). The three staged files are excluded from Git and model training. Use 006D to decide eligibility by task.

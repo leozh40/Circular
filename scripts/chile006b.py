@@ -15,7 +15,7 @@ FIELDS = {"cantidad_toneladas", "año", "tipo_recepcion", "rol_establecimiento",
 WASTE_CODE = re.compile(r"^(\d{2}\s+\d{2}\s+\d{2}\s*\*?)\s*\|")
 
 
-def workbook_rows(path):
+def workbook_rows(path, fields=FIELDS):
     """Parse the Datos worksheet without retaining worksheet elements."""
     with ZipFile(path) as book:
         sheets = ET.fromstring(book.read("xl/workbook.xml"))
@@ -48,9 +48,9 @@ def workbook_rows(path):
                         value = "".join(t.text or "" for t in cell.iterfind(".//{*}t"))
                     values[column] = value.strip()
                 if columns is None:
-                    columns = {column: name for column, name in values.items() if name in FIELDS}
-                    if set(columns.values()) != FIELDS:
-                        raise ValueError(f"Missing audit columns: {sorted(FIELDS - set(columns.values()))}")
+                    columns = {column: name for column, name in values.items() if name in fields}
+                    if set(columns.values()) != fields:
+                        raise ValueError(f"Missing audit columns: {sorted(fields - set(columns.values()))}")
                 elif values.get(next(c for c, n in columns.items() if n == "año")):
                     yield {columns[column]: value for column, value in values.items()}
                 sheet_data.remove(element)

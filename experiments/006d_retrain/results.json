@@ -1,0 +1,700 @@
+{
+  "protocol_sha256": "e189cb3b48dbb1884279a4c7731b9f79a90688f3bdb14ed178ef67941921a6d1",
+  "destinations": {
+    "forward_2024": {
+      "train": {
+        "rows": 234240,
+        "questions": 29272,
+        "unique_question_destination_pairs": 42999,
+        "multi_answer_questions": 8454,
+        "distinct_origins": 8982,
+        "distinct_codes": 301,
+        "distinct_destinations": 862
+      },
+      "test": {
+        "rows": 12300,
+        "questions": 2755,
+        "unique_question_destination_pairs": 3465,
+        "multi_answer_questions": 504,
+        "distinct_origins": 1384,
+        "distinct_codes": 156,
+        "distinct_destinations": 416
+      },
+      "coverage": {
+        "questions_with_seen_code": 2622,
+        "questions_with_seen_region_code": 2399,
+        "questions_with_seen_commune_code": 2002,
+        "questions_with_any_seen_destination": 2698,
+        "questions_with_only_seen_destinations": 2665,
+        "questions_with_unseen_destination": 90,
+        "unseen_destination_pairs": 93,
+        "seen_destination_pairs": 3372,
+        "distinct_test_codes_seen_in_train": 136,
+        "distinct_unseen_destinations": 38
+      },
+      "metrics": {
+        "popularity": {
+          "top1_hits": 121,
+          "top5_hits": 300,
+          "reciprocal_rank_sum": 184.66666666666677,
+          "top1": 0.043920145190562615,
+          "top5": 0.1088929219600726,
+          "mrr5": 0.06702964307320028
+        },
+        "code": {
+          "top1_hits": 348,
+          "top5_hits": 936,
+          "reciprocal_rank_sum": 557.9166666666661,
+          "top1": 0.12631578947368421,
+          "top5": 0.3397459165154265,
+          "mrr5": 0.20251058681185702
+        },
+        "region_code": {
+          "top1_hits": 772,
+          "top5_hits": 1561,
+          "reciprocal_rank_sum": 1069.7666666666705,
+          "top1": 0.28021778584392015,
+          "top5": 0.566606170598911,
+          "mrr5": 0.38830006049606913
+        },
+        "commune_code": {
+          "top1_hits": 874,
+          "top5_hits": 1619,
+          "reciprocal_rank_sum": 1161.5000000000023,
+          "top1": 0.31724137931034485,
+          "top5": 0.5876588021778585,
+          "mrr5": 0.4215970961887486
+        },
+        "ml": {
+          "top1_hits": 771,
+          "top5_hits": 1567,
+          "reciprocal_rank_sum": 1073.6166666666709,
+          "top1": 0.27985480943738655,
+          "top5": 0.5687840290381125,
+          "mrr5": 0.38969751966122357
+        }
+      },
+      "ml_vs_baselines": {
+        "popularity": {
+          "top1": {
+            "wins": 685,
+            "losses": 35,
+            "ties": 2035
+          },
+          "top5": {
+            "wins": 1309,
+            "losses": 42,
+            "ties": 1404
+          },
+          "mrr5": {
+            "wins": 1416,
+            "losses": 83,
+            "ties": 1256
+          }
+        },
+        "code": {
+          "top1": {
+            "wins": 542,
+            "losses": 119,
+            "ties": 2094
+          },
+          "top5": {
+            "wins": 810,
+            "losses": 179,
+            "ties": 1766
+          },
+          "mrr5": {
+            "wins": 1071,
+            "losses": 333,
+            "ties": 1351
+          }
+        },
+        "region_code": {
+          "top1": {
+            "wins": 215,
+            "losses": 216,
+            "ties": 2324
+          },
+          "top5": {
+            "wins": 278,
+            "losses": 272,
+            "ties": 2205
+          },
+          "mrr5": {
+            "wins": 517,
+            "losses": 547,
+            "ties": 1691
+          }
+        },
+        "commune_code": {
+          "top1": {
+            "wins": 192,
+            "losses": 295,
+            "ties": 2268
+          },
+          "top5": {
+            "wins": 245,
+            "losses": 297,
+            "ties": 2213
+          },
+          "mrr5": {
+            "wins": 448,
+            "losses": 659,
+            "ties": 1648
+          }
+        }
+      },
+      "strongest_local_lookup_by_mrr5": "commune_code",
+      "ml_vs_strongest_local_lookup": {
+        "top1": {
+          "wins": 192,
+          "losses": 295,
+          "ties": 2268
+        },
+        "top5": {
+          "wins": 245,
+          "losses": 297,
+          "ties": 2213
+        },
+        "mrr5": {
+          "wins": 448,
+          "losses": 659,
+          "ties": 1648
+        }
+      }
+    },
+    "concurrent_2025": {
+      "train": {
+        "rows": 240103,
+        "questions": 30945,
+        "unique_question_destination_pairs": 44695,
+        "multi_answer_questions": 8877,
+        "distinct_origins": 7976,
+        "distinct_codes": 321,
+        "distinct_destinations": 925
+      },
+      "test": {
+        "rows": 12300,
+        "questions": 2755,
+        "unique_question_destination_pairs": 3465,
+        "multi_answer_questions": 504,
+        "distinct_origins": 1384,
+        "distinct_codes": 156,
+        "distinct_destinations": 416
+      },
+      "coverage": {
+        "questions_with_seen_code": 2749,
+        "questions_with_seen_region_code": 2683,
+        "questions_with_seen_commune_code": 2263,
+        "questions_with_any_seen_destination": 2732,
+        "questions_with_only_seen_destinations": 2726,
+        "questions_with_unseen_destination": 29,
+        "unseen_destination_pairs": 29,
+        "seen_destination_pairs": 3436,
+        "distinct_test_codes_seen_in_train": 150,
+        "distinct_unseen_destinations": 21
+      },
+      "metrics": {
+        "popularity": {
+          "top1_hits": 121,
+          "top5_hits": 335,
+          "reciprocal_rank_sum": 191.48333333333318,
+          "top1": 0.043920145190562615,
+          "top5": 0.12159709618874773,
+          "mrr5": 0.06950393224440406
+        },
+        "code": {
+          "top1_hits": 482,
+          "top5_hits": 1090,
+          "reciprocal_rank_sum": 702.4166666666686,
+          "top1": 0.17495462794918332,
+          "top5": 0.3956442831215971,
+          "mrr5": 0.2549606775559595
+        },
+        "region_code": {
+          "top1_hits": 940,
+          "top5_hits": 1862,
+          "reciprocal_rank_sum": 1282.0833333333333,
+          "top1": 0.3411978221415608,
+          "top5": 0.6758620689655173,
+          "mrr5": 0.46536600120992133
+        },
+        "commune_code": {
+          "top1_hits": 1028,
+          "top5_hits": 1879,
+          "reciprocal_rank_sum": 1346.6000000000001,
+          "top1": 0.37313974591651544,
+          "top5": 0.682032667876588,
+          "mrr5": 0.4887840290381126
+        },
+        "ml": {
+          "top1_hits": 871,
+          "top5_hits": 1686,
+          "reciprocal_rank_sum": 1167.9000000000028,
+          "top1": 0.3161524500907441,
+          "top5": 0.611978221415608,
+          "mrr5": 0.42392014519056365
+        }
+      },
+      "ml_vs_baselines": {
+        "popularity": {
+          "top1": {
+            "wins": 782,
+            "losses": 32,
+            "ties": 1941
+          },
+          "top5": {
+            "wins": 1380,
+            "losses": 29,
+            "ties": 1346
+          },
+          "mrr5": {
+            "wins": 1530,
+            "losses": 71,
+            "ties": 1154
+          }
+        },
+        "code": {
+          "top1": {
+            "wins": 506,
+            "losses": 117,
+            "ties": 2132
+          },
+          "top5": {
+            "wins": 774,
+            "losses": 178,
+            "ties": 1803
+          },
+          "mrr5": {
+            "wins": 1052,
+            "losses": 353,
+            "ties": 1350
+          }
+        },
+        "region_code": {
+          "top1": {
+            "wins": 185,
+            "losses": 254,
+            "ties": 2316
+          },
+          "top5": {
+            "wins": 181,
+            "losses": 357,
+            "ties": 2217
+          },
+          "mrr5": {
+            "wins": 462,
+            "losses": 669,
+            "ties": 1624
+          }
+        },
+        "commune_code": {
+          "top1": {
+            "wins": 165,
+            "losses": 322,
+            "ties": 2268
+          },
+          "top5": {
+            "wins": 171,
+            "losses": 364,
+            "ties": 2220
+          },
+          "mrr5": {
+            "wins": 404,
+            "losses": 759,
+            "ties": 1592
+          }
+        }
+      },
+      "strongest_local_lookup_by_mrr5": "commune_code",
+      "ml_vs_strongest_local_lookup": {
+        "top1": {
+          "wins": 165,
+          "losses": 322,
+          "ties": 2268
+        },
+        "top5": {
+          "wins": 171,
+          "losses": 364,
+          "ties": 2220
+        },
+        "mrr5": {
+          "wins": 404,
+          "losses": 759,
+          "ties": 1592
+        }
+      }
+    },
+    "posthoc_recycling": {
+      "train": {
+        "rows": 234240,
+        "questions": 29272,
+        "unique_question_destination_pairs": 42999,
+        "multi_answer_questions": 8454,
+        "distinct_origins": 8982,
+        "distinct_codes": 301,
+        "distinct_destinations": 862
+      },
+      "test": {
+        "rows": 2679,
+        "questions": 741,
+        "unique_question_destination_pairs": 846,
+        "multi_answer_questions": 88,
+        "distinct_origins": 484,
+        "distinct_codes": 107,
+        "distinct_destinations": 163
+      },
+      "coverage": {
+        "questions_with_seen_code": 688,
+        "questions_with_seen_region_code": 630,
+        "questions_with_seen_commune_code": 503,
+        "questions_with_any_seen_destination": 727,
+        "questions_with_only_seen_destinations": 721,
+        "questions_with_unseen_destination": 20,
+        "unseen_destination_pairs": 20,
+        "seen_destination_pairs": 826,
+        "distinct_test_codes_seen_in_train": 93,
+        "distinct_unseen_destinations": 9
+      },
+      "metrics": {
+        "popularity": {
+          "top1_hits": 2,
+          "top5_hits": 53,
+          "reciprocal_rank_sum": 16.316666666666666,
+          "top1": 0.002699055330634278,
+          "top5": 0.07152496626180836,
+          "mrr5": 0.022019793072424652
+        },
+        "code": {
+          "top1_hits": 140,
+          "top5_hits": 304,
+          "reciprocal_rank_sum": 197.13333333333324,
+          "top1": 0.18893387314439947,
+          "top5": 0.41025641025641024,
+          "mrr5": 0.26603688708951856
+        },
+        "region_code": {
+          "top1_hits": 183,
+          "top5_hits": 379,
+          "reciprocal_rank_sum": 257.2833333333334,
+          "top1": 0.24696356275303644,
+          "top5": 0.5114709851551957,
+          "mrr5": 0.3472109761583447
+        },
+        "commune_code": {
+          "top1_hits": 185,
+          "top5_hits": 365,
+          "reciprocal_rank_sum": 255.48333333333352,
+          "top1": 0.2496626180836707,
+          "top5": 0.4925775978407557,
+          "mrr5": 0.344781826360774
+        },
+        "ml": {
+          "top1_hits": 126,
+          "top5_hits": 302,
+          "reciprocal_rank_sum": 191.7666666666667,
+          "top1": 0.1700404858299595,
+          "top5": 0.407557354925776,
+          "mrr5": 0.2587944219523167
+        }
+      },
+      "ml_vs_baselines": {
+        "popularity": {
+          "top1": {
+            "wins": 126,
+            "losses": 2,
+            "ties": 613
+          },
+          "top5": {
+            "wins": 270,
+            "losses": 21,
+            "ties": 450
+          },
+          "mrr5": {
+            "wins": 292,
+            "losses": 24,
+            "ties": 425
+          }
+        },
+        "code": {
+          "top1": {
+            "wins": 43,
+            "losses": 57,
+            "ties": 641
+          },
+          "top5": {
+            "wins": 101,
+            "losses": 103,
+            "ties": 537
+          },
+          "mrr5": {
+            "wins": 134,
+            "losses": 169,
+            "ties": 438
+          }
+        },
+        "region_code": {
+          "top1": {
+            "wins": 20,
+            "losses": 77,
+            "ties": 644
+          },
+          "top5": {
+            "wins": 48,
+            "losses": 125,
+            "ties": 568
+          },
+          "mrr5": {
+            "wins": 84,
+            "losses": 210,
+            "ties": 447
+          }
+        },
+        "commune_code": {
+          "top1": {
+            "wins": 20,
+            "losses": 79,
+            "ties": 642
+          },
+          "top5": {
+            "wins": 59,
+            "losses": 122,
+            "ties": 560
+          },
+          "mrr5": {
+            "wins": 89,
+            "losses": 205,
+            "ties": 447
+          }
+        }
+      },
+      "strongest_local_lookup_by_mrr5": "region_code",
+      "ml_vs_strongest_local_lookup": {
+        "top1": {
+          "wins": 20,
+          "losses": 77,
+          "ties": 644
+        },
+        "top5": {
+          "wins": 48,
+          "losses": 125,
+          "ties": 568
+        },
+        "mrr5": {
+          "wins": 84,
+          "losses": 210,
+          "ties": 447
+        }
+      }
+    }
+  },
+  "activities": {
+    "training": {
+      "006": {
+        "questions": 134,
+        "labels": 73
+      },
+      "006d": {
+        "questions": 142,
+        "labels": 75
+      }
+    },
+    "new_projects": 6,
+    "fresh": {
+      "006": {
+        "questions": 5,
+        "covered": 3,
+        "known_material": 0,
+        "frequency": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "exact_material": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "semantic_max_cosine": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.2,
+          "mrr_at_5": 0.06666666666666667
+        },
+        "minilm_ridge": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        }
+      },
+      "006d": {
+        "questions": 5,
+        "covered": 3,
+        "known_material": 0,
+        "frequency": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "exact_material": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "semantic_max_cosine": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.2,
+          "mrr_at_5": 0.06666666666666667
+        },
+        "minilm_ridge": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        }
+      },
+      "paired": {
+        "frequency": {
+          "wins": 0,
+          "losses": 0,
+          "project_mean_delta": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact_material": {
+          "wins": 0,
+          "losses": 0,
+          "project_mean_delta": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "semantic_max_cosine": {
+          "wins": 0,
+          "losses": 0,
+          "project_mean_delta": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "minilm_ridge": {
+          "wins": 0,
+          "losses": 0,
+          "project_mean_delta": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "japan_replay": {
+      "006": {
+        "questions": 16,
+        "covered": 12,
+        "known_material": 0,
+        "frequency": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.125,
+          "mrr_at_5": 0.08333333333333333
+        },
+        "exact_material": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.125,
+          "mrr_at_5": 0.08333333333333333
+        },
+        "semantic_max_cosine": {
+          "hits_at_1": 6,
+          "hits_at_5": 9,
+          "hit_at_5": 0.5625,
+          "mrr_at_5": 0.4583333333333333
+        },
+        "minilm_ridge": {
+          "hits_at_1": 5,
+          "hits_at_5": 8,
+          "hit_at_5": 0.5,
+          "mrr_at_5": 0.390625
+        }
+      },
+      "006d": {
+        "questions": 16,
+        "covered": 12,
+        "known_material": 0,
+        "frequency": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.125,
+          "mrr_at_5": 0.08333333333333333
+        },
+        "exact_material": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.125,
+          "mrr_at_5": 0.08333333333333333
+        },
+        "semantic_max_cosine": {
+          "hits_at_1": 7,
+          "hits_at_5": 10,
+          "hit_at_5": 0.625,
+          "mrr_at_5": 0.5052083333333334
+        },
+        "minilm_ridge": {
+          "hits_at_1": 5,
+          "hits_at_5": 9,
+          "hit_at_5": 0.5625,
+          "mrr_at_5": 0.421875
+        }
+      },
+      "paired": {
+        "frequency": {
+          "wins": 0,
+          "losses": 0,
+          "project_mean_delta": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "exact_material": {
+          "wins": 0,
+          "losses": 0,
+          "project_mean_delta": 0.0,
+          "bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "semantic_max_cosine": {
+          "wins": 1,
+          "losses": 0,
+          "project_mean_delta": 0.0625,
+          "bootstrap_95": [
+            0.0,
+            0.1875
+          ]
+        },
+        "minilm_ridge": {
+          "wins": 1,
+          "losses": 0,
+          "project_mean_delta": 0.0625,
+          "bootstrap_95": [
+            0.0,
+            0.1875
+          ]
+        }
+      }
+    }
+  }
+}

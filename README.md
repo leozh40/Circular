@@ -1,5 +1,9 @@
 # Circular
 
+**006D · Retraining and reported destinations** — Adding eight cases improved the Japanese replay by one hit but gave no gain on five fresh questions. In Chile, looking up local history by municipality and waste code found a reported destination in 58.8% of first-five lists, compared with 56.9% for Naive Bayes. Keep 006 as the reference.
+
+[Read both experiments](experiments/006d_retrain/README.md) · [Check scores](experiments/006d_retrain/results.json) · [Roadmap](docs/ROADMAP.md)
+
 **006C · Extraction, translation and cleaning** — We prepared Chilean waste reports, US chemical transfers and a research vocabulary as separate local review files. The model is unchanged. Next comes 006D, where we select suitable evidence and test retraining.
 
 [Inspect the pipeline results](experiments/006c_pipeline/README.md) · [Original experiment sequence](docs/ROADMAP.md)
