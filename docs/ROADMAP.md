@@ -15,7 +15,8 @@
 | [008](../experiments/008_neural_ranking/README.md) | Compare neural ranking with simpler methods across four material families | Complete |
 | [008B](../experiments/008b_material_names/README.md) | Test material name normalisation on paired published descriptions | Complete |
 | [008C](../experiments/008c_material_properties/README.md) | Test whether known material form and condition improve wood and fibre ranking | Complete |
-| 008D | Add verified wood training examples and compare on fresh projects from separate organisations | Proposed |
+| [008D](../experiments/008d_wood_training/README.md) | Add wood training examples and compare on fresh projects from separate organisations | Complete |
+| 008E | Check performance on a wider mix of materials and test whether limiting the new examples to wood queries prevents losses elsewhere | Proposed |
 
 Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.
 
