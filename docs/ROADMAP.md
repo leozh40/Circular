@@ -8,8 +8,8 @@
 | [006B](../experiments/006b_sources/README.md) | Discover and audit worldwide sources | Complete |
 | [006C](../experiments/006c_pipeline/README.md) | Automate extraction, translation and cleaning | Complete for three initial sources |
 | [006D](../experiments/006d_retrain/README.md) | Import eligible examples, retrain and compare against 006 | Complete |
-| 007 | Build the evidence graph and test material compatibility | Next |
-| 008 | Evaluate advanced neural ranking against simpler methods | Planned |
+| [007](../experiments/007_compatibility/README.md) | Build the evidence graph and test material compatibility | Complete |
+| 008 | Check wording stability and activity coverage before comparing neural rankings with simpler methods | Next |
 
 Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.
 

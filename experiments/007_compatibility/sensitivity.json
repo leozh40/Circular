@@ -1,0 +1,54 @@
+{
+  "006": [
+    {
+      "material": "stabilized incinerator bottom ash",
+      "family": "ash",
+      "before_rank": 6,
+      "after_rank_at_5": 1
+    },
+    {
+      "material": "stabilised incinerator bottom ash",
+      "family": "ash",
+      "before_rank": 6,
+      "after_rank_at_5": 1
+    },
+    {
+      "material": "treated incinerator bottom ash",
+      "family": "unknown",
+      "before_rank": 6,
+      "after_rank_at_5": 0
+    },
+    {
+      "material": "incinerator bottom ash",
+      "family": "ash",
+      "before_rank": 7,
+      "after_rank_at_5": 1
+    }
+  ],
+  "006d": [
+    {
+      "material": "stabilized incinerator bottom ash",
+      "family": "ash",
+      "before_rank": 7,
+      "after_rank_at_5": 1
+    },
+    {
+      "material": "stabilised incinerator bottom ash",
+      "family": "ash",
+      "before_rank": 6,
+      "after_rank_at_5": 1
+    },
+    {
+      "material": "treated incinerator bottom ash",
+      "family": "unknown",
+      "before_rank": 6,
+      "after_rank_at_5": 0
+    },
+    {
+      "material": "incinerator bottom ash",
+      "family": "ash",
+      "before_rank": 8,
+      "after_rank_at_5": 1
+    }
+  ]
+}
