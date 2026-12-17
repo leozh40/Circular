@@ -44,7 +44,7 @@ The [rules](../../scripts/names008b.py) use 179 training names, 48 training alia
 
 ## Reproduction and verification
 
-The first local run screened the cases against 1,092 prior records and completed before the workspace disconnected. The scores here come from an independent rebuild. The original output file was unavailable for a direct comparison. Zenodo denied access to the SYMBA workbook during the rebuild, so only 927 prior records could be rescreened. The 165 unavailable records are context for overlap screening. They supply no training rows.
+The original local run and the full local replay screened all 1,092 earlier records. An independent rebuild had access to 927 records because the SYMBA workbook was unavailable. The other 165 records only contribute to overlap screening. After recovering the original run, we verified that the scores and comparison CSV checksum matched the rebuild. The full local suite passed all 144 tests, including the five skipped in the rebuild.
 
 Using the previous project list with the archived MAESTRI workbook and annotations reproduced the two 007B group indexes and review CSV byte for byte. The 007C training set, test set and training wordings matched their published SHA-256 checksums. The historical recipient table and MiniLM files passed their fingerprint checks. The rebuilt rankers reproduced 008 scores for both wordings and each recorded seed. Repeated 008B fits gave identical results and comparison CSVs. The rebuild used Python 3.12, CPU PyTorch 2.11.0, NumPy 2.4.2 and Transformers 5.4.0.
 

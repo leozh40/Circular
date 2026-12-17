@@ -1,0 +1,8 @@
+{
+  "experiments/008c_material_properties/protocol.md": "196c2ce6eb0f1aed85de56ee2bd5a9466e2c6927a45d84e6893f72d5cf93f84f",
+  "experiments/008c_material_properties/cases.json": "8e9f2523a2e78230dd7bf5b6d9a09a3fb5166ab05589e4611c9eeb833eec05a3",
+  "experiments/008b_material_names/results.json": "8e700edd50f91d8fb9af0e3c018d5568d6073d357a02b68d4a39bceec5d33993",
+  "experiments/008b_material_names/lock.json": "1c28fd0b05a67ae659bb2af6d2f988f96357f5167f903a38973c23238ac583b7",
+  "scripts/evaluate008b.py": "b24221e2ae1e47c1bd9dc8a3189024d5c3c73b0e05425e15617d8b51b8310109",
+  "scripts/ranking007d.py": "d19dfd716db58efe9559c5355635b5f3b8509fad720ae4e674616e301c3f7264"
+}

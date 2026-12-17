@@ -1,5 +1,9 @@
 # Circular
 
+**008C · Material form and condition** — The neural ranker found the documented activity in its top five for 4 of 16 new projects with the material name and 4 of 16 with added details. It gained cashmere recycling and lost the coffee-cup paper mill. All eight wood cases missed. Keep 006 as the reference.
+
+[Review the wood misses](experiments/008c_material_properties/README.md) · [Inspect the cases](experiments/008c_material_properties/cases.json) · [Compare the scores](experiments/008c_material_properties/results.json)
+
 **008B · Material names** — On 16 new projects, the neural ranker found the documented activity in its top five for both published descriptions in 7 cases. Normalising the names changed 14 descriptions and left the same seven hits. The default model is unchanged.
 
 [Review the paired test](experiments/008b_material_names/README.md) · [Compare the source descriptions](experiments/008b_material_names/cases.json) · [Check the results](experiments/008b_material_names/results.json)
@@ -139,7 +143,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/008c-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/008d-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 
