@@ -1,6 +1,10 @@
 # Circular
 
-**007C · Data preparation** — We prepared 66 additional training questions and reserved 26 questions from 14 other projects for testing. The expanded vocabulary contains a possible answer for 16 of 26, up from 12. The next experiment will measure ranking accuracy.
+**007D · Retraining** — Adding 66 training questions raised similarity search from 4/26 to 6/26 top-five hits. Both gains involved CO₂ going to greenhouses. Exact lookup with a frequency fallback also scored 6/26. Keep 006 as the reference.
+
+[Review the experiment](experiments/007d_retraining/README.md) · [Inspect the scores](experiments/007d_retraining/results.json) · [Roadmap](docs/ROADMAP.md)
+
+**007C · Data preparation** — We prepared 66 additional training questions and reserved 26 questions from 14 other projects for testing. The expanded vocabulary contains a possible answer for 16 of 26, up from 12.
 
 [Review the split](experiments/007c_preparation/README.md) · [See the decisions](experiments/007c_preparation/review.csv) · [Check the counts](experiments/007c_preparation/results.json)
 
@@ -127,7 +131,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/007d-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/008-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 
