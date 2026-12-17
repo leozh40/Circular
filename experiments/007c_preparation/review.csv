@@ -1,0 +1,195 @@
+group,role,activity_override,material_override,reason
+1,reuse,,,
+2,water,petrochemical manufacturing,,The output is process water delivered to petrochemical facilities.
+3,water,,,
+4,feedstock,,,
+5,feedstock,,,
+6,feedstock,,,
+7,hold,,,Several outcomes including fuel and bedding. No specific recipient activity.
+8,feedstock,,,
+9,reuse,,,
+10,processing,solvent recycling,,
+11,feedstock,construction materials production,,
+12,processing,,,
+13,processing,,,
+14,heat_power,district heating,,
+15,feedstock,construction,,
+16,feedstock,,,
+17,heat_power,district heating,,
+18,fuel,power plant,,
+19,feedstock,,,
+20,feedstock,,,
+21,feedstock,,,
+22,heat_power,district heating,,
+23,heat_power,,,
+24,heat_power,paper mill,,
+25,feedstock,construction materials production,,
+26,water,aquaculture,,
+27,heat_power,,,
+28,heat_power,district heating,,
+29,feedstock,construction materials production,,Preserve the supplied wood history and the building material label.
+30,processing,,,
+31,hold,,,Unspecified recipients of surplus energy.
+32,reuse,,,
+33,heat_power,district heating,,
+34,processing,,,
+35,heat_power,district heating,,
+36,processing,,,Mixed use in kiln and briquettes. Retain for fuel product processing only.
+37,feedstock,construction,,
+38,feedstock,,,
+39,feedstock,animal feed,,
+40,feedstock,greenhouse cultivation,,
+41,feedstock,paper mill,,
+42,heat_power,,,
+43,heat_power,,,
+44,feedstock,construction,,
+45,feedstock,cement production,,
+46,feedstock,construction materials production,,
+47,reuse,,,
+48,feedstock,furniture manufacturing,,
+49,processing,,,
+50,heat_power,district heating,,
+51,heat_power,district heating,,
+52,feedstock,,,
+53,water,,,
+54,processing,,,
+55,feedstock,,,
+56,feedstock,,,
+57,feedstock,,,
+58,processing,,,
+59,heat_power,district heating,,
+60,heat_power,district heating,,
+61,feedstock,,,
+62,hold,,,Unresolved hotel identity across Irish furniture examples.
+63,reuse,wood product reuse,,Boxes are repurposed into other products. Do not label as packaging reuse.
+64,feedstock,coating and finishing,,
+65,water,,,
+66,feedstock,textile reuse,,
+67,feedstock,construction,,
+68,water,power plant,,
+69,feedstock,construction,,
+70,hold,,,Multiple downstream processes and agricultural uses cannot be attributed separately.
+71,fuel,,,
+72,feedstock,greenhouse cultivation,fertilizer plant residual carbon dioxide,
+73,heat_power,greenhouse cultivation,fertilizer plant residual heat,
+74,reuse,,,
+75,hold,,,Two manufacturers and two products without a recipient-specific assignment.
+76,feedstock,,,
+77,feedstock,,,
+78,reuse,,,
+79,fuel,,,
+80,feedstock,plastic industry,,
+81,feedstock,livestock farming,,
+82,heat_power,fruit juice concentrate manufacturing,,
+83,heat_power,paper mill,,
+84,hold,,,Input description does not identify the actual sludge mixture.
+85,heat_power,paper mill,,
+86,hold,,,The field says bagasse but the recipient received ash after combustion.
+87,fuel,,,
+88,feedstock,,,
+89,feedstock,,,
+90,processing,fertilizer production,,Keep original ETP abbreviation.
+91,feedstock,brick production,,
+92,feedstock,distilling,,
+93,hold,,,The recipient received electricity after digestion rather than husks.
+94,hold,,,The reported recipient receives heat and electricity after conversion.
+95,feedstock,animal feed,,
+96,fuel,,,
+97,processing,,,
+98,feedstock,firewood production,,
+99,water,chemical manufacturing,demineralized water,
+100,heat_power,chemical manufacturing,,
+101,heat_power,silica production,,
+102,heat_power,chemical manufacturing,,
+103,heat_power,silica production,,
+104,feedstock,greenhouse cultivation,carbon dioxide,
+105,heat_power,greenhouse cultivation,,
+106,processing,biogas production,,
+107,fuel,,,Heating a workshop does not establish wood use in metal fabrication.
+108,feedstock,algae cultivation,carbon dioxide,
+109,water,algae cultivation,,
+110,processing,animal feed,,
+111,processing,biofuel production,lignocellulosic biomass,Correct source spelling only.
+112,processing,biogas production,,
+113,hold,,blast furnace slag,Cement and construction combined without a resolved activity.
+114,heat_power,ammonia production,,
+115,hold,,,Cement and construction combined without a resolved activity.
+116,feedstock,,,
+117,hold,,blast furnace slag,Cement and construction combined without a resolved activity.
+118,fuel,ammonia production,blast furnace gas,
+119,feedstock,ammonia production,,Keep source abbreviation COG.
+120,hold,,,Cement and construction combined without a resolved activity.
+121,feedstock,,,
+122,heat_power,ammonia production,,
+123,heat_power,municipal heat supply,,Keep urban heat recipient at broad resolution.
+124,hold,,,Sinter ore field conflicts with carbonation process. Check original reference.
+125,hold,,,Cement and construction combined without a resolved activity.
+126,feedstock,,,
+127,water,,wastewater,
+128,water,power plant,,
+129,feedstock,construction,,
+130,heat_power,,,
+131,water,power plant,wastewater,
+132,hold,,,Separation required. The condition of the delivered fraction is unclear.
+133,feedstock,custom pvc products manufacturing,,
+134,feedstock,coffin manufacturing,,Wipes are used in finishing. The recipient is a coffin manufacturer.
+135,feedstock,coffin manufacturing,,
+136,water,algae cultivation,,
+137,water,fish farm,,
+138,water,,,
+139,feedstock,mushroom farming,,
+140,feedstock,,,
+141,hold,,wastewater,Wastewater marked as fuel for a digester. Confirm whether input or fuel.
+142,feedstock,,,
+143,feedstock,,,
+144,fuel,,,
+145,fuel,,,
+146,feedstock,,,
+147,feedstock,,,
+148,hold,,,Sugar beet context with bagasse label. Verify plant origin.
+149,hold,,,Agroindustry alone gives insufficient detail on the recipient activity.
+150,feedstock,,carbon dioxide,
+151,feedstock,,carbon dioxide,
+152,feedstock,greenhouse cultivation,carbon dioxide,
+153,heat_power,greenhouse cultivation,,
+154,feedstock,,,
+155,feedstock,construction,,
+156,feedstock,cosmetics manufacturing,,
+157,processing,biofuel production,,
+158,hold,,,Pellet composition and agricultural use unresolved.
+159,hold,,,Organic waste too broad to identify the stream or role.
+160,hold,,,Only a generic organic stream is specified.
+161,fuel,,,
+162,feedstock,agriculture,fertilizer,
+163,feedstock,cement production,,
+164,hold,,wastewater,Red mud washing conflicts with the listed power plant. Check direction.
+165,water,alumina production,,
+166,hold,,,Packaging site alone gives insufficient detail on gas use.
+167,hold,,,Unresolved clay-oil label and input identity.
+168,water,power plant,condensate water,
+169,feedstock,cement production,,
+170,feedstock,construction materials production,,
+171,hold,,,"Leftovers does not specify fibre, blend or form."
+172,water,port operations,,
+173,hold,,,Residue alone does not identify a material.
+174,feedstock,,metal scrap,
+175,feedstock,agriculture,,
+176,hold,,,Sludge does not establish a grade or composition.
+177,hold,,,Unresolved source spelling and identity of the feedstock.
+178,hold,,,Same unresolved description from brewing and distillation.
+179,processing,fertilizer production,,
+180,heat_power,aquaculture,,
+181,feedstock,,,
+182,hold,,,Waste residue does not identify a material.
+183,feedstock,cement production,,
+184,feedstock,citric acid production,,Correct the acid name only.
+185,feedstock,pulp and paper mills,,
+186,fuel,,,
+187,hold,,,Recovery process given in place of the copper-bearing input.
+188,hold,,,Recipient uses derived biogas. General waste is upstream.
+189,hold,,,Recipient uses derived biogas. General waste is upstream.
+190,hold,,,Recipient uses converted steam. The initial waste is unspecified.
+191,water,,,
+192,heat_power,,,
+193,heat_power,paper mill,,
+194,hold,,,Recovery process given in place of the zinc-bearing input.

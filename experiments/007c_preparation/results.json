@@ -1,0 +1,64 @@
+{
+  "parent_sha256": "fa7d6a726c63df758bdced92ad02afb611fcc4675d25faffb433ee63fd55bf49",
+  "distinct_training_pairs": 65,
+  "pairs_in_reference": 3,
+  "inputs": {
+    "experiments/007c_preparation/protocol.md": "a1431ab3424ac78ccad54f61cfba91f5a26b7b95b3e73c058303415aa2aa8b39",
+    "experiments/007c_preparation/review.csv": "195151d432e69cd6f9697b5d3ae6ee177b60814c5b1f6a1552fde149d65900f6",
+    "experiments/007c_preparation/aliases.csv": "d7f1b8f6984312c97bc1478a4dc5c845d23cf977e1004c550da8ce069b0dc108",
+    "scripts/prepare007c.py": "4e9007f462767caadb4f266365b3cc0f66bd51b14dde13365f12a9d733c2ffd3",
+    "scripts/labels005.py": "efba37474411811e13cd331b233198d524263bc27f1ac4a568ca792df8276b48",
+    "scripts/materials005.py": "513a0d26fbf4ecadfb6e2d816cf239898eef8ab257fd9377f194de7e636d3304",
+    "scripts/quality005.py": "575deb41cbe5c1ff184f90d476563cbc6f3d7dc4adcad319f9fb45f7508992ce",
+    "scripts/transfer006.py": "8c5908c2253ecdf6974812fd9712f8915e73f6fe86aa966beb5641c923d1b5e2"
+  },
+  "group_roles": {
+    "feedstock": 73,
+    "fuel": 11,
+    "heat_power": 32,
+    "hold": 36,
+    "processing": 17,
+    "reuse": 7,
+    "water": 18
+  },
+  "groups": 194,
+  "auxiliary_groups": 61,
+  "held_groups": 36,
+  "primary_groups": 97,
+  "train": {
+    "questions": 66,
+    "projects": 43,
+    "components": 35,
+    "materials": 57,
+    "activities": 45,
+    "multi_target": 2
+  },
+  "test": {
+    "questions": 26,
+    "projects": 14,
+    "components": 12,
+    "materials": 25,
+    "activities": 26,
+    "multi_target": 2
+  },
+  "training_wordings": 124,
+  "variant_rows": 58,
+  "distinct_variants": 48,
+  "training_weight": 66.0,
+  "reference_questions": 142,
+  "combined_questions": 208,
+  "reference_labels": 75,
+  "combined_labels": 110,
+  "test_known_input": 4,
+  "test_target_available_before": 12,
+  "test_target_available_after": 16,
+  "output_sha256": {
+    "train": "5ea3b0b9ce7ceedfb359e9f725a4e18e21ab7693c9acf62883e2ad03df0d7393",
+    "test": "712755804de73cbd01375ae6fd4bdd64563b791280803f9e91bd0e95a17fab2a",
+    "train_wordings": "6359d3555b5b70d5d8b2c4521bb2fd713d4230ea15babcb20c07d01bc089ed9c",
+    "auxiliary": "dbbf2c1453b9050e5e628805dd748fff9d62f985263a477238dd4e7547a174f6",
+    "hold": "143821d503429521823435970222cf138e8863e6369a533c4ec5d59dce697dca",
+    "coverage": "0f5ce7a88318911376522fe43f0544d3adabd8e087f37d25168fabd90316898b",
+    "review": "842d2efaca560a9c192d31de7d502349f4d862d7c76e5bade8f8ac45e303f855"
+  }
+}

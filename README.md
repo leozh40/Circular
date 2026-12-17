@@ -1,5 +1,9 @@
 # Circular
 
+**007C · Data preparation** — We prepared 66 additional training questions and reserved 26 questions from 14 other projects for testing. The expanded vocabulary contains a possible answer for 16 of 26, up from 12. The next experiment will measure ranking accuracy.
+
+[Review the split](experiments/007c_preparation/README.md) · [See the decisions](experiments/007c_preparation/review.csv) · [Check the counts](experiments/007c_preparation/results.json)
+
 **007B · International collection** — We screened 425 Cambridge exchange records and 177 source-linked case annotations. The first review queue contains 194 material and activity combinations across 83 project groups. A separate US register covers 542 landfill gas projects. Training is unchanged.
 
 [Review the collection](experiments/007b_collection/README.md) · [Inspect the audit](experiments/007b_collection/results.json) · [Roadmap](docs/ROADMAP.md)
@@ -123,7 +127,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/007c-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/007d-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 
