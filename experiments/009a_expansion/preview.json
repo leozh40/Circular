@@ -1,0 +1,595 @@
+{
+  "historyRows": 381,
+  "raw": 83,
+  "repeatedIds": 0,
+  "excluded": 7,
+  "pending": 7,
+  "overlap": 9,
+  "duplicates": 0,
+  "eligibleLinks": 60,
+  "questions": 58,
+  "components": 37,
+  "materials": 51,
+  "projects": 43,
+  "documents": 54,
+  "activities": 25,
+  "singletonActivitiesReached": 9,
+  "newActivities": 5,
+  "coverage": [
+    {
+      "activity": "activated carbon production",
+      "before": 5,
+      "additional": 0
+    },
+    {
+      "activity": "adhesive production",
+      "before": 3,
+      "additional": 0
+    },
+    {
+      "activity": "agriculture",
+      "before": 5,
+      "additional": 1
+    },
+    {
+      "activity": "alcohol production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "algae cultivation",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "alkali recovery",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "alumina production",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "aluminum profile production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "aluminum smelting",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "ammonia production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "animal by-product recovery",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "animal feed",
+      "before": 9,
+      "additional": 2
+    },
+    {
+      "activity": "architectural cladding manufacturing",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "asphalt plant",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "bag manufacturing",
+      "before": 2,
+      "additional": 2
+    },
+    {
+      "activity": "biofuel production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "biogas production",
+      "before": 3,
+      "additional": 0
+    },
+    {
+      "activity": "block production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "boiler operations",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "brewing",
+      "before": 3,
+      "additional": 1
+    },
+    {
+      "activity": "brick production",
+      "before": 4,
+      "additional": 0
+    },
+    {
+      "activity": "building repair",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "bulk handling",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "calcium carbonate production",
+      "before": 4,
+      "additional": 0
+    },
+    {
+      "activity": "cement production",
+      "before": 23,
+      "additional": 0
+    },
+    {
+      "activity": "cementitious material manufacturing",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "ceramics production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "chemical manufacturing",
+      "before": 1,
+      "additional": 1
+    },
+    {
+      "activity": "chlorine dioxide production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "citric acid production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "clinker production",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "coal fired power plant",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "coal gasification plant",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "coal mining",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "coating and finishing",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "coffee residue recovery",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "coffin manufacturing",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "cogeneration plant",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "compound fertilizer",
+      "before": 3,
+      "additional": 0
+    },
+    {
+      "activity": "concrete manufacturing",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "construction",
+      "before": 7,
+      "additional": 0
+    },
+    {
+      "activity": "construction materials production",
+      "before": 10,
+      "additional": 2
+    },
+    {
+      "activity": "container refurbishment",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "craft manufacturing",
+      "before": 4,
+      "additional": 1
+    },
+    {
+      "activity": "custom pvc products manufacturing",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "district heating",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "electronics recycling",
+      "before": 0,
+      "additional": 2
+    },
+    {
+      "activity": "electronics refurbishment",
+      "before": 0,
+      "additional": 3
+    },
+    {
+      "activity": "electroplating",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "electroplating wastewater treatment",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "equipment operation",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "fertilizer production",
+      "before": 6,
+      "additional": 0
+    },
+    {
+      "activity": "fish farm",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "flat glass manufacturing",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "flooring installation",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "flooring product manufacturing",
+      "before": 4,
+      "additional": 1
+    },
+    {
+      "activity": "food ingredient manufacturing",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "footwear manufacturing",
+      "before": 0,
+      "additional": 2
+    },
+    {
+      "activity": "fuel manufacturing",
+      "before": 5,
+      "additional": 0
+    },
+    {
+      "activity": "furniture manufacturing",
+      "before": 6,
+      "additional": 0
+    },
+    {
+      "activity": "glass recycling",
+      "before": 0,
+      "additional": 1
+    },
+    {
+      "activity": "greenhouse cultivation",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "growing medium manufacturing",
+      "before": 1,
+      "additional": 2
+    },
+    {
+      "activity": "gypsum board manufacturing",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "hardware recycling",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "industrial gas",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "inorganic basic chemicals production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "iron and steel production",
+      "before": 3,
+      "additional": 0
+    },
+    {
+      "activity": "landscape materials production",
+      "before": 5,
+      "additional": 0
+    },
+    {
+      "activity": "landscaping products",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "lead recycling",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "livestock farming",
+      "before": 1,
+      "additional": 2
+    },
+    {
+      "activity": "medical waste treatment",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "metal recycling",
+      "before": 1,
+      "additional": 1
+    },
+    {
+      "activity": "metallurgical enterprises",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "microalgae cultivation",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "mine reclamation",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "mining",
+      "before": 3,
+      "additional": 0
+    },
+    {
+      "activity": "nickel and vanadium recovery",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "nickel refining",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "oil recycling",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "oil refinery",
+      "before": 6,
+      "additional": 0
+    },
+    {
+      "activity": "organic basic chemicals production",
+      "before": 3,
+      "additional": 0
+    },
+    {
+      "activity": "organic composting",
+      "before": 2,
+      "additional": 14
+    },
+    {
+      "activity": "packaging reuse",
+      "before": 1,
+      "additional": 4
+    },
+    {
+      "activity": "paint recycling",
+      "before": 0,
+      "additional": 1
+    },
+    {
+      "activity": "pallet manufacturing",
+      "before": 4,
+      "additional": 0
+    },
+    {
+      "activity": "paper mill",
+      "before": 3,
+      "additional": 0
+    },
+    {
+      "activity": "particleboard manufacturing",
+      "before": 4,
+      "additional": 0
+    },
+    {
+      "activity": "pig farming",
+      "before": 1,
+      "additional": 2
+    },
+    {
+      "activity": "plastic additive production",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "plastic industry",
+      "before": 2,
+      "additional": 2
+    },
+    {
+      "activity": "plastic recycling",
+      "before": 4,
+      "additional": 7
+    },
+    {
+      "activity": "power plant",
+      "before": 11,
+      "additional": 0
+    },
+    {
+      "activity": "pulp and paper mills",
+      "before": 4,
+      "additional": 0
+    },
+    {
+      "activity": "pulp production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "salt farming",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "scrap materials trading",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "silica production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "silicon-aluminum-titanium alloy production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "solvent recycling",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "sporting goods manufacturing",
+      "before": 1,
+      "additional": 1
+    },
+    {
+      "activity": "stone and ceramic industry",
+      "before": 4,
+      "additional": 0
+    },
+    {
+      "activity": "stone wool manufacturing",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "sugarcane farming",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "sulfur processing",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "sulfuric acid production",
+      "before": 2,
+      "additional": 0
+    },
+    {
+      "activity": "synthetic fiber production",
+      "before": 2,
+      "additional": 1
+    },
+    {
+      "activity": "textile industry",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "textile recycling",
+      "before": 1,
+      "additional": 2
+    },
+    {
+      "activity": "textile reuse",
+      "before": 1,
+      "additional": 2
+    },
+    {
+      "activity": "waste paper trading",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "wastewater treatment",
+      "before": 3,
+      "additional": 0
+    },
+    {
+      "activity": "water purification agent production",
+      "before": 1,
+      "additional": 0
+    },
+    {
+      "activity": "wood product reuse",
+      "before": 1,
+      "additional": 0
+    }
+  ]
+}
