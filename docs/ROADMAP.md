@@ -7,8 +7,8 @@
 | [006](../experiments/006_transfer/README.md) | Test European examples against Japanese cases | Complete |
 | [006B](../experiments/006b_sources/README.md) | Discover and audit worldwide sources | Complete |
 | [006C](../experiments/006c_pipeline/README.md) | Automate extraction, translation and cleaning | Complete for three initial sources |
-| 006D | Import approved examples, retrain and compare against 006 | Next |
-| 007 | Build the evidence graph and test material compatibility | Planned |
+| [006D](../experiments/006d_retrain/README.md) | Import eligible examples, retrain and compare against 006 | Complete |
+| 007 | Build the evidence graph and test material compatibility | Next |
 | 008 | Evaluate advanced neural ranking against simpler methods | Planned |
 
 Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.

@@ -1,0 +1,83 @@
+[
+  {
+    "id": "t01",
+    "country": "AU",
+    "project": "Vinidex PVC recovery",
+    "supplier": "Construction, demolition and industrial businesses",
+    "recipient": "Vinidex",
+    "material": "PVC scrap",
+    "activity": "plastic pipe manufacturing",
+    "output": "PVC pipes",
+    "url": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/business-government-recycling/business-program/bin-trim-business-stories/Vinidex-Pty-Ltd",
+    "note": "NSW EPA Circulate case study reports that 750 tonnes of recovered PVC went into saleable pipes.",
+    "year": null
+  },
+  {
+    "id": "t02",
+    "country": "AU",
+    "project": "Devro food by-product recovery",
+    "supplier": "Devro",
+    "recipient": "Australian Native Landscapes",
+    "material": "organic residue from edible casing production",
+    "activity": "organic composting",
+    "output": "compost for farming, construction and mine rehabilitation",
+    "url": "https://www.epa.nsw.gov.au/sites/default/files/circulate_casestudy_2015_simplesolutionsforfoodwaste_lowres.pdf#page=2",
+    "note": "Page 2 of the February 2016 Circulate case study describes composting at Blayney and regional sales of the finished product.",
+    "year": null
+  },
+  {
+    "id": "t03",
+    "country": "AU",
+    "project": "Glass in infrastructure asphalt",
+    "supplier": "Glass recycling sector",
+    "recipient": "Downer",
+    "material": "recycled glass",
+    "activity": "asphalt plant",
+    "output": "asphalt containing recycled glass",
+    "url": "https://www.epa.nsw.gov.au/Your-environment/Recycling-and-reuse/business-government-recycling/business-program/bin-trim-business-stories/Edge-Environment",
+    "note": "The Circulate results section names Downer as the manufacturer and construction partner in the completed trial.",
+    "year": null
+  },
+  {
+    "id": "t04",
+    "country": "AU",
+    "project": "Worn Up uniform recovery",
+    "supplier": "NSW schools",
+    "recipient": "Worn Up",
+    "material": "worn-out school uniforms",
+    "activity": "furniture manufacturing",
+    "output": "school desks made from FABtec composite",
+    "url": "https://www.epa.nsw.gov.au/sites/default/files/22p4157-annual-report-2021-22.pdf#page=66",
+    "note": "The NSW EPA 2021–22 annual report, page 66, records 50 tonnes of uniforms processed and identifies desks among the products.",
+    "year": null
+  },
+  {
+    "id": "t05",
+    "country": "GB",
+    "project": "Portavogie Harbour dredging",
+    "supplier": "Farrans Construction",
+    "recipient": "Unnamed landfill operator",
+    "material": "contaminated harbour dredging silt",
+    "activity": "landfill capping",
+    "output": "stabilised material used in a landfill cap",
+    "url": "https://www.investni.com/sites/default/files/documents/static/library/invest-ni/documents/industrial-symbiosis-case-study-farrans-construction.pdf#page=2",
+    "note": "Invest NI reports the completed capping use. ATG Services handled remediation. The landfill operator is unnamed, so this example tests activity only.",
+    "year": null
+  },
+  {
+    "id": "t06",
+    "country": "AU",
+    "project": "reDirect wood recovery",
+    "supplier": "reDirect Recycling",
+    "recipient": "Borg Manufacturing",
+    "material": "shredded wood waste",
+    "activity": "particleboard manufacturing",
+    "output": "particleboard",
+    "url": "https://www.redirectrecycling.com.au/documents/st-marys/EIS-%20Redirect%20Recycling-%2025%20Dunheved%20Cct%2C%20St%20Marys.pdf#page=42",
+    "note": "Withheld. The impact statement discusses planned processing. The later facility plan describes multiple possible uses without proving which applied to a particular load.",
+    "year": null,
+    "sources": [
+      "https://www.redirectrecycling.com.au/documents/st-marys/Emergency%20Plan.pdf#page=5"
+    ]
+  }
+]
