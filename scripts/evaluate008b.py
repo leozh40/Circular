@@ -61,10 +61,8 @@ def cases(earlier):
     return rows, len(prior)
 
 
-def prepare():
+def prepare(old, routes):
     train, _, views = base.previous.prepared()
-    baselines, _ = base.graph.inputs()
-    old, routes = baselines['006d']
     if old != prep.reference():
         raise ValueError('Changed historical bank')
     queries, groups = base.training(old, train)
@@ -159,24 +157,35 @@ def export(data, sources):
     return sha(path)
 
 
-def run():
-    verify()
-    earlier = base.cases()
-    sources, prior_count = cases(earlier)
-    normalize, fit = prepare()
+def score_cases(earlier, sources, old, routes):
+    """Refit and score fixed cases. Only run() performs the full evidence audit."""
+    normalize, fit = prepare(old, routes)
     replay = predict(earlier, normalize, fit)
     previous = ref.read_json(base.REPORT / 'results.json')
     for field, key in zip(FIELDS, ('full', 'probes'), strict=True):
         if base.scores(replay['raw'][field]) != previous[key]:
             raise ValueError('008 baseline mismatch')
+    for key, expected in previous['seeds'].items():
+        if rank.score(replay['raw']['material'], key) != expected:
+            raise ValueError('008 seed mismatch')
     data = predict(sources, normalize, fit)
     labels = fit[0]['labels']
-    result = dict(lock=LOCK, prior_records=prior_count, names=len(normalize.names),
+    result = dict(lock=LOCK, names=len(normalize.names),
                   training_aliases=len(normalize.aliases), terms=len(normalize.rules), whole=len(normalize.whole),
                   fresh=summarize(data, labels), replay=summarize(replay, labels))
     LOCAL.mkdir(parents=True, exist_ok=True)
     result['comparison_sha256'] = export(data, sources)
     ref.write_json(LOCAL / 'predictions.json', dict(fresh=data, replay=replay))
+    return result
+
+
+def run():
+    verify()
+    earlier = base.cases()
+    sources, prior_count = cases(earlier)
+    baselines, _ = base.graph.inputs()
+    result = score_cases(earlier, sources, *baselines['006d'])
+    ref.write_json(LOCAL / 'screening.json', dict(lock=LOCK, prior_records=prior_count))
     ref.write_json(REPORT / 'results.json', result)
     return result
 

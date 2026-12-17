@@ -1,5 +1,9 @@
 # Circular
 
+**008B · Material names** — On 16 new projects, the neural ranker found the documented activity in its top five for both published descriptions in 7 cases. Normalising the names changed 14 descriptions and left the same seven hits. The default model is unchanged.
+
+[Review the paired test](experiments/008b_material_names/README.md) · [Compare the source descriptions](experiments/008b_material_names/cases.json) · [Check the results](experiments/008b_material_names/results.json)
+
 **008 · Neural ranking** — On 20 new cases the neural model found a documented activity in its top five 8 times, compared with 6 for similarity. Rewording the same cases reversed the lead to 6 versus 9. Keep 006 as the reference.
 
 [Review the comparison](experiments/008_neural_ranking/README.md) · [Inspect the evidence](experiments/008_neural_ranking/cases.json) · [Check the scores](experiments/008_neural_ranking/results.json)
@@ -135,7 +139,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/008b-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/008c-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 

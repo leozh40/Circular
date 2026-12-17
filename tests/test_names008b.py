@@ -80,8 +80,9 @@ class MaterialNames(unittest.TestCase):
         rows = json.loads((study.REPORT / 'cases.json').read_text())
         self.assertEqual(len(rows), 16)
         study.screen(rows, [])
+        self.assertEqual(len({study.prep.document(r[k]) for r in rows
+                              for k in ('url', 'alternate_url')}), 32)
 
-    @unittest.skipUnless((study.REPORT / 'results.json').is_file(), 'Run evaluate008b to generate scores')
     def test_locked_report(self):
         report = json.loads((study.REPORT / 'results.json').read_text())
         self.assertEqual(report['lock'], study.LOCK)
@@ -109,10 +110,33 @@ class MaterialNames(unittest.TestCase):
             for file in ('cases.json', 'lock.json'):
                 shutil.copy(report / file, tmp)
             study.run()
-            if (report / 'results.json').exists():
-                self.assertEqual((Path(tmp) / 'results.json').read_bytes(), (report / 'results.json').read_bytes())
+            self.assertEqual((Path(tmp) / 'results.json').read_bytes(), (report / 'results.json').read_bytes())
+            self.assertEqual(study.ref.read_json(study.LOCAL / 'screening.json')['prior_records'], 1092)
+
+    @unittest.skipUnless(all((study.prep.LOCAL / f'{name}.jsonl').is_file()
+                             for name in ('train', 'test', 'train_wordings'))
+                         and (study.ref.ENCODER / 'model.safetensors').is_file()
+                         and study.ref.SOURCE.is_file(), 'Pinned training files and MiniLM required')
+    def test_ranking_replay(self):
+        # Recheck model outputs independently of the 005 context workbook.
+        study.verify()
+        study.base.graph.check_inputs()
+        earlier = study.ref.read_json(study.base.REPORT / 'cases.json')
+        sources = study.ref.read_json(study.REPORT / 'cases.json')
+        _, eu, _, _ = study.ref.locked_cases()
+        added = study.ref.read_json(study.base.graph.d.REPORT / 'additions.json')
+        routes = study.base.graph.Graph(eu + added)
+        with TemporaryDirectory() as tmp, patch.object(study, 'LOCAL', Path(tmp)):
+            result = study.score_cases(earlier, sources, study.prep.reference(), routes)
+            self.assertEqual(result, study.ref.read_json(study.REPORT / 'results.json'))
             with (study.LOCAL / 'Circular-008B-comparison.csv').open(encoding='utf-8-sig') as f:
                 records = list(csv.DictReader(f))
+            self.assertEqual(len(records), 256)
+            for method, stats in result['fresh']['methods'].items():
+                for mode in study.MODES:
+                    hits = sum(int(r['Hit on both']) for r in records
+                               if r['Input'] == mode and r['Method'] == method)
+                    self.assertEqual(hits, stats[mode]['both'])
             self.assertEqual(len({(r['ID'], r['Method'], r['Input']) for r in records}), 256)
             for r in records:
                 both = True
