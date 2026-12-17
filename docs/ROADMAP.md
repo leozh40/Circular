@@ -10,8 +10,8 @@
 | [006D](../experiments/006d_retrain/README.md) | Import eligible examples, retrain and compare against 006 | Complete |
 | [007](../experiments/007_compatibility/README.md) | Build the evidence graph and test material compatibility | Complete |
 | [007B](../experiments/007b_collection/README.md) | Collect and screen international reuse evidence | Complete |
-| 007C | Review source overlap, standardise labels and reserve projects before augmenting descriptions | Next |
-| 007D | Retrain and measure gains, losses and stability under rewording | Planned |
+| [007C](../experiments/007c_preparation/README.md) | Review source overlap, standardise labels and reserve projects before augmenting descriptions | Complete |
+| 007D | Retrain and measure gains, losses and stability under rewording | Next |
 | 008 | Compare advanced neural ranking with simpler methods | Planned |
 
 Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.
