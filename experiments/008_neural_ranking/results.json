@@ -1,0 +1,477 @@
+{
+  "lock_sha256": "9e3f45080bfb10c37e9e59d87d8d75fdf70a43dcc8af4aa374867cd17c763d86",
+  "training": {
+    "groups": 67,
+    "trainable": 129,
+    "candidate_pairs": 13924
+  },
+  "questions": 20,
+  "full": {
+    "frequency": {
+      "hits_at_1": 0,
+      "hits_at_5": 1,
+      "hit_at_5": 0.05,
+      "mrr_at_5": 0.016666666666666666
+    },
+    "exact": {
+      "hits_at_1": 0,
+      "hits_at_5": 1,
+      "hit_at_5": 0.05,
+      "mrr_at_5": 0.016666666666666666
+    },
+    "cosine": {
+      "hits_at_1": 2,
+      "hits_at_5": 6,
+      "hit_at_5": 0.3,
+      "mrr_at_5": 0.1875
+    },
+    "ridge": {
+      "hits_at_1": 1,
+      "hits_at_5": 4,
+      "hit_at_5": 0.2,
+      "mrr_at_5": 0.10833333333333332
+    },
+    "cosine_graph": {
+      "hits_at_1": 3,
+      "hits_at_5": 6,
+      "hit_at_5": 0.3,
+      "mrr_at_5": 0.2125
+    },
+    "ridge_graph": {
+      "hits_at_1": 1,
+      "hits_at_5": 4,
+      "hit_at_5": 0.2,
+      "mrr_at_5": 0.10833333333333332
+    },
+    "linear": {
+      "hits_at_1": 2,
+      "hits_at_5": 6,
+      "hit_at_5": 0.3,
+      "mrr_at_5": 0.16833333333333333
+    },
+    "neural": {
+      "hits_at_1": 3,
+      "hits_at_5": 8,
+      "hit_at_5": 0.4,
+      "mrr_at_5": 0.24500000000000002
+    }
+  },
+  "covered": {
+    "questions": 15,
+    "covered": 15,
+    "hits_at_5": {
+      "frequency": 1,
+      "exact": 1,
+      "cosine": 6,
+      "ridge": 4,
+      "cosine_graph": 6,
+      "ridge_graph": 4,
+      "linear": 6,
+      "neural": 8
+    }
+  },
+  "common_006d": {
+    "questions": 11,
+    "covered": 11,
+    "hits_at_5": {
+      "frequency": 1,
+      "exact": 1,
+      "cosine": 5,
+      "ridge": 4,
+      "cosine_graph": 5,
+      "ridge_graph": 4,
+      "linear": 4,
+      "neural": 6
+    }
+  },
+  "families": {
+    "food": {
+      "questions": 5,
+      "covered": 4,
+      "hits_at_5": {
+        "frequency": 1,
+        "exact": 1,
+        "cosine": 3,
+        "ridge": 3,
+        "cosine_graph": 3,
+        "ridge_graph": 3,
+        "linear": 2,
+        "neural": 3
+      }
+    },
+    "fibre": {
+      "questions": 5,
+      "covered": 3,
+      "hits_at_5": {
+        "frequency": 0,
+        "exact": 0,
+        "cosine": 1,
+        "ridge": 0,
+        "cosine_graph": 1,
+        "ridge_graph": 0,
+        "linear": 0,
+        "neural": 0
+      }
+    },
+    "minerals": {
+      "questions": 5,
+      "covered": 4,
+      "hits_at_5": {
+        "frequency": 0,
+        "exact": 0,
+        "cosine": 1,
+        "ridge": 0,
+        "cosine_graph": 1,
+        "ridge_graph": 0,
+        "linear": 2,
+        "neural": 3
+      }
+    },
+    "polymers": {
+      "questions": 5,
+      "covered": 4,
+      "hits_at_5": {
+        "frequency": 0,
+        "exact": 0,
+        "cosine": 1,
+        "ridge": 1,
+        "cosine_graph": 1,
+        "ridge_graph": 1,
+        "linear": 2,
+        "neural": 2
+      }
+    }
+  },
+  "vs_neural": {
+    "frequency": {
+      "wins": 7,
+      "losses": 0,
+      "delta_hit_at_5": 0.35,
+      "interval_95": [
+        0.15,
+        0.55
+      ],
+      "same_first": 2,
+      "mean_shared_at_5": 1.25
+    },
+    "exact": {
+      "wins": 7,
+      "losses": 0,
+      "delta_hit_at_5": 0.35,
+      "interval_95": [
+        0.15,
+        0.55
+      ],
+      "same_first": 3,
+      "mean_shared_at_5": 1.25
+    },
+    "cosine": {
+      "wins": 3,
+      "losses": 1,
+      "delta_hit_at_5": 0.1,
+      "interval_95": [
+        -0.1,
+        0.3
+      ],
+      "same_first": 5,
+      "mean_shared_at_5": 3.3
+    },
+    "ridge": {
+      "wins": 4,
+      "losses": 0,
+      "delta_hit_at_5": 0.2,
+      "interval_95": [
+        0.05,
+        0.4
+      ],
+      "same_first": 10,
+      "mean_shared_at_5": 2.85
+    },
+    "cosine_graph": {
+      "wins": 3,
+      "losses": 1,
+      "delta_hit_at_5": 0.1,
+      "interval_95": [
+        -0.1,
+        0.3
+      ],
+      "same_first": 5,
+      "mean_shared_at_5": 3.3
+    },
+    "ridge_graph": {
+      "wins": 4,
+      "losses": 0,
+      "delta_hit_at_5": 0.2,
+      "interval_95": [
+        0.05,
+        0.4
+      ],
+      "same_first": 10,
+      "mean_shared_at_5": 2.85
+    },
+    "linear": {
+      "wins": 2,
+      "losses": 0,
+      "delta_hit_at_5": 0.1,
+      "interval_95": [
+        0.0,
+        0.25
+      ],
+      "same_first": 9,
+      "mean_shared_at_5": 3.9
+    }
+  },
+  "probes": {
+    "frequency": {
+      "hits_at_1": 0,
+      "hits_at_5": 1,
+      "hit_at_5": 0.05,
+      "mrr_at_5": 0.016666666666666666
+    },
+    "exact": {
+      "hits_at_1": 0,
+      "hits_at_5": 1,
+      "hit_at_5": 0.05,
+      "mrr_at_5": 0.016666666666666666
+    },
+    "cosine": {
+      "hits_at_1": 1,
+      "hits_at_5": 9,
+      "hit_at_5": 0.45,
+      "mrr_at_5": 0.18416666666666667
+    },
+    "ridge": {
+      "hits_at_1": 4,
+      "hits_at_5": 6,
+      "hit_at_5": 0.3,
+      "mrr_at_5": 0.23333333333333334
+    },
+    "cosine_graph": {
+      "hits_at_1": 2,
+      "hits_at_5": 9,
+      "hit_at_5": 0.45,
+      "mrr_at_5": 0.20916666666666667
+    },
+    "ridge_graph": {
+      "hits_at_1": 5,
+      "hits_at_5": 7,
+      "hit_at_5": 0.35,
+      "mrr_at_5": 0.2833333333333333
+    },
+    "linear": {
+      "hits_at_1": 4,
+      "hits_at_5": 8,
+      "hit_at_5": 0.4,
+      "mrr_at_5": 0.25833333333333336
+    },
+    "neural": {
+      "hits_at_1": 5,
+      "hits_at_5": 6,
+      "hit_at_5": 0.3,
+      "mrr_at_5": 0.26666666666666666
+    }
+  },
+  "wording": {
+    "frequency": {
+      "wins": 0,
+      "losses": 0,
+      "delta_hit_at_5": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "same_first": 20,
+      "mean_shared_at_5": 5.0
+    },
+    "exact": {
+      "wins": 0,
+      "losses": 0,
+      "delta_hit_at_5": 0.0,
+      "interval_95": [
+        0.0,
+        0.0
+      ],
+      "same_first": 19,
+      "mean_shared_at_5": 4.8
+    },
+    "cosine": {
+      "wins": 3,
+      "losses": 0,
+      "delta_hit_at_5": 0.15,
+      "interval_95": [
+        0.0,
+        0.3
+      ],
+      "same_first": 10,
+      "mean_shared_at_5": 3.2
+    },
+    "ridge": {
+      "wins": 2,
+      "losses": 0,
+      "delta_hit_at_5": 0.1,
+      "interval_95": [
+        0.0,
+        0.25
+      ],
+      "same_first": 11,
+      "mean_shared_at_5": 3.2
+    },
+    "cosine_graph": {
+      "wins": 3,
+      "losses": 0,
+      "delta_hit_at_5": 0.15,
+      "interval_95": [
+        0.0,
+        0.3
+      ],
+      "same_first": 12,
+      "mean_shared_at_5": 3.25
+    },
+    "ridge_graph": {
+      "wins": 3,
+      "losses": 0,
+      "delta_hit_at_5": 0.15,
+      "interval_95": [
+        0.0,
+        0.3
+      ],
+      "same_first": 12,
+      "mean_shared_at_5": 3.2
+    },
+    "linear": {
+      "wins": 2,
+      "losses": 0,
+      "delta_hit_at_5": 0.1,
+      "interval_95": [
+        0.0,
+        0.25
+      ],
+      "same_first": 11,
+      "mean_shared_at_5": 3.45
+    },
+    "neural": {
+      "wins": 0,
+      "losses": 2,
+      "delta_hit_at_5": -0.1,
+      "interval_95": [
+        -0.25,
+        0.0
+      ],
+      "same_first": 14,
+      "mean_shared_at_5": 3.35
+    }
+  },
+  "seeds": {
+    "linear_7": {
+      "hits_at_1": 2,
+      "hits_at_5": 6,
+      "hit_at_5": 0.3,
+      "mrr_at_5": 0.16833333333333333
+    },
+    "linear_17": {
+      "hits_at_1": 1,
+      "hits_at_5": 5,
+      "hit_at_5": 0.25,
+      "mrr_at_5": 0.12916666666666668
+    },
+    "linear_27": {
+      "hits_at_1": 1,
+      "hits_at_5": 6,
+      "hit_at_5": 0.3,
+      "mrr_at_5": 0.14333333333333334
+    },
+    "linear_37": {
+      "hits_at_1": 2,
+      "hits_at_5": 6,
+      "hit_at_5": 0.3,
+      "mrr_at_5": 0.16833333333333333
+    },
+    "linear_47": {
+      "hits_at_1": 1,
+      "hits_at_5": 5,
+      "hit_at_5": 0.25,
+      "mrr_at_5": 0.12916666666666668
+    },
+    "neural_7": {
+      "hits_at_1": 3,
+      "hits_at_5": 8,
+      "hit_at_5": 0.4,
+      "mrr_at_5": 0.24500000000000002
+    },
+    "neural_17": {
+      "hits_at_1": 3,
+      "hits_at_5": 8,
+      "hit_at_5": 0.4,
+      "mrr_at_5": 0.24500000000000002
+    },
+    "neural_27": {
+      "hits_at_1": 4,
+      "hits_at_5": 8,
+      "hit_at_5": 0.4,
+      "mrr_at_5": 0.27
+    },
+    "neural_37": {
+      "hits_at_1": 2,
+      "hits_at_5": 8,
+      "hit_at_5": 0.4,
+      "mrr_at_5": 0.21166666666666667
+    },
+    "neural_47": {
+      "hits_at_1": 3,
+      "hits_at_5": 8,
+      "hit_at_5": 0.4,
+      "mrr_at_5": 0.24500000000000002
+    }
+  },
+  "replay_007d": {
+    "frequency": {
+      "hits_at_1": 0,
+      "hits_at_5": 4,
+      "hit_at_5": 0.15384615384615385,
+      "mrr_at_5": 0.035897435897435895
+    },
+    "exact": {
+      "hits_at_1": 0,
+      "hits_at_5": 6,
+      "hit_at_5": 0.23076923076923078,
+      "mrr_at_5": 0.07948717948717948
+    },
+    "cosine": {
+      "hits_at_1": 0,
+      "hits_at_5": 6,
+      "hit_at_5": 0.23076923076923078,
+      "mrr_at_5": 0.09294871794871794
+    },
+    "ridge": {
+      "hits_at_1": 0,
+      "hits_at_5": 5,
+      "hit_at_5": 0.19230769230769232,
+      "mrr_at_5": 0.08333333333333333
+    },
+    "cosine_graph": {
+      "hits_at_1": 1,
+      "hits_at_5": 6,
+      "hit_at_5": 0.23076923076923078,
+      "mrr_at_5": 0.11217948717948717
+    },
+    "ridge_graph": {
+      "hits_at_1": 1,
+      "hits_at_5": 5,
+      "hit_at_5": 0.19230769230769232,
+      "mrr_at_5": 0.10256410256410256
+    },
+    "linear": {
+      "hits_at_1": 0,
+      "hits_at_5": 6,
+      "hit_at_5": 0.23076923076923078,
+      "mrr_at_5": 0.06282051282051282
+    },
+    "neural": {
+      "hits_at_1": 0,
+      "hits_at_5": 6,
+      "hit_at_5": 0.23076923076923078,
+      "mrr_at_5": 0.07692307692307693
+    }
+  },
+  "comparison_sha256": "e697395247e4e653e76e53f584c8440473f0baa5fd04b8ef22913f8c1ff59860"
+}

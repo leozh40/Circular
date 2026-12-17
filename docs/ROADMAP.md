@@ -12,7 +12,8 @@
 | [007B](../experiments/007b_collection/README.md) | Collect and screen international reuse evidence | Complete |
 | [007C](../experiments/007c_preparation/README.md) | Review source overlap, standardise labels and reserve projects before augmenting descriptions | Complete |
 | [007D](../experiments/007d_retraining/README.md) | Retrain and measure gains, losses and stability under rewording | Complete |
-| 008 | Compare advanced neural ranking with simpler methods | Next |
+| [008](../experiments/008_neural_ranking/README.md) | Compare neural ranking with simpler methods across four material families | Complete |
+| 008B | Test material name normalisation on independent descriptions and fresh projects | Proposed |
 
 Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.
 
