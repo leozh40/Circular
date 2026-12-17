@@ -1,5 +1,9 @@
 # Circular
 
+**Experiment 006** — With 14 European examples added, similarity search found the recorded activity in 9 of 16 Japanese cases, up from 5. All four gains involved new activity labels. The model also suggested a glass processor for wood offcuts. We will test material compatibility before treating suggestions as leads.
+
+[Read the transfer test](experiments/006_transfer/README.md) · [Review the inputs](experiments/006_transfer/lock.json) · [Run 006](experiments/006_transfer/README.md#reproduce)
+
 **Experiment 005** — Reviewing recipient names restored coverage for 22 of 77 previously unanswerable questions. On 112 comparable questions the trained model found one fewer recorded answer after retraining. We will test new sources on independent cases.
 
 [Read the results](experiments/005_quality/README.md) · [Inspect the label audit](experiments/005_quality/audit.json) · [Run 005](experiments/005_quality/README.md#reproduce-locally)
@@ -99,7 +103,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/006-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/007-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 

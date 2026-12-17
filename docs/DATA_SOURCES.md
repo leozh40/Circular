@@ -1,5 +1,9 @@
 # Data sources and permissions
 
+## Experiment 006 · International cases
+
+[The source register](../experiments/006_transfer/README.md#what-was-added) links 33 public-source annotations across eight EU countries and Japan. Each includes a source and limitations. Fourteen EU records entered the experimental fit and three remain context. Keep the 16 Japanese records out of training. These annotations summarise reports and documented uses. Check source terms before expanding extraction, redistributing underlying content or deploying commercially.
+
 ## Files inspected
 
 | Source | Size and fields | Appropriate use |
