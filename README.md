@@ -1,5 +1,9 @@
 # Circular
 
+**006C · Extraction, translation and cleaning** — We prepared Chilean waste reports, US chemical transfers and a research vocabulary as separate local review files. The model is unchanged. Next comes 006D, where we select suitable evidence and test retraining.
+
+[Inspect the pipeline results](experiments/006c_pipeline/README.md) · [Original experiment sequence](docs/ROADMAP.md)
+
 **006B · Worldwide data search** — We catalogued 64 sources and inspected six files. Chile's 2025 industrial waste records link 32,552 distinct pairs of facilities reporting positive tonnage. Generators reported sending nonhazardous wood to five destinations for recycling. We will check what they produce before using these cases. Training is unchanged.
 
 [Read the findings](experiments/006b_sources/README.md) · [Explore the catalogue](experiments/006b_sources/sources.csv)

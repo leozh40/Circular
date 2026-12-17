@@ -1,5 +1,20 @@
 # Roadmap
 
+## Experiment sequence
+
+| Stage | Purpose | Status |
+|---|---|---|
+| [006](../experiments/006_transfer/README.md) | Test European examples against Japanese cases | Complete |
+| [006B](../experiments/006b_sources/README.md) | Discover and audit worldwide sources | Complete |
+| [006C](../experiments/006c_pipeline/README.md) | Automate extraction, translation and cleaning | Complete for three initial sources |
+| 006D | Import approved examples, retrain and compare against 006 | Next |
+| 007 | Build the evidence graph and test material compatibility | Planned |
+| 008 | Evaluate advanced neural ranking against simpler methods | Planned |
+
+Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.
+
+## Local pilot
+
 | Period | Work | Decision point |
 |---|---|---|
 | Days 1–7 | Seek five recipient and five supplier conversations. Record replies separately from invitations. Request research data. | Get one recurring requirement, or investigate why recipients do not need the material. |

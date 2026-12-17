@@ -1,0 +1,56 @@
+{
+  "glossary_sha256": "113f95487b1009b4f156d9c8484edcd52c9ada281b217a5a5856162ba7e241b8",
+  "schema": "006c-v1",
+  "sources": {
+    "cl_sinader_2025": {
+      "170201_recycling_destinations": 27,
+      "170201_recycling_pairs": 103,
+      "emitted_rows": 252403,
+      "excluded_direction": 0,
+      "excluded_invalid_endpoint": 7463,
+      "excluded_invalid_ler": 0,
+      "excluded_invalid_tonnes": 0,
+      "excluded_nonpositive_tonnes": 64,
+      "excluded_role": 0,
+      "excluded_self_pair": 1081,
+      "excluded_year": 0,
+      "input_rows": 261011,
+      "input_sha256": "8eecb7b48ca84bd02e0646e605257c466cd543a585f295d327245513505df0dc",
+      "material_codes_translated": 327,
+      "output_sha256": "03f6d245918276ff417bfca2f12a117f792a98fe86e2a86dccb72d17acac9533",
+      "repeated_field_rows": 15236,
+      "translation_review_codes": 10,
+      "translation_review_rows": 7188,
+      "treatment_labels_translated": 75,
+      "wood_and_recycling_destinations": 85,
+      "wood_and_recycling_pairs": 526,
+      "wood_recycling_treatment_destinations": 5,
+      "wood_recycling_treatment_pairs": 23,
+      "wood_treatment_and_170201_recycling_destinations": 2,
+      "wood_treatment_and_170201_recycling_pairs": 3
+    },
+    "feedstock_v1": {
+      "emitted_rows": 15875,
+      "excluded_members": 0,
+      "excluded_placeholder": 0,
+      "excluded_status": 32152,
+      "input_rows": 48027,
+      "input_sha256": "c8459f87802257c45a97d7aeca6c3771d7123f6e8c174182c626711ae459e022",
+      "output_sha256": "2f69d1c3daa1e605f97fa32b2c1e593d887cf19f8ae9d727ed31177e4656cad9",
+      "repeated_field_rows": 0
+    },
+    "us_tri_3a_2024": {
+      "distinct_pairs": 24838,
+      "emitted_rows": 84396,
+      "excluded_chemical": 0,
+      "excluded_receiver": 23217,
+      "excluded_reporter": 0,
+      "excluded_unit": 0,
+      "input_rows": 107613,
+      "input_sha256": "04b1e19daa7e4844ae6bdaf6de2d198024037db25c28e949f5ff2f909bd97e97",
+      "output_sha256": "a3293ab2232655a532da8120318978131e742b8d833236c7b2e0eadd5fbb9e35",
+      "repeated_field_rows": 5460
+    }
+  },
+  "training_rows": 0
+}

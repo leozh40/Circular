@@ -1,5 +1,9 @@
 # Data sources and permissions
 
+## 006C · Local review files
+
+[Extraction rules, provenance, translation limits and checksums](../experiments/006c_pipeline/README.md). The three staged files are excluded from Git and model training. Use 006D to decide eligibility by task.
+
 ## 006B · Worldwide search
 
 [Catalogue of 64 sources](../experiments/006b_sources/sources.csv) · [Six file audits and usage limits](../experiments/006b_sources/README.md). Keep transfer reports, completed uses, research pathways and regional totals separate. No new training or redistribution of the underlying files.
