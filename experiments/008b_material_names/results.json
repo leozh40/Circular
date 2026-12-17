@@ -1,0 +1,1150 @@
+{
+  "lock": "1c28fd0b05a67ae659bb2af6d2f988f96357f5167f903a38973c23238ac583b7",
+  "names": 179,
+  "training_aliases": 48,
+  "terms": 45,
+  "whole": 2,
+  "fresh": {
+    "questions": 16,
+    "covered": 15,
+    "changed": {
+      "material": 8,
+      "probe": 6
+    },
+    "collapsed": 2,
+    "methods": {
+      "frequency": {
+        "raw": {
+          "both": 0,
+          "first": {
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "hit_at_5": 0.0,
+            "mrr_at_5": 0.0
+          },
+          "second": {
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "hit_at_5": 0.0,
+            "mrr_at_5": 0.0
+          },
+          "same_first": 16,
+          "mean_shared_at_5": 5.0
+        },
+        "normalized": {
+          "both": 0,
+          "first": {
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "hit_at_5": 0.0,
+            "mrr_at_5": 0.0
+          },
+          "second": {
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "hit_at_5": 0.0,
+            "mrr_at_5": 0.0
+          },
+          "same_first": 16,
+          "mean_shared_at_5": 5.0
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "fibre": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "minerals": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "polymers": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 0,
+            "normalized": 0
+          }
+        }
+      },
+      "exact": {
+        "raw": {
+          "both": 0,
+          "first": {
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "hit_at_5": 0.0,
+            "mrr_at_5": 0.0
+          },
+          "second": {
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.0625
+          },
+          "same_first": 13,
+          "mean_shared_at_5": 4.8125
+        },
+        "normalized": {
+          "both": 0,
+          "first": {
+            "hits_at_1": 0,
+            "hits_at_5": 0,
+            "hit_at_5": 0.0,
+            "mrr_at_5": 0.0
+          },
+          "second": {
+            "hits_at_1": 1,
+            "hits_at_5": 1,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.0625
+          },
+          "same_first": 11,
+          "mean_shared_at_5": 4.625
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "fibre": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "minerals": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "polymers": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 0,
+            "normalized": 0
+          }
+        }
+      },
+      "cosine": {
+        "raw": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 9,
+            "hit_at_5": 0.5625,
+            "mrr_at_5": 0.2916666666666667
+          },
+          "second": {
+            "hits_at_1": 3,
+            "hits_at_5": 6,
+            "hit_at_5": 0.375,
+            "mrr_at_5": 0.2708333333333333
+          },
+          "same_first": 9,
+          "mean_shared_at_5": 3.0
+        },
+        "normalized": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 9,
+            "hit_at_5": 0.5625,
+            "mrr_at_5": 0.275
+          },
+          "second": {
+            "hits_at_1": 3,
+            "hits_at_5": 6,
+            "hit_at_5": 0.375,
+            "mrr_at_5": 0.2708333333333333
+          },
+          "same_first": 8,
+          "mean_shared_at_5": 3.1875
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 4,
+            "raw": 3,
+            "normalized": 3
+          },
+          "fibre": {
+            "questions": 4,
+            "raw": 1,
+            "normalized": 1
+          },
+          "minerals": {
+            "questions": 4,
+            "raw": 1,
+            "normalized": 1
+          },
+          "polymers": {
+            "questions": 4,
+            "raw": 1,
+            "normalized": 1
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 6,
+            "normalized": 6
+          }
+        }
+      },
+      "ridge": {
+        "raw": {
+          "both": 4,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 7,
+            "hit_at_5": 0.4375,
+            "mrr_at_5": 0.23333333333333334
+          },
+          "second": {
+            "hits_at_1": 2,
+            "hits_at_5": 5,
+            "hit_at_5": 0.3125,
+            "mrr_at_5": 0.19270833333333334
+          },
+          "same_first": 10,
+          "mean_shared_at_5": 3.0625
+        },
+        "normalized": {
+          "both": 4,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 5,
+            "hit_at_5": 0.3125,
+            "mrr_at_5": 0.20833333333333334
+          },
+          "second": {
+            "hits_at_1": 2,
+            "hits_at_5": 5,
+            "hit_at_5": 0.3125,
+            "mrr_at_5": 0.19270833333333334
+          },
+          "same_first": 10,
+          "mean_shared_at_5": 3.375
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 4,
+            "raw": 3,
+            "normalized": 3
+          },
+          "fibre": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "minerals": {
+            "questions": 4,
+            "raw": 1,
+            "normalized": 1
+          },
+          "polymers": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 4,
+            "normalized": 4
+          }
+        }
+      },
+      "cosine_graph": {
+        "raw": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 3,
+            "hits_at_5": 9,
+            "hit_at_5": 0.5625,
+            "mrr_at_5": 0.3385416666666667
+          },
+          "second": {
+            "hits_at_1": 4,
+            "hits_at_5": 6,
+            "hit_at_5": 0.375,
+            "mrr_at_5": 0.3125
+          },
+          "same_first": 10,
+          "mean_shared_at_5": 3.0
+        },
+        "normalized": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 3,
+            "hits_at_5": 9,
+            "hit_at_5": 0.5625,
+            "mrr_at_5": 0.325
+          },
+          "second": {
+            "hits_at_1": 4,
+            "hits_at_5": 6,
+            "hit_at_5": 0.375,
+            "mrr_at_5": 0.3125
+          },
+          "same_first": 9,
+          "mean_shared_at_5": 3.1875
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 4,
+            "raw": 3,
+            "normalized": 3
+          },
+          "fibre": {
+            "questions": 4,
+            "raw": 1,
+            "normalized": 1
+          },
+          "minerals": {
+            "questions": 4,
+            "raw": 1,
+            "normalized": 1
+          },
+          "polymers": {
+            "questions": 4,
+            "raw": 1,
+            "normalized": 1
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 6,
+            "normalized": 6
+          }
+        }
+      },
+      "ridge_graph": {
+        "raw": {
+          "both": 5,
+          "first": {
+            "hits_at_1": 4,
+            "hits_at_5": 7,
+            "hit_at_5": 0.4375,
+            "mrr_at_5": 0.3145833333333333
+          },
+          "second": {
+            "hits_at_1": 4,
+            "hits_at_5": 6,
+            "hit_at_5": 0.375,
+            "mrr_at_5": 0.296875
+          },
+          "same_first": 10,
+          "mean_shared_at_5": 3.0625
+        },
+        "normalized": {
+          "both": 5,
+          "first": {
+            "hits_at_1": 4,
+            "hits_at_5": 6,
+            "hit_at_5": 0.375,
+            "mrr_at_5": 0.3020833333333333
+          },
+          "second": {
+            "hits_at_1": 4,
+            "hits_at_5": 6,
+            "hit_at_5": 0.375,
+            "mrr_at_5": 0.296875
+          },
+          "same_first": 10,
+          "mean_shared_at_5": 3.3125
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 4,
+            "raw": 3,
+            "normalized": 3
+          },
+          "fibre": {
+            "questions": 4,
+            "raw": 1,
+            "normalized": 1
+          },
+          "minerals": {
+            "questions": 4,
+            "raw": 1,
+            "normalized": 1
+          },
+          "polymers": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 5,
+            "normalized": 5
+          }
+        }
+      },
+      "linear": {
+        "raw": {
+          "both": 7,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 9,
+            "hit_at_5": 0.5625,
+            "mrr_at_5": 0.3020833333333333
+          },
+          "second": {
+            "hits_at_1": 3,
+            "hits_at_5": 7,
+            "hit_at_5": 0.4375,
+            "mrr_at_5": 0.2677083333333333
+          },
+          "same_first": 11,
+          "mean_shared_at_5": 3.625
+        },
+        "normalized": {
+          "both": 7,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 8,
+            "hit_at_5": 0.5,
+            "mrr_at_5": 0.2760416666666667
+          },
+          "second": {
+            "hits_at_1": 3,
+            "hits_at_5": 7,
+            "hit_at_5": 0.4375,
+            "mrr_at_5": 0.2677083333333333
+          },
+          "same_first": 12,
+          "mean_shared_at_5": 3.8125
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 4,
+            "raw": 3,
+            "normalized": 3
+          },
+          "fibre": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "minerals": {
+            "questions": 4,
+            "raw": 2,
+            "normalized": 2
+          },
+          "polymers": {
+            "questions": 4,
+            "raw": 2,
+            "normalized": 2
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 7,
+            "normalized": 7
+          }
+        }
+      },
+      "neural": {
+        "raw": {
+          "both": 7,
+          "first": {
+            "hits_at_1": 1,
+            "hits_at_5": 8,
+            "hit_at_5": 0.5,
+            "mrr_at_5": 0.24479166666666666
+          },
+          "second": {
+            "hits_at_1": 3,
+            "hits_at_5": 7,
+            "hit_at_5": 0.4375,
+            "mrr_at_5": 0.3020833333333333
+          },
+          "same_first": 9,
+          "mean_shared_at_5": 2.9375
+        },
+        "normalized": {
+          "both": 7,
+          "first": {
+            "hits_at_1": 1,
+            "hits_at_5": 8,
+            "hit_at_5": 0.5,
+            "mrr_at_5": 0.234375
+          },
+          "second": {
+            "hits_at_1": 2,
+            "hits_at_5": 7,
+            "hit_at_5": 0.4375,
+            "mrr_at_5": 0.24479166666666666
+          },
+          "same_first": 8,
+          "mean_shared_at_5": 3.25
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 4,
+            "raw": 3,
+            "normalized": 3
+          },
+          "fibre": {
+            "questions": 4,
+            "raw": 0,
+            "normalized": 0
+          },
+          "minerals": {
+            "questions": 4,
+            "raw": 3,
+            "normalized": 3
+          },
+          "polymers": {
+            "questions": 4,
+            "raw": 1,
+            "normalized": 1
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 7,
+            "normalized": 7
+          }
+        }
+      }
+    }
+  },
+  "replay": {
+    "questions": 20,
+    "covered": 15,
+    "changed": {
+      "material": 4,
+      "probe": 5
+    },
+    "collapsed": 1,
+    "methods": {
+      "frequency": {
+        "raw": {
+          "both": 1,
+          "first": {
+            "hits_at_1": 0,
+            "hits_at_5": 1,
+            "hit_at_5": 0.05,
+            "mrr_at_5": 0.016666666666666666
+          },
+          "second": {
+            "hits_at_1": 0,
+            "hits_at_5": 1,
+            "hit_at_5": 0.05,
+            "mrr_at_5": 0.016666666666666666
+          },
+          "same_first": 20,
+          "mean_shared_at_5": 5.0
+        },
+        "normalized": {
+          "both": 1,
+          "first": {
+            "hits_at_1": 0,
+            "hits_at_5": 1,
+            "hit_at_5": 0.05,
+            "mrr_at_5": 0.016666666666666666
+          },
+          "second": {
+            "hits_at_1": 0,
+            "hits_at_5": 1,
+            "hit_at_5": 0.05,
+            "mrr_at_5": 0.016666666666666666
+          },
+          "same_first": 20,
+          "mean_shared_at_5": 5.0
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "fibre": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 0
+          },
+          "minerals": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 0
+          },
+          "polymers": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 0
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 1,
+            "normalized": 1
+          }
+        }
+      },
+      "exact": {
+        "raw": {
+          "both": 1,
+          "first": {
+            "hits_at_1": 0,
+            "hits_at_5": 1,
+            "hit_at_5": 0.05,
+            "mrr_at_5": 0.016666666666666666
+          },
+          "second": {
+            "hits_at_1": 0,
+            "hits_at_5": 1,
+            "hit_at_5": 0.05,
+            "mrr_at_5": 0.016666666666666666
+          },
+          "same_first": 19,
+          "mean_shared_at_5": 4.8
+        },
+        "normalized": {
+          "both": 1,
+          "first": {
+            "hits_at_1": 0,
+            "hits_at_5": 1,
+            "hit_at_5": 0.05,
+            "mrr_at_5": 0.0125
+          },
+          "second": {
+            "hits_at_1": 0,
+            "hits_at_5": 1,
+            "hit_at_5": 0.05,
+            "mrr_at_5": 0.016666666666666666
+          },
+          "same_first": 19,
+          "mean_shared_at_5": 4.8
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "fibre": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 0
+          },
+          "minerals": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 0
+          },
+          "polymers": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 0
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 1,
+            "normalized": 1
+          }
+        }
+      },
+      "cosine": {
+        "raw": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 6,
+            "hit_at_5": 0.3,
+            "mrr_at_5": 0.1875
+          },
+          "second": {
+            "hits_at_1": 1,
+            "hits_at_5": 9,
+            "hit_at_5": 0.45,
+            "mrr_at_5": 0.18416666666666667
+          },
+          "same_first": 10,
+          "mean_shared_at_5": 3.2
+        },
+        "normalized": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 6,
+            "hit_at_5": 0.3,
+            "mrr_at_5": 0.1875
+          },
+          "second": {
+            "hits_at_1": 1,
+            "hits_at_5": 9,
+            "hit_at_5": 0.45,
+            "mrr_at_5": 0.19916666666666666
+          },
+          "same_first": 12,
+          "mean_shared_at_5": 3.3
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 5,
+            "raw": 3,
+            "normalized": 3
+          },
+          "fibre": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "minerals": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "polymers": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 6,
+            "normalized": 6
+          }
+        }
+      },
+      "ridge": {
+        "raw": {
+          "both": 4,
+          "first": {
+            "hits_at_1": 1,
+            "hits_at_5": 4,
+            "hit_at_5": 0.2,
+            "mrr_at_5": 0.10833333333333332
+          },
+          "second": {
+            "hits_at_1": 4,
+            "hits_at_5": 6,
+            "hit_at_5": 0.3,
+            "mrr_at_5": 0.23333333333333334
+          },
+          "same_first": 11,
+          "mean_shared_at_5": 3.2
+        },
+        "normalized": {
+          "both": 4,
+          "first": {
+            "hits_at_1": 1,
+            "hits_at_5": 4,
+            "hit_at_5": 0.2,
+            "mrr_at_5": 0.10833333333333332
+          },
+          "second": {
+            "hits_at_1": 3,
+            "hits_at_5": 5,
+            "hit_at_5": 0.25,
+            "mrr_at_5": 0.18333333333333332
+          },
+          "same_first": 13,
+          "mean_shared_at_5": 3.5
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 5,
+            "raw": 3,
+            "normalized": 3
+          },
+          "fibre": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 0
+          },
+          "minerals": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 0
+          },
+          "polymers": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 4,
+            "normalized": 4
+          }
+        }
+      },
+      "cosine_graph": {
+        "raw": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 3,
+            "hits_at_5": 6,
+            "hit_at_5": 0.3,
+            "mrr_at_5": 0.2125
+          },
+          "second": {
+            "hits_at_1": 2,
+            "hits_at_5": 9,
+            "hit_at_5": 0.45,
+            "mrr_at_5": 0.20916666666666667
+          },
+          "same_first": 12,
+          "mean_shared_at_5": 3.25
+        },
+        "normalized": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 3,
+            "hits_at_5": 6,
+            "hit_at_5": 0.3,
+            "mrr_at_5": 0.2125
+          },
+          "second": {
+            "hits_at_1": 2,
+            "hits_at_5": 9,
+            "hit_at_5": 0.45,
+            "mrr_at_5": 0.22416666666666668
+          },
+          "same_first": 14,
+          "mean_shared_at_5": 3.35
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 5,
+            "raw": 3,
+            "normalized": 3
+          },
+          "fibre": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "minerals": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "polymers": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 6,
+            "normalized": 6
+          }
+        }
+      },
+      "ridge_graph": {
+        "raw": {
+          "both": 4,
+          "first": {
+            "hits_at_1": 1,
+            "hits_at_5": 4,
+            "hit_at_5": 0.2,
+            "mrr_at_5": 0.10833333333333332
+          },
+          "second": {
+            "hits_at_1": 5,
+            "hits_at_5": 7,
+            "hit_at_5": 0.35,
+            "mrr_at_5": 0.2833333333333333
+          },
+          "same_first": 12,
+          "mean_shared_at_5": 3.2
+        },
+        "normalized": {
+          "both": 5,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 5,
+            "hit_at_5": 0.25,
+            "mrr_at_5": 0.15833333333333333
+          },
+          "second": {
+            "hits_at_1": 4,
+            "hits_at_5": 6,
+            "hit_at_5": 0.3,
+            "mrr_at_5": 0.23333333333333334
+          },
+          "same_first": 14,
+          "mean_shared_at_5": 3.55
+        },
+        "wins": 1,
+        "losses": 0,
+        "change": 0.05,
+        "interval_95": [
+          0.0,
+          0.15
+        ],
+        "subsets": {
+          "food": {
+            "questions": 5,
+            "raw": 3,
+            "normalized": 3
+          },
+          "fibre": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 1
+          },
+          "minerals": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 0
+          },
+          "polymers": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 4,
+            "normalized": 5
+          }
+        }
+      },
+      "linear": {
+        "raw": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 6,
+            "hit_at_5": 0.3,
+            "mrr_at_5": 0.16833333333333333
+          },
+          "second": {
+            "hits_at_1": 4,
+            "hits_at_5": 8,
+            "hit_at_5": 0.4,
+            "mrr_at_5": 0.25833333333333336
+          },
+          "same_first": 11,
+          "mean_shared_at_5": 3.45
+        },
+        "normalized": {
+          "both": 8,
+          "first": {
+            "hits_at_1": 2,
+            "hits_at_5": 8,
+            "hit_at_5": 0.4,
+            "mrr_at_5": 0.19083333333333333
+          },
+          "second": {
+            "hits_at_1": 3,
+            "hits_at_5": 8,
+            "hit_at_5": 0.4,
+            "mrr_at_5": 0.23333333333333334
+          },
+          "same_first": 12,
+          "mean_shared_at_5": 3.6
+        },
+        "wins": 2,
+        "losses": 0,
+        "change": 0.1,
+        "interval_95": [
+          0.0,
+          0.25
+        ],
+        "subsets": {
+          "food": {
+            "questions": 5,
+            "raw": 2,
+            "normalized": 2
+          },
+          "fibre": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 1
+          },
+          "minerals": {
+            "questions": 5,
+            "raw": 2,
+            "normalized": 3
+          },
+          "polymers": {
+            "questions": 5,
+            "raw": 2,
+            "normalized": 2
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 6,
+            "normalized": 8
+          }
+        }
+      },
+      "neural": {
+        "raw": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 3,
+            "hits_at_5": 8,
+            "hit_at_5": 0.4,
+            "mrr_at_5": 0.24500000000000002
+          },
+          "second": {
+            "hits_at_1": 5,
+            "hits_at_5": 6,
+            "hit_at_5": 0.3,
+            "mrr_at_5": 0.26666666666666666
+          },
+          "same_first": 14,
+          "mean_shared_at_5": 3.35
+        },
+        "normalized": {
+          "both": 6,
+          "first": {
+            "hits_at_1": 3,
+            "hits_at_5": 8,
+            "hit_at_5": 0.4,
+            "mrr_at_5": 0.24500000000000002
+          },
+          "second": {
+            "hits_at_1": 5,
+            "hits_at_5": 6,
+            "hit_at_5": 0.3,
+            "mrr_at_5": 0.26666666666666666
+          },
+          "same_first": 14,
+          "mean_shared_at_5": 3.5
+        },
+        "wins": 0,
+        "losses": 0,
+        "change": 0.0,
+        "interval_95": [
+          0.0,
+          0.0
+        ],
+        "subsets": {
+          "food": {
+            "questions": 5,
+            "raw": 2,
+            "normalized": 2
+          },
+          "fibre": {
+            "questions": 5,
+            "raw": 0,
+            "normalized": 0
+          },
+          "minerals": {
+            "questions": 5,
+            "raw": 3,
+            "normalized": 3
+          },
+          "polymers": {
+            "questions": 5,
+            "raw": 1,
+            "normalized": 1
+          },
+          "covered": {
+            "questions": 15,
+            "raw": 6,
+            "normalized": 6
+          }
+        }
+      }
+    }
+  },
+  "comparison_sha256": "642023e69dd9dd5c2db0079b550242b2742a489796015076731bfbd6cb22c71c"
+}
