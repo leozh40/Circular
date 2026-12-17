@@ -13,8 +13,9 @@
 | [007C](../experiments/007c_preparation/README.md) | Review source overlap, standardise labels and reserve projects before augmenting descriptions | Complete |
 | [007D](../experiments/007d_retraining/README.md) | Retrain and measure gains, losses and stability under rewording | Complete |
 | [008](../experiments/008_neural_ranking/README.md) | Compare neural ranking with simpler methods across four material families | Complete |
-| [008B](../experiments/008b_material_names/README.md) | Test material name normalisation on paired published descriptions | Scored, partial overlap recheck |
-| 008C | Test whether known material form and condition improve wood and fibre ranking | Proposed |
+| [008B](../experiments/008b_material_names/README.md) | Test material name normalisation on paired published descriptions | Complete |
+| [008C](../experiments/008c_material_properties/README.md) | Test whether known material form and condition improve wood and fibre ranking | Complete |
+| 008D | Add verified wood training examples and compare on fresh projects from separate organisations | Proposed |
 
 Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.
 

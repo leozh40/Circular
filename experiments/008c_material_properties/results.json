@@ -1,0 +1,448 @@
+{
+  "questions": 16,
+  "scores": {
+    "name": {
+      "frequency": {
+        "hits_at_1": 0,
+        "hits_at_5": 0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "exact": {
+        "hits_at_1": 0,
+        "hits_at_5": 0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "cosine": {
+        "hits_at_1": 1,
+        "hits_at_5": 3,
+        "hit_at_5": 0.1875,
+        "mrr_at_5": 0.10416666666666666
+      },
+      "ridge": {
+        "hits_at_1": 1,
+        "hits_at_5": 2,
+        "hit_at_5": 0.125,
+        "mrr_at_5": 0.075
+      },
+      "cosine_graph": {
+        "hits_at_1": 2,
+        "hits_at_5": 3,
+        "hit_at_5": 0.1875,
+        "mrr_at_5": 0.14583333333333334
+      },
+      "ridge_graph": {
+        "hits_at_1": 2,
+        "hits_at_5": 3,
+        "hit_at_5": 0.1875,
+        "mrr_at_5": 0.1375
+      },
+      "linear": {
+        "hits_at_1": 0,
+        "hits_at_5": 3,
+        "hit_at_5": 0.1875,
+        "mrr_at_5": 0.06770833333333333
+      },
+      "neural": {
+        "hits_at_1": 0,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.11458333333333333
+      }
+    },
+    "form": {
+      "frequency": {
+        "hits_at_1": 0,
+        "hits_at_5": 0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "exact": {
+        "hits_at_1": 0,
+        "hits_at_5": 0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "cosine": {
+        "hits_at_1": 1,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.125
+      },
+      "ridge": {
+        "hits_at_1": 0,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.071875
+      },
+      "cosine_graph": {
+        "hits_at_1": 2,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.16666666666666666
+      },
+      "ridge_graph": {
+        "hits_at_1": 1,
+        "hits_at_5": 5,
+        "hit_at_5": 0.3125,
+        "mrr_at_5": 0.134375
+      },
+      "linear": {
+        "hits_at_1": 1,
+        "hits_at_5": 3,
+        "hit_at_5": 0.1875,
+        "mrr_at_5": 0.09895833333333333
+      },
+      "neural": {
+        "hits_at_1": 1,
+        "hits_at_5": 3,
+        "hit_at_5": 0.1875,
+        "mrr_at_5": 0.11458333333333333
+      }
+    },
+    "condition": {
+      "frequency": {
+        "hits_at_1": 0,
+        "hits_at_5": 0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "exact": {
+        "hits_at_1": 0,
+        "hits_at_5": 0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "cosine": {
+        "hits_at_1": 2,
+        "hits_at_5": 2,
+        "hit_at_5": 0.125,
+        "mrr_at_5": 0.125
+      },
+      "ridge": {
+        "hits_at_1": 1,
+        "hits_at_5": 3,
+        "hit_at_5": 0.1875,
+        "mrr_at_5": 0.109375
+      },
+      "cosine_graph": {
+        "hits_at_1": 2,
+        "hits_at_5": 3,
+        "hit_at_5": 0.1875,
+        "mrr_at_5": 0.15625
+      },
+      "ridge_graph": {
+        "hits_at_1": 1,
+        "hits_at_5": 3,
+        "hit_at_5": 0.1875,
+        "mrr_at_5": 0.109375
+      },
+      "linear": {
+        "hits_at_1": 0,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.08333333333333333
+      },
+      "neural": {
+        "hits_at_1": 1,
+        "hits_at_5": 5,
+        "hit_at_5": 0.3125,
+        "mrr_at_5": 0.15833333333333333
+      }
+    },
+    "both": {
+      "frequency": {
+        "hits_at_1": 0,
+        "hits_at_5": 0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "exact": {
+        "hits_at_1": 0,
+        "hits_at_5": 0,
+        "hit_at_5": 0.0,
+        "mrr_at_5": 0.0
+      },
+      "cosine": {
+        "hits_at_1": 3,
+        "hits_at_5": 3,
+        "hit_at_5": 0.1875,
+        "mrr_at_5": 0.1875
+      },
+      "ridge": {
+        "hits_at_1": 0,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.125
+      },
+      "cosine_graph": {
+        "hits_at_1": 3,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.21875
+      },
+      "ridge_graph": {
+        "hits_at_1": 0,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.125
+      },
+      "linear": {
+        "hits_at_1": 2,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.153125
+      },
+      "neural": {
+        "hits_at_1": 2,
+        "hits_at_5": 4,
+        "hit_at_5": 0.25,
+        "mrr_at_5": 0.17708333333333334
+      }
+    }
+  },
+  "neural_vs_name": {
+    "form": {
+      "wins": 1,
+      "losses": 2,
+      "delta_hit_at_5": -0.0625,
+      "interval_95": [
+        -0.25,
+        0.125
+      ],
+      "same_first": 11,
+      "mean_shared_at_5": 3.4375
+    },
+    "condition": {
+      "wins": 1,
+      "losses": 0,
+      "delta_hit_at_5": 0.0625,
+      "interval_95": [
+        0.0,
+        0.1875
+      ],
+      "same_first": 11,
+      "mean_shared_at_5": 3.4375
+    },
+    "both": {
+      "wins": 1,
+      "losses": 1,
+      "delta_hit_at_5": 0.0,
+      "interval_95": [
+        -0.1875,
+        0.1875
+      ],
+      "same_first": 7,
+      "mean_shared_at_5": 2.5
+    }
+  },
+  "neural_subsets": {
+    "wood": {
+      "questions": 8,
+      "scores": {
+        "name": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "form": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "condition": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "both": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        }
+      }
+    },
+    "paper": {
+      "questions": 4,
+      "scores": {
+        "name": {
+          "hits_at_1": 0,
+          "hits_at_5": 2,
+          "hit_at_5": 0.5,
+          "mrr_at_5": 0.20833333333333331
+        },
+        "form": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.25,
+          "mrr_at_5": 0.08333333333333333
+        },
+        "condition": {
+          "hits_at_1": 0,
+          "hits_at_5": 2,
+          "hit_at_5": 0.5,
+          "mrr_at_5": 0.20833333333333331
+        },
+        "both": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.25,
+          "mrr_at_5": 0.08333333333333333
+        }
+      }
+    },
+    "textile": {
+      "questions": 4,
+      "scores": {
+        "name": {
+          "hits_at_1": 0,
+          "hits_at_5": 2,
+          "hit_at_5": 0.5,
+          "mrr_at_5": 0.25
+        },
+        "form": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.5,
+          "mrr_at_5": 0.375
+        },
+        "condition": {
+          "hits_at_1": 1,
+          "hits_at_5": 3,
+          "hit_at_5": 0.75,
+          "mrr_at_5": 0.425
+        },
+        "both": {
+          "hits_at_1": 2,
+          "hits_at_5": 3,
+          "hit_at_5": 0.75,
+          "mrr_at_5": 0.625
+        }
+      }
+    },
+    "covered": {
+      "questions": 14,
+      "scores": {
+        "name": {
+          "hits_at_1": 0,
+          "hits_at_5": 4,
+          "hit_at_5": 0.2857142857142857,
+          "mrr_at_5": 0.13095238095238096
+        },
+        "form": {
+          "hits_at_1": 1,
+          "hits_at_5": 3,
+          "hit_at_5": 0.21428571428571427,
+          "mrr_at_5": 0.13095238095238096
+        },
+        "condition": {
+          "hits_at_1": 1,
+          "hits_at_5": 5,
+          "hit_at_5": 0.35714285714285715,
+          "mrr_at_5": 0.18095238095238095
+        },
+        "both": {
+          "hits_at_1": 2,
+          "hits_at_5": 4,
+          "hit_at_5": 0.2857142857142857,
+          "mrr_at_5": 0.20238095238095238
+        }
+      }
+    },
+    "form": {
+      "questions": 9,
+      "scores": {
+        "name": {
+          "hits_at_1": 0,
+          "hits_at_5": 4,
+          "hit_at_5": 0.4444444444444444,
+          "mrr_at_5": 0.2037037037037037
+        },
+        "form": {
+          "hits_at_1": 1,
+          "hits_at_5": 3,
+          "hit_at_5": 0.3333333333333333,
+          "mrr_at_5": 0.2037037037037037
+        },
+        "condition": {
+          "hits_at_1": 1,
+          "hits_at_5": 5,
+          "hit_at_5": 0.5555555555555556,
+          "mrr_at_5": 0.28148148148148144
+        },
+        "both": {
+          "hits_at_1": 2,
+          "hits_at_5": 4,
+          "hit_at_5": 0.4444444444444444,
+          "mrr_at_5": 0.3148148148148148
+        }
+      }
+    },
+    "condition": {
+      "questions": 15,
+      "scores": {
+        "name": {
+          "hits_at_1": 0,
+          "hits_at_5": 3,
+          "hit_at_5": 0.2,
+          "mrr_at_5": 0.08888888888888888
+        },
+        "form": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.13333333333333333,
+          "mrr_at_5": 0.1
+        },
+        "condition": {
+          "hits_at_1": 1,
+          "hits_at_5": 4,
+          "hit_at_5": 0.26666666666666666,
+          "mrr_at_5": 0.13555555555555554
+        },
+        "both": {
+          "hits_at_1": 2,
+          "hits_at_5": 3,
+          "hit_at_5": 0.2,
+          "mrr_at_5": 0.16666666666666666
+        }
+      }
+    },
+    "both": {
+      "questions": 8,
+      "scores": {
+        "name": {
+          "hits_at_1": 0,
+          "hits_at_5": 3,
+          "hit_at_5": 0.375,
+          "mrr_at_5": 0.16666666666666666
+        },
+        "form": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.25,
+          "mrr_at_5": 0.1875
+        },
+        "condition": {
+          "hits_at_1": 1,
+          "hits_at_5": 4,
+          "hit_at_5": 0.5,
+          "mrr_at_5": 0.25416666666666665
+        },
+        "both": {
+          "hits_at_1": 2,
+          "hits_at_5": 3,
+          "hit_at_5": 0.375,
+          "mrr_at_5": 0.3125
+        }
+      }
+    }
+  },
+  "lock": "05643901c8217b135a9d4272c23e8d89ecc6f7904d15b2da5b0b29377b36875a",
+  "prior_records": 1108,
+  "comparison_sha256": "ebc4f4a4bd34ea339ae513521d96b0bc2e66cba2d18d4c6d7564d789a98193fb"
+}
