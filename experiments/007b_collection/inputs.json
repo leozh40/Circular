@@ -1,0 +1,14 @@
+{
+  "experiments/007b_collection/americas.csv": "b4e460d4e54ea2ad3c43a9c1c4d4e75713c2386da12ddbfe3f851b386073a7c6",
+  "experiments/007b_collection/asia.csv": "2eb719a31af872e1fc1c32a3c452b7a173ab2c5b9cb49bccf5d1b32e6a2c7573",
+  "experiments/007b_collection/britain.csv": "c6cab2b11e33b329644b9de04eb5326df90c78ba796c170179d7254e51e3c028",
+  "experiments/007b_collection/europe.csv": "f32e6b931a8df567642323aadb88f55fc11b2277bf8a0fca3b06eee6aed4642e",
+  "experiments/007b_collection/south.csv": "6cafbf6fa26466e6883c4d62312601921877feeb05de1e1b1ce9b935b92bb854",
+  "experiments/006_transfer/eu_food.json": "07c38454dcba663827e8c7594c8fed4f72b96adbcdf4de68b635a6f4e6c7b633",
+  "experiments/006_transfer/eu_industry.json": "e2c0e7d9bf5abe27202e2c0b1203fd72f96b8286b18b87a47b4dcf522b194689",
+  "experiments/006_transfer/jp_food.json": "9446278cdf83d5750480154943adfa945ee322fa1bafb4ae5aa30c26a70653ff",
+  "experiments/006_transfer/jp_industry.json": "ab86cf1425cdb9ad4006926da85eb7e11628520397e3d81b33446ad443b1829b",
+  "experiments/006d_retrain/additions.json": "76ed4cf1cc9c57030121d5ff4ea11bbc43a41bfc945babab1ead1a5ed25319bd",
+  "experiments/006d_retrain/fresh.json": "c7cdda79ac7e51d52ff7493bbee7b9a6cb6e2b93e9eb602b974f9526dd986b0e",
+  "experiments/007_compatibility/new.json": "f57a871edf41277e6907b3e4c2024314cf8f89b48d9dda2ff38b1d2c61781d8c"
+}
