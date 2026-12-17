@@ -1,0 +1,869 @@
+{
+  "projects": 24,
+  "variants": {
+    "material": {
+      "scores": {
+        "baseline": {
+          "frequency": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.03125
+          },
+          "exact": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.03125
+          },
+          "cosine": {
+            "hits_at_1": 2,
+            "hits_at_5": 8,
+            "hit_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.17013888888888887
+          },
+          "ridge": {
+            "hits_at_1": 2,
+            "hits_at_5": 2,
+            "hit_at_5": 0.08333333333333333,
+            "mrr_at_5": 0.08333333333333333
+          },
+          "cosine_graph": {
+            "hits_at_1": 4,
+            "hits_at_5": 8,
+            "hit_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.22916666666666666
+          },
+          "ridge_graph": {
+            "hits_at_1": 3,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.125
+          },
+          "linear": {
+            "hits_at_1": 2,
+            "hits_at_5": 6,
+            "hit_at_5": 0.25,
+            "mrr_at_5": 0.11875000000000001
+          },
+          "neural": {
+            "hits_at_1": 3,
+            "hits_at_5": 5,
+            "hit_at_5": 0.20833333333333334,
+            "mrr_at_5": 0.15972222222222224
+          }
+        },
+        "expanded": {
+          "frequency": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.0625
+          },
+          "exact": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.0625
+          },
+          "cosine": {
+            "hits_at_1": 10,
+            "hits_at_5": 20,
+            "hit_at_5": 0.8333333333333334,
+            "mrr_at_5": 0.5868055555555556
+          },
+          "ridge": {
+            "hits_at_1": 10,
+            "hits_at_5": 20,
+            "hit_at_5": 0.8333333333333334,
+            "mrr_at_5": 0.5666666666666667
+          },
+          "cosine_graph": {
+            "hits_at_1": 8,
+            "hits_at_5": 20,
+            "hit_at_5": 0.8333333333333334,
+            "mrr_at_5": 0.5222222222222223
+          },
+          "ridge_graph": {
+            "hits_at_1": 8,
+            "hits_at_5": 20,
+            "hit_at_5": 0.8333333333333334,
+            "mrr_at_5": 0.5111111111111112
+          },
+          "linear": {
+            "hits_at_1": 11,
+            "hits_at_5": 20,
+            "hit_at_5": 0.8333333333333334,
+            "mrr_at_5": 0.6
+          },
+          "neural": {
+            "hits_at_1": 13,
+            "hits_at_5": 21,
+            "hit_at_5": 0.875,
+            "mrr_at_5": 0.6520833333333333
+          }
+        }
+      },
+      "neural_paired": {
+        "wins": 16,
+        "losses": 0,
+        "delta_hit_at_5": 0.6666666666666666,
+        "interval_95": [
+          0.4583333333333333,
+          0.8333333333333334
+        ],
+        "same_first": 6,
+        "mean_shared_at_5": 1.75
+      },
+      "neural_seeds": {
+        "baseline": {
+          "neural_7": {
+            "hits_at_1": 2,
+            "hits_at_5": 5,
+            "hit_at_5": 0.20833333333333334,
+            "mrr_at_5": 0.1388888888888889
+          },
+          "neural_17": {
+            "hits_at_1": 2,
+            "hits_at_5": 5,
+            "hit_at_5": 0.20833333333333334,
+            "mrr_at_5": 0.125
+          },
+          "neural_27": {
+            "hits_at_1": 2,
+            "hits_at_5": 6,
+            "hit_at_5": 0.25,
+            "mrr_at_5": 0.14722222222222223
+          },
+          "neural_37": {
+            "hits_at_1": 2,
+            "hits_at_5": 5,
+            "hit_at_5": 0.20833333333333334,
+            "mrr_at_5": 0.13194444444444445
+          },
+          "neural_47": {
+            "hits_at_1": 2,
+            "hits_at_5": 5,
+            "hit_at_5": 0.20833333333333334,
+            "mrr_at_5": 0.13194444444444445
+          }
+        },
+        "expanded": {
+          "neural_7": {
+            "hits_at_1": 12,
+            "hits_at_5": 21,
+            "hit_at_5": 0.875,
+            "mrr_at_5": 0.6416666666666667
+          },
+          "neural_17": {
+            "hits_at_1": 11,
+            "hits_at_5": 22,
+            "hit_at_5": 0.9166666666666666,
+            "mrr_at_5": 0.6097222222222222
+          },
+          "neural_27": {
+            "hits_at_1": 12,
+            "hits_at_5": 21,
+            "hit_at_5": 0.875,
+            "mrr_at_5": 0.6319444444444444
+          },
+          "neural_37": {
+            "hits_at_1": 10,
+            "hits_at_5": 20,
+            "hit_at_5": 0.8333333333333334,
+            "mrr_at_5": 0.5812499999999999
+          },
+          "neural_47": {
+            "hits_at_1": 10,
+            "hits_at_5": 20,
+            "hit_at_5": 0.8333333333333334,
+            "mrr_at_5": 0.5722222222222222
+          }
+        }
+      },
+      "exact_matches": {
+        "baseline": 0,
+        "expanded": 0
+      },
+      "unseen_in_expanded": {
+        "projects": 24,
+        "hits_at_5": {
+          "baseline": {
+            "material": 5,
+            "probe": 3
+          },
+          "expanded": {
+            "material": 21,
+            "probe": 16
+          }
+        }
+      }
+    },
+    "probe": {
+      "scores": {
+        "baseline": {
+          "frequency": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.03125
+          },
+          "exact": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.03125
+          },
+          "cosine": {
+            "hits_at_1": 2,
+            "hits_at_5": 5,
+            "hit_at_5": 0.20833333333333334,
+            "mrr_at_5": 0.13541666666666666
+          },
+          "ridge": {
+            "hits_at_1": 2,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.09166666666666667
+          },
+          "cosine_graph": {
+            "hits_at_1": 5,
+            "hits_at_5": 6,
+            "hit_at_5": 0.25,
+            "mrr_at_5": 0.22916666666666666
+          },
+          "ridge_graph": {
+            "hits_at_1": 5,
+            "hits_at_5": 5,
+            "hit_at_5": 0.20833333333333334,
+            "mrr_at_5": 0.20833333333333334
+          },
+          "linear": {
+            "hits_at_1": 2,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.09722222222222222
+          },
+          "neural": {
+            "hits_at_1": 2,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.09375
+          }
+        },
+        "expanded": {
+          "frequency": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.0625
+          },
+          "exact": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.0625
+          },
+          "cosine": {
+            "hits_at_1": 5,
+            "hits_at_5": 16,
+            "hit_at_5": 0.6666666666666666,
+            "mrr_at_5": 0.3902777777777778
+          },
+          "ridge": {
+            "hits_at_1": 10,
+            "hits_at_5": 19,
+            "hit_at_5": 0.7916666666666666,
+            "mrr_at_5": 0.5263888888888889
+          },
+          "cosine_graph": {
+            "hits_at_1": 8,
+            "hits_at_5": 16,
+            "hit_at_5": 0.6666666666666666,
+            "mrr_at_5": 0.45069444444444445
+          },
+          "ridge_graph": {
+            "hits_at_1": 11,
+            "hits_at_5": 18,
+            "hit_at_5": 0.75,
+            "mrr_at_5": 0.5388888888888889
+          },
+          "linear": {
+            "hits_at_1": 8,
+            "hits_at_5": 17,
+            "hit_at_5": 0.7083333333333334,
+            "mrr_at_5": 0.48055555555555557
+          },
+          "neural": {
+            "hits_at_1": 6,
+            "hits_at_5": 16,
+            "hit_at_5": 0.6666666666666666,
+            "mrr_at_5": 0.4201388888888889
+          }
+        }
+      },
+      "neural_paired": {
+        "wins": 13,
+        "losses": 0,
+        "delta_hit_at_5": 0.5416666666666666,
+        "interval_95": [
+          0.3333333333333333,
+          0.75
+        ],
+        "same_first": 9,
+        "mean_shared_at_5": 2.4166666666666665
+      },
+      "neural_seeds": {
+        "baseline": {
+          "neural_7": {
+            "hits_at_1": 2,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.09722222222222222
+          },
+          "neural_17": {
+            "hits_at_1": 2,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.09166666666666667
+          },
+          "neural_27": {
+            "hits_at_1": 2,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.10416666666666667
+          },
+          "neural_37": {
+            "hits_at_1": 3,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.125
+          },
+          "neural_47": {
+            "hits_at_1": 2,
+            "hits_at_5": 3,
+            "hit_at_5": 0.125,
+            "mrr_at_5": 0.09166666666666667
+          }
+        },
+        "expanded": {
+          "neural_7": {
+            "hits_at_1": 7,
+            "hits_at_5": 17,
+            "hit_at_5": 0.7083333333333334,
+            "mrr_at_5": 0.425
+          },
+          "neural_17": {
+            "hits_at_1": 6,
+            "hits_at_5": 18,
+            "hit_at_5": 0.75,
+            "mrr_at_5": 0.4354166666666666
+          },
+          "neural_27": {
+            "hits_at_1": 6,
+            "hits_at_5": 17,
+            "hit_at_5": 0.7083333333333334,
+            "mrr_at_5": 0.4298611111111111
+          },
+          "neural_37": {
+            "hits_at_1": 7,
+            "hits_at_5": 17,
+            "hit_at_5": 0.7083333333333334,
+            "mrr_at_5": 0.4472222222222222
+          },
+          "neural_47": {
+            "hits_at_1": 6,
+            "hits_at_5": 16,
+            "hit_at_5": 0.6666666666666666,
+            "mrr_at_5": 0.41250000000000003
+          }
+        }
+      },
+      "exact_matches": {
+        "baseline": 3,
+        "expanded": 4
+      },
+      "unseen_in_expanded": {
+        "projects": 20,
+        "hits_at_5": {
+          "baseline": {
+            "material": 5,
+            "probe": 3
+          },
+          "expanded": {
+            "material": 17,
+            "probe": 14
+          }
+        }
+      }
+    }
+  },
+  "neural_by_activity": {
+    "furniture manufacturing": {
+      "projects": 3,
+      "hits_at_5": {
+        "baseline": {
+          "material": 0,
+          "probe": 0
+        },
+        "expanded": {
+          "material": 2,
+          "probe": 1
+        }
+      }
+    },
+    "flooring product manufacturing": {
+      "projects": 3,
+      "hits_at_5": {
+        "baseline": {
+          "material": 0,
+          "probe": 0
+        },
+        "expanded": {
+          "material": 3,
+          "probe": 1
+        }
+      }
+    },
+    "craft manufacturing": {
+      "projects": 3,
+      "hits_at_5": {
+        "baseline": {
+          "material": 0,
+          "probe": 0
+        },
+        "expanded": {
+          "material": 2,
+          "probe": 2
+        }
+      }
+    },
+    "particleboard manufacturing": {
+      "projects": 3,
+      "hits_at_5": {
+        "baseline": {
+          "material": 0,
+          "probe": 0
+        },
+        "expanded": {
+          "material": 3,
+          "probe": 2
+        }
+      }
+    },
+    "fuel manufacturing": {
+      "projects": 3,
+      "hits_at_5": {
+        "baseline": {
+          "material": 0,
+          "probe": 0
+        },
+        "expanded": {
+          "material": 3,
+          "probe": 3
+        }
+      }
+    },
+    "pallet manufacturing": {
+      "projects": 3,
+      "hits_at_5": {
+        "baseline": {
+          "material": 2,
+          "probe": 2
+        },
+        "expanded": {
+          "material": 3,
+          "probe": 3
+        }
+      }
+    },
+    "landscape materials production": {
+      "projects": 3,
+      "hits_at_5": {
+        "baseline": {
+          "material": 0,
+          "probe": 0
+        },
+        "expanded": {
+          "material": 2,
+          "probe": 1
+        }
+      }
+    },
+    "power plant": {
+      "projects": 3,
+      "hits_at_5": {
+        "baseline": {
+          "material": 3,
+          "probe": 1
+        },
+        "expanded": {
+          "material": 3,
+          "probe": 3
+        }
+      }
+    }
+  },
+  "neural_both": {
+    "baseline": 3,
+    "expanded": 16,
+    "wins": 13,
+    "losses": 0,
+    "change": 0.5416666666666666,
+    "interval_95": [
+      0.3333333333333333,
+      0.75
+    ]
+  },
+  "lock": "d957598fd623210fd98443ecf8bbc1fe9da68c2611202fe0cb25340ae23bb605",
+  "prior_records": 1124,
+  "training": {
+    "baseline": {
+      "questions": 208,
+      "activities": 110,
+      "groups": 67,
+      "trainable": 129,
+      "candidate_pairs": 13924
+    },
+    "expanded": {
+      "questions": 232,
+      "activities": 110,
+      "groups": 91,
+      "trainable": 159,
+      "candidate_pairs": 17221
+    }
+  },
+  "replay_008c": {
+    "wood": {
+      "baseline": {
+        "frequency": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "exact": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "cosine": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.125,
+          "mrr_at_5": 0.041666666666666664
+        },
+        "ridge": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "cosine_graph": {
+          "hits_at_1": 1,
+          "hits_at_5": 1,
+          "hit_at_5": 0.125,
+          "mrr_at_5": 0.125
+        },
+        "ridge_graph": {
+          "hits_at_1": 1,
+          "hits_at_5": 1,
+          "hit_at_5": 0.125,
+          "mrr_at_5": 0.125
+        },
+        "linear": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "neural": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        }
+      },
+      "expanded": {
+        "frequency": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "exact": {
+          "hits_at_1": 1,
+          "hits_at_5": 1,
+          "hit_at_5": 0.125,
+          "mrr_at_5": 0.125
+        },
+        "cosine": {
+          "hits_at_1": 5,
+          "hits_at_5": 6,
+          "hit_at_5": 0.75,
+          "mrr_at_5": 0.65625
+        },
+        "ridge": {
+          "hits_at_1": 5,
+          "hits_at_5": 6,
+          "hit_at_5": 0.75,
+          "mrr_at_5": 0.6666666666666666
+        },
+        "cosine_graph": {
+          "hits_at_1": 4,
+          "hits_at_5": 6,
+          "hit_at_5": 0.75,
+          "mrr_at_5": 0.5875
+        },
+        "ridge_graph": {
+          "hits_at_1": 4,
+          "hits_at_5": 6,
+          "hit_at_5": 0.75,
+          "mrr_at_5": 0.59375
+        },
+        "linear": {
+          "hits_at_1": 3,
+          "hits_at_5": 6,
+          "hit_at_5": 0.75,
+          "mrr_at_5": 0.5208333333333334
+        },
+        "neural": {
+          "hits_at_1": 4,
+          "hits_at_5": 6,
+          "hit_at_5": 0.75,
+          "mrr_at_5": 0.5666666666666667
+        }
+      }
+    },
+    "paper_and_textile": {
+      "baseline": {
+        "frequency": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "exact": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "cosine": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.25,
+          "mrr_at_5": 0.16666666666666666
+        },
+        "ridge": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.25,
+          "mrr_at_5": 0.15
+        },
+        "cosine_graph": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.25,
+          "mrr_at_5": 0.16666666666666666
+        },
+        "ridge_graph": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.25,
+          "mrr_at_5": 0.15
+        },
+        "linear": {
+          "hits_at_1": 0,
+          "hits_at_5": 3,
+          "hit_at_5": 0.375,
+          "mrr_at_5": 0.13541666666666666
+        },
+        "neural": {
+          "hits_at_1": 0,
+          "hits_at_5": 4,
+          "hit_at_5": 0.5,
+          "mrr_at_5": 0.22916666666666666
+        }
+      },
+      "expanded": {
+        "frequency": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "exact": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "cosine": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.25,
+          "mrr_at_5": 0.16666666666666666
+        },
+        "ridge": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.125,
+          "mrr_at_5": 0.0625
+        },
+        "cosine_graph": {
+          "hits_at_1": 1,
+          "hits_at_5": 2,
+          "hit_at_5": 0.25,
+          "mrr_at_5": 0.16666666666666666
+        },
+        "ridge_graph": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.125,
+          "mrr_at_5": 0.0625
+        },
+        "linear": {
+          "hits_at_1": 0,
+          "hits_at_5": 3,
+          "hit_at_5": 0.375,
+          "mrr_at_5": 0.125
+        },
+        "neural": {
+          "hits_at_1": 0,
+          "hits_at_5": 4,
+          "hit_at_5": 0.5,
+          "mrr_at_5": 0.22916666666666666
+        }
+      }
+    }
+  },
+  "exploratory": {
+    "material": {
+      "frozen_weights": {
+        "hits_at_1": 9,
+        "hits_at_5": 20,
+        "hit_at_5": 0.8333333333333334,
+        "mrr_at_5": 0.5180555555555556
+      },
+      "refit_effect": {
+        "wins": 3,
+        "losses": 2,
+        "delta_hit_at_5": 0.041666666666666664,
+        "interval_95": [
+          -0.125,
+          0.20833333333333334
+        ],
+        "same_first": 15,
+        "mean_shared_at_5": 3.7083333333333335
+      },
+      "concentration": {
+        "baseline": {
+          "target_slots": 21,
+          "total_slots": 120,
+          "expected_hits_shuffled": 2.625
+        },
+        "expanded": {
+          "target_slots": 92,
+          "total_slots": 120,
+          "expected_hits_shuffled": 11.5
+        }
+      }
+    },
+    "probe": {
+      "frozen_weights": {
+        "hits_at_1": 5,
+        "hits_at_5": 15,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.3430555555555555
+      },
+      "refit_effect": {
+        "wins": 2,
+        "losses": 1,
+        "delta_hit_at_5": 0.041666666666666664,
+        "interval_95": [
+          -0.08333333333333333,
+          0.16666666666666666
+        ],
+        "same_first": 16,
+        "mean_shared_at_5": 4.083333333333333
+      },
+      "concentration": {
+        "baseline": {
+          "target_slots": 15,
+          "total_slots": 120,
+          "expected_hits_shuffled": 1.875
+        },
+        "expanded": {
+          "target_slots": 72,
+          "total_slots": 120,
+          "expected_hits_shuffled": 9.0
+        }
+      }
+    },
+    "prior_non_fibre": {
+      "008": {
+        "projects": 15,
+        "baseline": {
+          "hits_at_1": 3,
+          "hits_at_5": 8,
+          "hit_at_5": 0.5333333333333333,
+          "mrr_at_5": 0.3266666666666667
+        },
+        "expanded": {
+          "hits_at_1": 1,
+          "hits_at_5": 7,
+          "hit_at_5": 0.4666666666666667,
+          "mrr_at_5": 0.2388888888888889
+        },
+        "paired": {
+          "wins": 0,
+          "losses": 1,
+          "delta_hit_at_5": -0.06666666666666667,
+          "interval_95": [
+            -0.2,
+            0.0
+          ],
+          "same_first": 9,
+          "mean_shared_at_5": 3.933333333333333
+        },
+        "target_slots": {
+          "baseline": 1,
+          "expanded": 12
+        }
+      },
+      "008b": {
+        "projects": 12,
+        "baseline": {
+          "hits_at_1": 1,
+          "hits_at_5": 8,
+          "hit_at_5": 0.6666666666666666,
+          "mrr_at_5": 0.3263888888888889
+        },
+        "expanded": {
+          "hits_at_1": 4,
+          "hits_at_5": 8,
+          "hit_at_5": 0.6666666666666666,
+          "mrr_at_5": 0.4861111111111111
+        },
+        "paired": {
+          "wins": 0,
+          "losses": 0,
+          "delta_hit_at_5": 0.0,
+          "interval_95": [
+            0.0,
+            0.0
+          ],
+          "same_first": 7,
+          "mean_shared_at_5": 4.0
+        },
+        "target_slots": {
+          "baseline": 2,
+          "expanded": 9
+        }
+      }
+    }
+  },
+  "comparison_sha256": "2c3545fa29bbd61f466f2dc264f672152b61380801b37db3e67df69c46234631"
+}

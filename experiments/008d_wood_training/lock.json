@@ -1,0 +1,10 @@
+{
+  "experiments/008d_wood_training/protocol.md": "105b71fd6379dd320e408de4a6bbbbbb04de593aa5a214520a84cd749cc14f8d",
+  "experiments/008d_wood_training/cases.json": "7b5d7be0d34ca69a7bd58c9ab0a70d5b4e1328e41e663780372ebded894e394f",
+  "experiments/008c_material_properties/results.json": "ba50e665a4f68d42ca70458ddbff77622190d488d5927316d96957ecb605adc9",
+  "experiments/008c_material_properties/lock.json": "05643901c8217b135a9d4272c23e8d89ecc6f7904d15b2da5b0b29377b36875a",
+  "scripts/evaluate008c.py": "4ab1378a79ee2771562dd5a9ad2c692e8659950305b061e68a0858c71218bd1c",
+  "scripts/prepare007c.py": "4e9007f462767caadb4f266365b3cc0f66bd51b14dde13365f12a9d733c2ffd3",
+  "scripts/transfer006.py": "8c5908c2253ecdf6974812fd9712f8915e73f6fe86aa966beb5641c923d1b5e2",
+  "scripts/recipient004.py": "77c85d2f8a05684c2dca93d7a82cf6b0654ebe0ffbe0559531a9f3d8f7863a91"
+}

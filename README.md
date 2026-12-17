@@ -1,5 +1,9 @@
 # Circular
 
+**008D · More wood examples** — Adding 24 examples improved neural top-five hits from 5/24 to 21/24 on separate wood projects. Keeping the old neural weights with the new examples already achieved 20/24. The test deliberately balanced eight known uses. One earlier non-wood hit was lost. Keep 006 as the reference.
+
+[Review the comparison](experiments/008d_wood_training/README.md) · [Inspect the split and sources](experiments/008d_wood_training/cases.json) · [Check all scores](experiments/008d_wood_training/results.json)
+
 **008C · Material form and condition** — The neural ranker found the documented activity in its top five for 4 of 16 new projects with the material name and 4 of 16 with added details. It gained cashmere recycling and lost the coffee-cup paper mill. All eight wood cases missed. Keep 006 as the reference.
 
 [Review the wood misses](experiments/008c_material_properties/README.md) · [Inspect the cases](experiments/008c_material_properties/cases.json) · [Compare the scores](experiments/008c_material_properties/results.json)
@@ -143,7 +147,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/008d-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/008e-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 
