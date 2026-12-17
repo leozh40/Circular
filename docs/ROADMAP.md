@@ -16,7 +16,8 @@
 | [008B](../experiments/008b_material_names/README.md) | Test material name normalisation on paired published descriptions | Complete |
 | [008C](../experiments/008c_material_properties/README.md) | Test whether known material form and condition improve wood and fibre ranking | Complete |
 | [008D](../experiments/008d_wood_training/README.md) | Add wood training examples and compare on fresh projects from separate organisations | Complete |
-| 008E | Check performance on a wider mix of materials and test whether limiting the new examples to wood queries prevents losses elsewhere | Proposed |
+| [008E](../experiments/008e_mixed_materials/README.md) | Check performance on a wider mix of materials and test whether limiting the new examples to wood queries prevents losses elsewhere | Complete |
+| 008F | Compare text-only matching with material categories recorded independently of the eventual use, including mixed and unknown materials | Proposed |
 
 Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.
 

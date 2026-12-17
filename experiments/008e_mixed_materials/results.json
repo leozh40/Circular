@@ -1,0 +1,1549 @@
+{
+  "lock": "4cf78e1edc01d4092e339357d5bd189e4bbc648545d41fd9aa367607de22b69d",
+  "prior_records": 1172,
+  "projects": 48,
+  "policies": {
+    "baseline": 208,
+    "expanded": 232
+  },
+  "activity_count": 110,
+  "variants": {
+    "material": {
+      "scores": {
+        "baseline": {
+          "frequency": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.01909722222222222
+          },
+          "exact": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.01909722222222222
+          },
+          "cosine": {
+            "hits_at_1": 8,
+            "hits_at_5": 19,
+            "hit_at_5": 0.3958333333333333,
+            "mrr_at_5": 0.25416666666666665
+          },
+          "ridge": {
+            "hits_at_1": 6,
+            "hits_at_5": 16,
+            "hit_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.18611111111111112
+          },
+          "cosine_graph": {
+            "hits_at_1": 9,
+            "hits_at_5": 19,
+            "hit_at_5": 0.3958333333333333,
+            "mrr_at_5": 0.26979166666666665
+          },
+          "ridge_graph": {
+            "hits_at_1": 8,
+            "hits_at_5": 16,
+            "hit_at_5": 0.3333333333333333,
+            "mrr_at_5": 0.22187500000000002
+          },
+          "linear": {
+            "hits_at_1": 8,
+            "hits_at_5": 21,
+            "hit_at_5": 0.4375,
+            "mrr_at_5": 0.26805555555555555
+          },
+          "neural": {
+            "hits_at_1": 7,
+            "hits_at_5": 21,
+            "hit_at_5": 0.4375,
+            "mrr_at_5": 0.24618055555555554
+          }
+        },
+        "expanded": {
+          "frequency": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.020833333333333332
+          },
+          "exact": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.020833333333333332
+          },
+          "cosine": {
+            "hits_at_1": 9,
+            "hits_at_5": 24,
+            "hit_at_5": 0.5,
+            "mrr_at_5": 0.30624999999999997
+          },
+          "ridge": {
+            "hits_at_1": 8,
+            "hits_at_5": 21,
+            "hit_at_5": 0.4375,
+            "mrr_at_5": 0.25729166666666664
+          },
+          "cosine_graph": {
+            "hits_at_1": 9,
+            "hits_at_5": 24,
+            "hit_at_5": 0.5,
+            "mrr_at_5": 0.30624999999999997
+          },
+          "ridge_graph": {
+            "hits_at_1": 7,
+            "hits_at_5": 22,
+            "hit_at_5": 0.4583333333333333,
+            "mrr_at_5": 0.25104166666666666
+          },
+          "linear": {
+            "hits_at_1": 9,
+            "hits_at_5": 25,
+            "hit_at_5": 0.5208333333333334,
+            "mrr_at_5": 0.31319444444444444
+          },
+          "neural": {
+            "hits_at_1": 10,
+            "hits_at_5": 24,
+            "hit_at_5": 0.5,
+            "mrr_at_5": 0.3145833333333333
+          }
+        },
+        "routed": {
+          "frequency": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.024305555555555552
+          },
+          "exact": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.024305555555555552
+          },
+          "cosine": {
+            "hits_at_1": 8,
+            "hits_at_5": 22,
+            "hit_at_5": 0.4583333333333333,
+            "mrr_at_5": 0.28020833333333334
+          },
+          "ridge": {
+            "hits_at_1": 8,
+            "hits_at_5": 18,
+            "hit_at_5": 0.375,
+            "mrr_at_5": 0.23229166666666667
+          },
+          "cosine_graph": {
+            "hits_at_1": 8,
+            "hits_at_5": 22,
+            "hit_at_5": 0.4583333333333333,
+            "mrr_at_5": 0.27847222222222223
+          },
+          "ridge_graph": {
+            "hits_at_1": 7,
+            "hits_at_5": 18,
+            "hit_at_5": 0.375,
+            "mrr_at_5": 0.22534722222222223
+          },
+          "linear": {
+            "hits_at_1": 10,
+            "hits_at_5": 23,
+            "hit_at_5": 0.4791666666666667,
+            "mrr_at_5": 0.30972222222222223
+          },
+          "neural": {
+            "hits_at_1": 10,
+            "hits_at_5": 24,
+            "hit_at_5": 0.5,
+            "mrr_at_5": 0.31319444444444444
+          }
+        }
+      },
+      "paired": {
+        "expanded_vs_baseline": {
+          "wins": 7,
+          "losses": 4,
+          "delta_hit_at_5": 0.0625,
+          "interval_95": [
+            -0.0625,
+            0.20833333333333334
+          ],
+          "same_first": 25,
+          "mean_shared_at_5": 3.2083333333333335
+        },
+        "routed_vs_baseline": {
+          "wins": 4,
+          "losses": 1,
+          "delta_hit_at_5": 0.0625,
+          "interval_95": [
+            -0.020833333333333332,
+            0.14583333333333334
+          ],
+          "same_first": 38,
+          "mean_shared_at_5": 4.125
+        },
+        "routed_vs_expanded": {
+          "wins": 3,
+          "losses": 3,
+          "delta_hit_at_5": 0.0,
+          "interval_95": [
+            -0.10416666666666667,
+            0.10416666666666667
+          ],
+          "same_first": 35,
+          "mean_shared_at_5": 4.083333333333333
+        }
+      },
+      "neural_subsets": {
+        "wood": {
+          "projects": 16,
+          "covered": 13,
+          "sent_to_expanded": 14,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 2,
+              "hits_at_5": 4,
+              "hit_at_5": 0.25,
+              "mrr_at_5": 0.15833333333333333
+            },
+            "expanded": {
+              "hits_at_1": 6,
+              "hits_at_5": 9,
+              "hit_at_5": 0.5625,
+              "mrr_at_5": 0.453125
+            },
+            "routed": {
+              "hits_at_1": 5,
+              "hits_at_5": 7,
+              "hit_at_5": 0.4375,
+              "mrr_at_5": 0.359375
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 6,
+              "losses": 1,
+              "delta_hit_at_5": 0.3125,
+              "interval_95": [
+                0.0,
+                0.5625
+              ],
+              "same_first": 4,
+              "mean_shared_at_5": 1.9375
+            },
+            "routed_vs_baseline": {
+              "wins": 4,
+              "losses": 1,
+              "delta_hit_at_5": 0.1875,
+              "interval_95": [
+                -0.0625,
+                0.4375
+              ],
+              "same_first": 6,
+              "mean_shared_at_5": 2.375
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 2,
+              "delta_hit_at_5": -0.125,
+              "interval_95": [
+                -0.3125,
+                0.0
+              ],
+              "same_first": 14,
+              "mean_shared_at_5": 4.5625
+            }
+          }
+        },
+        "food": {
+          "projects": 8,
+          "covered": 7,
+          "sent_to_expanded": 0,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 0,
+              "hits_at_5": 4,
+              "hit_at_5": 0.5,
+              "mrr_at_5": 0.16041666666666665
+            },
+            "expanded": {
+              "hits_at_1": 0,
+              "hits_at_5": 3,
+              "hit_at_5": 0.375,
+              "mrr_at_5": 0.11458333333333333
+            },
+            "routed": {
+              "hits_at_1": 0,
+              "hits_at_5": 4,
+              "hit_at_5": 0.5,
+              "mrr_at_5": 0.16041666666666665
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 0,
+              "losses": 1,
+              "delta_hit_at_5": -0.125,
+              "interval_95": [
+                -0.375,
+                0.0
+              ],
+              "same_first": 4,
+              "mean_shared_at_5": 3.875
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 8,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_expanded": {
+              "wins": 1,
+              "losses": 0,
+              "delta_hit_at_5": 0.125,
+              "interval_95": [
+                0.0,
+                0.375
+              ],
+              "same_first": 4,
+              "mean_shared_at_5": 3.875
+            }
+          }
+        },
+        "fibre": {
+          "projects": 8,
+          "covered": 7,
+          "sent_to_expanded": 0,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 0,
+              "hits_at_5": 2,
+              "hit_at_5": 0.25,
+              "mrr_at_5": 0.09375
+            },
+            "expanded": {
+              "hits_at_1": 0,
+              "hits_at_5": 2,
+              "hit_at_5": 0.25,
+              "mrr_at_5": 0.0875
+            },
+            "routed": {
+              "hits_at_1": 0,
+              "hits_at_5": 2,
+              "hit_at_5": 0.25,
+              "mrr_at_5": 0.09375
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 5,
+              "mean_shared_at_5": 4.125
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 8,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 5,
+              "mean_shared_at_5": 4.125
+            }
+          }
+        },
+        "minerals": {
+          "projects": 8,
+          "covered": 8,
+          "sent_to_expanded": 0,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 5,
+              "hits_at_5": 8,
+              "hit_at_5": 1.0,
+              "mrr_at_5": 0.7708333333333334
+            },
+            "expanded": {
+              "hits_at_1": 4,
+              "hits_at_5": 7,
+              "hit_at_5": 0.875,
+              "mrr_at_5": 0.6666666666666666
+            },
+            "routed": {
+              "hits_at_1": 5,
+              "hits_at_5": 8,
+              "hit_at_5": 1.0,
+              "mrr_at_5": 0.7708333333333334
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 0,
+              "losses": 1,
+              "delta_hit_at_5": -0.125,
+              "interval_95": [
+                -0.375,
+                0.0
+              ],
+              "same_first": 7,
+              "mean_shared_at_5": 3.75
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 8,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_expanded": {
+              "wins": 1,
+              "losses": 0,
+              "delta_hit_at_5": 0.125,
+              "interval_95": [
+                0.0,
+                0.375
+              ],
+              "same_first": 7,
+              "mean_shared_at_5": 3.75
+            }
+          }
+        },
+        "polymers": {
+          "projects": 8,
+          "covered": 8,
+          "sent_to_expanded": 0,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 0,
+              "hits_at_5": 3,
+              "hit_at_5": 0.375,
+              "mrr_at_5": 0.13541666666666666
+            },
+            "expanded": {
+              "hits_at_1": 0,
+              "hits_at_5": 3,
+              "hit_at_5": 0.375,
+              "mrr_at_5": 0.1125
+            },
+            "routed": {
+              "hits_at_1": 0,
+              "hits_at_5": 3,
+              "hit_at_5": 0.375,
+              "mrr_at_5": 0.13541666666666666
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 1,
+              "losses": 1,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                -0.375,
+                0.375
+              ],
+              "same_first": 5,
+              "mean_shared_at_5": 3.625
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 8,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_expanded": {
+              "wins": 1,
+              "losses": 1,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                -0.375,
+                0.375
+              ],
+              "same_first": 5,
+              "mean_shared_at_5": 3.625
+            }
+          }
+        },
+        "nonwood": {
+          "projects": 32,
+          "covered": 30,
+          "sent_to_expanded": 0,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 5,
+              "hits_at_5": 17,
+              "hit_at_5": 0.53125,
+              "mrr_at_5": 0.29010416666666666
+            },
+            "expanded": {
+              "hits_at_1": 4,
+              "hits_at_5": 15,
+              "hit_at_5": 0.46875,
+              "mrr_at_5": 0.2453125
+            },
+            "routed": {
+              "hits_at_1": 5,
+              "hits_at_5": 17,
+              "hit_at_5": 0.53125,
+              "mrr_at_5": 0.29010416666666666
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 1,
+              "losses": 3,
+              "delta_hit_at_5": -0.0625,
+              "interval_95": [
+                -0.1875,
+                0.0625
+              ],
+              "same_first": 21,
+              "mean_shared_at_5": 3.84375
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 32,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_expanded": {
+              "wins": 3,
+              "losses": 1,
+              "delta_hit_at_5": 0.0625,
+              "interval_95": [
+                -0.0625,
+                0.1875
+              ],
+              "same_first": 21,
+              "mean_shared_at_5": 3.84375
+            }
+          }
+        },
+        "wood_targeted": {
+          "projects": 8,
+          "covered": 8,
+          "sent_to_expanded": 6,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 1,
+              "hits_at_5": 2,
+              "hit_at_5": 0.25,
+              "mrr_at_5": 0.16666666666666666
+            },
+            "expanded": {
+              "hits_at_1": 5,
+              "hits_at_5": 8,
+              "hit_at_5": 1.0,
+              "mrr_at_5": 0.78125
+            },
+            "routed": {
+              "hits_at_1": 4,
+              "hits_at_5": 6,
+              "hit_at_5": 0.75,
+              "mrr_at_5": 0.59375
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 6,
+              "losses": 0,
+              "delta_hit_at_5": 0.75,
+              "interval_95": [
+                0.375,
+                1.0
+              ],
+              "same_first": 2,
+              "mean_shared_at_5": 2.0
+            },
+            "routed_vs_baseline": {
+              "wins": 4,
+              "losses": 0,
+              "delta_hit_at_5": 0.5,
+              "interval_95": [
+                0.125,
+                0.875
+              ],
+              "same_first": 4,
+              "mean_shared_at_5": 2.875
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 2,
+              "delta_hit_at_5": -0.25,
+              "interval_95": [
+                -0.625,
+                0.0
+              ],
+              "same_first": 6,
+              "mean_shared_at_5": 4.125
+            }
+          }
+        },
+        "wood_other": {
+          "projects": 8,
+          "covered": 5,
+          "sent_to_expanded": 8,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 1,
+              "hits_at_5": 2,
+              "hit_at_5": 0.25,
+              "mrr_at_5": 0.15
+            },
+            "expanded": {
+              "hits_at_1": 1,
+              "hits_at_5": 1,
+              "hit_at_5": 0.125,
+              "mrr_at_5": 0.125
+            },
+            "routed": {
+              "hits_at_1": 1,
+              "hits_at_5": 1,
+              "hit_at_5": 0.125,
+              "mrr_at_5": 0.125
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 0,
+              "losses": 1,
+              "delta_hit_at_5": -0.125,
+              "interval_95": [
+                -0.375,
+                0.0
+              ],
+              "same_first": 2,
+              "mean_shared_at_5": 1.875
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 1,
+              "delta_hit_at_5": -0.125,
+              "interval_95": [
+                -0.375,
+                0.0
+              ],
+              "same_first": 2,
+              "mean_shared_at_5": 1.875
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 8,
+              "mean_shared_at_5": 5.0
+            }
+          }
+        },
+        "covered": {
+          "projects": 43,
+          "covered": 43,
+          "sent_to_expanded": 11,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 7,
+              "hits_at_5": 21,
+              "hit_at_5": 0.4883720930232558,
+              "mrr_at_5": 0.2748062015503876
+            },
+            "expanded": {
+              "hits_at_1": 10,
+              "hits_at_5": 24,
+              "hit_at_5": 0.5581395348837209,
+              "mrr_at_5": 0.3511627906976744
+            },
+            "routed": {
+              "hits_at_1": 10,
+              "hits_at_5": 24,
+              "hit_at_5": 0.5581395348837209,
+              "mrr_at_5": 0.3496124031007752
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 7,
+              "losses": 4,
+              "delta_hit_at_5": 0.06976744186046512,
+              "interval_95": [
+                -0.06976744186046512,
+                0.23255813953488372
+              ],
+              "same_first": 22,
+              "mean_shared_at_5": 3.3255813953488373
+            },
+            "routed_vs_baseline": {
+              "wins": 4,
+              "losses": 1,
+              "delta_hit_at_5": 0.06976744186046512,
+              "interval_95": [
+                -0.023255813953488372,
+                0.18604651162790697
+              ],
+              "same_first": 35,
+              "mean_shared_at_5": 4.255813953488372
+            },
+            "routed_vs_expanded": {
+              "wins": 3,
+              "losses": 3,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                -0.11627906976744186,
+                0.11627906976744186
+              ],
+              "same_first": 30,
+              "mean_shared_at_5": 4.069767441860465
+            }
+          }
+        }
+      },
+      "nonwood_target_slots": {
+        "baseline": 8,
+        "expanded": 36,
+        "routed": 8
+      },
+      "false_positives": [],
+      "false_negatives": [
+        "e01",
+        "e04"
+      ]
+    },
+    "probe": {
+      "scores": {
+        "baseline": {
+          "frequency": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.01909722222222222
+          },
+          "exact": {
+            "hits_at_1": 1,
+            "hits_at_5": 4,
+            "hit_at_5": 0.08333333333333333,
+            "mrr_at_5": 0.03993055555555555
+          },
+          "cosine": {
+            "hits_at_1": 8,
+            "hits_at_5": 17,
+            "hit_at_5": 0.3541666666666667,
+            "mrr_at_5": 0.23576388888888888
+          },
+          "ridge": {
+            "hits_at_1": 6,
+            "hits_at_5": 13,
+            "hit_at_5": 0.2708333333333333,
+            "mrr_at_5": 0.18472222222222223
+          },
+          "cosine_graph": {
+            "hits_at_1": 9,
+            "hits_at_5": 19,
+            "hit_at_5": 0.3958333333333333,
+            "mrr_at_5": 0.2652777777777778
+          },
+          "ridge_graph": {
+            "hits_at_1": 8,
+            "hits_at_5": 15,
+            "hit_at_5": 0.3125,
+            "mrr_at_5": 0.2298611111111111
+          },
+          "linear": {
+            "hits_at_1": 8,
+            "hits_at_5": 18,
+            "hit_at_5": 0.375,
+            "mrr_at_5": 0.24027777777777778
+          },
+          "neural": {
+            "hits_at_1": 8,
+            "hits_at_5": 20,
+            "hit_at_5": 0.4166666666666667,
+            "mrr_at_5": 0.26979166666666665
+          }
+        },
+        "expanded": {
+          "frequency": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.020833333333333332
+          },
+          "exact": {
+            "hits_at_1": 1,
+            "hits_at_5": 4,
+            "hit_at_5": 0.08333333333333333,
+            "mrr_at_5": 0.041666666666666664
+          },
+          "cosine": {
+            "hits_at_1": 9,
+            "hits_at_5": 17,
+            "hit_at_5": 0.3541666666666667,
+            "mrr_at_5": 0.25243055555555555
+          },
+          "ridge": {
+            "hits_at_1": 9,
+            "hits_at_5": 20,
+            "hit_at_5": 0.4166666666666667,
+            "mrr_at_5": 0.27847222222222223
+          },
+          "cosine_graph": {
+            "hits_at_1": 8,
+            "hits_at_5": 19,
+            "hit_at_5": 0.3958333333333333,
+            "mrr_at_5": 0.2548611111111111
+          },
+          "ridge_graph": {
+            "hits_at_1": 8,
+            "hits_at_5": 20,
+            "hit_at_5": 0.4166666666666667,
+            "mrr_at_5": 0.27152777777777776
+          },
+          "linear": {
+            "hits_at_1": 7,
+            "hits_at_5": 22,
+            "hit_at_5": 0.4583333333333333,
+            "mrr_at_5": 0.25937499999999997
+          },
+          "neural": {
+            "hits_at_1": 10,
+            "hits_at_5": 24,
+            "hit_at_5": 0.5,
+            "mrr_at_5": 0.29305555555555557
+          }
+        },
+        "routed": {
+          "frequency": {
+            "hits_at_1": 0,
+            "hits_at_5": 3,
+            "hit_at_5": 0.0625,
+            "mrr_at_5": 0.01909722222222222
+          },
+          "exact": {
+            "hits_at_1": 1,
+            "hits_at_5": 4,
+            "hit_at_5": 0.08333333333333333,
+            "mrr_at_5": 0.03993055555555555
+          },
+          "cosine": {
+            "hits_at_1": 9,
+            "hits_at_5": 19,
+            "hit_at_5": 0.3958333333333333,
+            "mrr_at_5": 0.2607638888888889
+          },
+          "ridge": {
+            "hits_at_1": 8,
+            "hits_at_5": 15,
+            "hit_at_5": 0.3125,
+            "mrr_at_5": 0.2263888888888889
+          },
+          "cosine_graph": {
+            "hits_at_1": 8,
+            "hits_at_5": 19,
+            "hit_at_5": 0.3958333333333333,
+            "mrr_at_5": 0.2548611111111111
+          },
+          "ridge_graph": {
+            "hits_at_1": 7,
+            "hits_at_5": 15,
+            "hit_at_5": 0.3125,
+            "mrr_at_5": 0.21944444444444444
+          },
+          "linear": {
+            "hits_at_1": 9,
+            "hits_at_5": 20,
+            "hit_at_5": 0.4166666666666667,
+            "mrr_at_5": 0.26631944444444444
+          },
+          "neural": {
+            "hits_at_1": 8,
+            "hits_at_5": 22,
+            "hit_at_5": 0.4583333333333333,
+            "mrr_at_5": 0.2791666666666667
+          }
+        }
+      },
+      "paired": {
+        "expanded_vs_baseline": {
+          "wins": 4,
+          "losses": 0,
+          "delta_hit_at_5": 0.08333333333333333,
+          "interval_95": [
+            0.020833333333333332,
+            0.16666666666666666
+          ],
+          "same_first": 30,
+          "mean_shared_at_5": 4.083333333333333
+        },
+        "routed_vs_baseline": {
+          "wins": 2,
+          "losses": 0,
+          "delta_hit_at_5": 0.041666666666666664,
+          "interval_95": [
+            0.0,
+            0.10416666666666667
+          ],
+          "same_first": 42,
+          "mean_shared_at_5": 4.5625
+        },
+        "routed_vs_expanded": {
+          "wins": 0,
+          "losses": 2,
+          "delta_hit_at_5": -0.041666666666666664,
+          "interval_95": [
+            -0.10416666666666667,
+            0.0
+          ],
+          "same_first": 36,
+          "mean_shared_at_5": 4.520833333333333
+        }
+      },
+      "neural_subsets": {
+        "wood": {
+          "projects": 16,
+          "covered": 13,
+          "sent_to_expanded": 8,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 1,
+              "hits_at_5": 2,
+              "hit_at_5": 0.125,
+              "mrr_at_5": 0.09375
+            },
+            "expanded": {
+              "hits_at_1": 1,
+              "hits_at_5": 6,
+              "hit_at_5": 0.375,
+              "mrr_at_5": 0.15
+            },
+            "routed": {
+              "hits_at_1": 1,
+              "hits_at_5": 4,
+              "hit_at_5": 0.25,
+              "mrr_at_5": 0.121875
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 4,
+              "losses": 0,
+              "delta_hit_at_5": 0.25,
+              "interval_95": [
+                0.0625,
+                0.43906249999997726
+              ],
+              "same_first": 6,
+              "mean_shared_at_5": 3.125
+            },
+            "routed_vs_baseline": {
+              "wins": 2,
+              "losses": 0,
+              "delta_hit_at_5": 0.125,
+              "interval_95": [
+                0.0,
+                0.3125
+              ],
+              "same_first": 10,
+              "mean_shared_at_5": 3.6875
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 2,
+              "delta_hit_at_5": -0.125,
+              "interval_95": [
+                -0.3125,
+                0.0
+              ],
+              "same_first": 12,
+              "mean_shared_at_5": 4.4375
+            }
+          }
+        },
+        "food": {
+          "projects": 8,
+          "covered": 7,
+          "sent_to_expanded": 0,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 0,
+              "hits_at_5": 4,
+              "hit_at_5": 0.5,
+              "mrr_at_5": 0.17708333333333331
+            },
+            "expanded": {
+              "hits_at_1": 1,
+              "hits_at_5": 4,
+              "hit_at_5": 0.5,
+              "mrr_at_5": 0.21875
+            },
+            "routed": {
+              "hits_at_1": 0,
+              "hits_at_5": 4,
+              "hit_at_5": 0.5,
+              "mrr_at_5": 0.17708333333333331
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 6,
+              "mean_shared_at_5": 4.125
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 8,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 6,
+              "mean_shared_at_5": 4.125
+            }
+          }
+        },
+        "fibre": {
+          "projects": 8,
+          "covered": 7,
+          "sent_to_expanded": 0,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 3,
+              "hits_at_5": 4,
+              "hit_at_5": 0.5,
+              "mrr_at_5": 0.4166666666666667
+            },
+            "expanded": {
+              "hits_at_1": 3,
+              "hits_at_5": 4,
+              "hit_at_5": 0.5,
+              "mrr_at_5": 0.4166666666666667
+            },
+            "routed": {
+              "hits_at_1": 3,
+              "hits_at_5": 4,
+              "hit_at_5": 0.5,
+              "mrr_at_5": 0.4166666666666667
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 7,
+              "mean_shared_at_5": 4.5
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 8,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 7,
+              "mean_shared_at_5": 4.5
+            }
+          }
+        },
+        "minerals": {
+          "projects": 8,
+          "covered": 8,
+          "sent_to_expanded": 0,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 4,
+              "hits_at_5": 8,
+              "hit_at_5": 1.0,
+              "mrr_at_5": 0.75
+            },
+            "expanded": {
+              "hits_at_1": 5,
+              "hits_at_5": 8,
+              "hit_at_5": 1.0,
+              "mrr_at_5": 0.7291666666666666
+            },
+            "routed": {
+              "hits_at_1": 4,
+              "hits_at_5": 8,
+              "hit_at_5": 1.0,
+              "mrr_at_5": 0.75
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 6,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 8,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 6,
+              "mean_shared_at_5": 5.0
+            }
+          }
+        },
+        "polymers": {
+          "projects": 8,
+          "covered": 8,
+          "sent_to_expanded": 0,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 0,
+              "hits_at_5": 2,
+              "hit_at_5": 0.25,
+              "mrr_at_5": 0.0875
+            },
+            "expanded": {
+              "hits_at_1": 0,
+              "hits_at_5": 2,
+              "hit_at_5": 0.25,
+              "mrr_at_5": 0.09375
+            },
+            "routed": {
+              "hits_at_1": 0,
+              "hits_at_5": 2,
+              "hit_at_5": 0.25,
+              "mrr_at_5": 0.0875
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 5,
+              "mean_shared_at_5": 4.625
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 8,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 5,
+              "mean_shared_at_5": 4.625
+            }
+          }
+        },
+        "nonwood": {
+          "projects": 32,
+          "covered": 30,
+          "sent_to_expanded": 0,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 7,
+              "hits_at_5": 18,
+              "hit_at_5": 0.5625,
+              "mrr_at_5": 0.3578125
+            },
+            "expanded": {
+              "hits_at_1": 9,
+              "hits_at_5": 18,
+              "hit_at_5": 0.5625,
+              "mrr_at_5": 0.3645833333333333
+            },
+            "routed": {
+              "hits_at_1": 7,
+              "hits_at_5": 18,
+              "hit_at_5": 0.5625,
+              "mrr_at_5": 0.3578125
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 24,
+              "mean_shared_at_5": 4.5625
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 32,
+              "mean_shared_at_5": 5.0
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 24,
+              "mean_shared_at_5": 4.5625
+            }
+          }
+        },
+        "wood_targeted": {
+          "projects": 8,
+          "covered": 8,
+          "sent_to_expanded": 3,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 1,
+              "hits_at_5": 1,
+              "hit_at_5": 0.125,
+              "mrr_at_5": 0.125
+            },
+            "expanded": {
+              "hits_at_1": 1,
+              "hits_at_5": 5,
+              "hit_at_5": 0.625,
+              "mrr_at_5": 0.26875
+            },
+            "routed": {
+              "hits_at_1": 1,
+              "hits_at_5": 3,
+              "hit_at_5": 0.375,
+              "mrr_at_5": 0.2125
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 4,
+              "losses": 0,
+              "delta_hit_at_5": 0.5,
+              "interval_95": [
+                0.125,
+                0.875
+              ],
+              "same_first": 4,
+              "mean_shared_at_5": 3.375
+            },
+            "routed_vs_baseline": {
+              "wins": 2,
+              "losses": 0,
+              "delta_hit_at_5": 0.25,
+              "interval_95": [
+                0.0,
+                0.625
+              ],
+              "same_first": 6,
+              "mean_shared_at_5": 4.0
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 2,
+              "delta_hit_at_5": -0.25,
+              "interval_95": [
+                -0.625,
+                0.0
+              ],
+              "same_first": 6,
+              "mean_shared_at_5": 4.375
+            }
+          }
+        },
+        "wood_other": {
+          "projects": 8,
+          "covered": 5,
+          "sent_to_expanded": 5,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 0,
+              "hits_at_5": 1,
+              "hit_at_5": 0.125,
+              "mrr_at_5": 0.0625
+            },
+            "expanded": {
+              "hits_at_1": 0,
+              "hits_at_5": 1,
+              "hit_at_5": 0.125,
+              "mrr_at_5": 0.03125
+            },
+            "routed": {
+              "hits_at_1": 0,
+              "hits_at_5": 1,
+              "hit_at_5": 0.125,
+              "mrr_at_5": 0.03125
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 2,
+              "mean_shared_at_5": 2.875
+            },
+            "routed_vs_baseline": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 4,
+              "mean_shared_at_5": 3.375
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 0,
+              "delta_hit_at_5": 0.0,
+              "interval_95": [
+                0.0,
+                0.0
+              ],
+              "same_first": 6,
+              "mean_shared_at_5": 4.5
+            }
+          }
+        },
+        "covered": {
+          "projects": 43,
+          "covered": 43,
+          "sent_to_expanded": 6,
+          "scores": {
+            "baseline": {
+              "hits_at_1": 8,
+              "hits_at_5": 20,
+              "hit_at_5": 0.46511627906976744,
+              "mrr_at_5": 0.3011627906976744
+            },
+            "expanded": {
+              "hits_at_1": 10,
+              "hits_at_5": 24,
+              "hit_at_5": 0.5581395348837209,
+              "mrr_at_5": 0.3271317829457364
+            },
+            "routed": {
+              "hits_at_1": 8,
+              "hits_at_5": 22,
+              "hit_at_5": 0.5116279069767442,
+              "mrr_at_5": 0.3116279069767442
+            }
+          },
+          "paired": {
+            "expanded_vs_baseline": {
+              "wins": 4,
+              "losses": 0,
+              "delta_hit_at_5": 0.09302325581395349,
+              "interval_95": [
+                0.023255813953488372,
+                0.18604651162790697
+              ],
+              "same_first": 28,
+              "mean_shared_at_5": 4.162790697674419
+            },
+            "routed_vs_baseline": {
+              "wins": 2,
+              "losses": 0,
+              "delta_hit_at_5": 0.046511627906976744,
+              "interval_95": [
+                0.0,
+                0.11627906976744186
+              ],
+              "same_first": 39,
+              "mean_shared_at_5": 4.651162790697675
+            },
+            "routed_vs_expanded": {
+              "wins": 0,
+              "losses": 2,
+              "delta_hit_at_5": -0.046511627906976744,
+              "interval_95": [
+                -0.11627906976744186,
+                0.0
+              ],
+              "same_first": 32,
+              "mean_shared_at_5": 4.511627906976744
+            }
+          }
+        }
+      },
+      "nonwood_target_slots": {
+        "baseline": 9,
+        "expanded": 19,
+        "routed": 9
+      },
+      "false_positives": [],
+      "false_negatives": [
+        "e01",
+        "e02",
+        "e04",
+        "e05",
+        "e08",
+        "e09",
+        "e14",
+        "e15"
+      ]
+    }
+  },
+  "neural_both": {
+    "hits": {
+      "baseline": 17,
+      "expanded": 19,
+      "routed": 19
+    },
+    "routed_vs_baseline": {
+      "wins": 2,
+      "losses": 0,
+      "change": 0.041666666666666664,
+      "interval_95": [
+        0.0,
+        0.10416666666666667
+      ]
+    },
+    "routed_vs_expanded": {
+      "wins": 2,
+      "losses": 2,
+      "change": 0.0,
+      "interval_95": [
+        -0.08333333333333333,
+        0.08333333333333333
+      ]
+    }
+  },
+  "aluminium_replay": {
+    "baseline": [
+      "plastic recycling",
+      "aluminum smelting",
+      "construction materials production",
+      "plastic industry",
+      "metal recycling"
+    ],
+    "expanded": [
+      "aluminum smelting",
+      "plastic recycling",
+      "plastic industry",
+      "construction materials production",
+      "furniture manufacturing"
+    ],
+    "routed": [
+      "plastic recycling",
+      "aluminum smelting",
+      "construction materials production",
+      "plastic industry",
+      "metal recycling"
+    ]
+  },
+  "comparison_sha256": "a41cdb80f43154202d3a45ec6b8d27999a714b7e344f81c4f68a495390f32c35"
+}
