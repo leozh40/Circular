@@ -1,5 +1,9 @@
 # Circular
 
+**007B · International collection** — We screened 425 Cambridge exchange records and 177 source-linked case annotations. The first review queue contains 194 material and activity combinations across 83 project groups. A separate US register covers 542 landfill gas projects. Training is unchanged.
+
+[Review the collection](experiments/007b_collection/README.md) · [Inspect the audit](experiments/007b_collection/results.json) · [Roadmap](docs/ROADMAP.md)
+
 **007 · Material compatibility** — A graph of documented uses moved the correct activity into the top five for one of nine new projects. Similarity search went from 4/9 to 5/9. Changing one word erased that gain. Keep 006 as the reference.
 
 [See the comparison](experiments/007_compatibility/README.md) · [Check the wording test](experiments/007_compatibility/sensitivity.json) · [Try a material](experiments/007_compatibility/README.md#reproduce)
@@ -119,7 +123,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/008-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/007c-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 

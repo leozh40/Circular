@@ -1,0 +1,236 @@
+{
+  "review": {
+    "rows": 208,
+    "groups": 194,
+    "projects": 83,
+    "country_codes": [
+      "AU",
+      "BE",
+      "BR",
+      "CA",
+      "CN",
+      "CO",
+      "CZ",
+      "DE",
+      "DK",
+      "FI",
+      "FJ",
+      "FR",
+      "GB",
+      "GH",
+      "GR",
+      "IE",
+      "IN",
+      "IT",
+      "KE",
+      "KR",
+      "MX",
+      "NA",
+      "NL",
+      "PR",
+      "SE",
+      "SG",
+      "TR",
+      "TW",
+      "US",
+      "VN",
+      "ZA"
+    ]
+  },
+  "inputs_sha256": "ce9b406a398d0dbb337c75e12ef353f7bb5b9347436ff9f9d71936f3a105c81a",
+  "downloads": {
+    "maestri": {
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/56189638-be85-4ae6-8f6f-740ff503eb41/content",
+      "sha256": "13686ed2548fee95fc278df1eed96b91ab958b4a0b16e30568bc62dc45be09e6"
+    },
+    "lmop": {
+      "url": "https://www.epa.gov/system/files/documents/2024-09/opprjslmopdata-aggregated.xlsx",
+      "sha256": "dc6b61417de738cb6241408b1f1ab9608e423b2bf26e53da25b9936b9dd88a3c"
+    }
+  },
+  "maestri": {
+    "rows": 425,
+    "projects": 43,
+    "country_codes": {
+      "AU": 77,
+      "CN": 85,
+      "DE": 3,
+      "DK": 12,
+      "FI": 17,
+      "FJ": 6,
+      "GB": 43,
+      "IN": 16,
+      "IT": 91,
+      "JP": 10,
+      "KR": 10,
+      "PR": 10,
+      "PT": 5,
+      "SE": 27,
+      "TR": 2,
+      "US": 11
+    },
+    "flags_nonexclusive": {
+      "hazard_flag_or_unknown": 40,
+      "missing_material_activity_or_use": 9,
+      "not_implemented": 144,
+      "prior_park": 127,
+      "prior_source_or_party": 34,
+      "project_hold": 12,
+      "reserved_country": 10,
+      "unresolved_source_pair": 57
+    },
+    "unflagged_rows": 122,
+    "status": {
+      "Implemented": 281,
+      "Planned": 133,
+      "Under feasibility study": 11
+    },
+    "implemented": {
+      "rows": 281,
+      "projects": 35,
+      "country_codes": {
+        "AU": 62,
+        "CN": 63,
+        "DE": 3,
+        "DK": 12,
+        "FI": 17,
+        "FJ": 6,
+        "GB": 26,
+        "IN": 16,
+        "IT": 24,
+        "JP": 10,
+        "KR": 9,
+        "PR": 6,
+        "SE": 24,
+        "TR": 2,
+        "US": 1
+      },
+      "flags_nonexclusive": {
+        "hazard_flag_or_unknown": 29,
+        "missing_material_activity_or_use": 3,
+        "prior_park": 119,
+        "prior_source_or_party": 25,
+        "project_hold": 12,
+        "reserved_country": 10,
+        "unresolved_source_pair": 56
+      },
+      "unflagged_rows": 122
+    },
+    "review_groups": 114
+  },
+  "annotations": {
+    "rows": 177,
+    "projects": 112,
+    "country_codes": {
+      "AU": 17,
+      "BE": 1,
+      "BR": 6,
+      "CA": 9,
+      "CN": 10,
+      "CO": 1,
+      "CZ": 2,
+      "DK": 10,
+      "FI": 11,
+      "FR": 7,
+      "GB": 30,
+      "GH": 2,
+      "GR": 1,
+      "ID": 1,
+      "IE": 7,
+      "IN": 5,
+      "KE": 1,
+      "KR": 8,
+      "MX": 1,
+      "NA": 3,
+      "NL": 3,
+      "SE": 5,
+      "SG": 1,
+      "TW": 7,
+      "US": 13,
+      "VN": 2,
+      "ZA": 13
+    },
+    "flags_nonexclusive": {
+      "compare_lmop": 3,
+      "prior_party_or_group": 3,
+      "prior_source_or_party": 43,
+      "related_maestri_project": 44,
+      "route_only": 25
+    },
+    "unflagged_rows": 86,
+    "scope": {
+      "reported_use": 152,
+      "route_only": 25
+    },
+    "kind": {
+      "energy": 45,
+      "material": 118,
+      "water": 14
+    },
+    "documents": 82,
+    "reported_use_by_kind": {
+      "energy": 45,
+      "material": 94,
+      "water": 13
+    },
+    "review_groups": 80
+  },
+  "lmop": {
+    "projects": 542,
+    "landfills": 488,
+    "multiple_landfills": 15,
+    "end_user_field_present": 500,
+    "by_category": {
+      "Electricity": 341,
+      "Direct": 91,
+      "Renewable Natural Gas": 110
+    }
+  },
+  "prior_records_screened": 470,
+  "all_country_codes": [
+    "AU",
+    "BE",
+    "BR",
+    "CA",
+    "CN",
+    "CO",
+    "CZ",
+    "DE",
+    "DK",
+    "FI",
+    "FJ",
+    "FR",
+    "GB",
+    "GH",
+    "GR",
+    "ID",
+    "IE",
+    "IN",
+    "IT",
+    "JP",
+    "KE",
+    "KR",
+    "MX",
+    "NA",
+    "NL",
+    "PR",
+    "PT",
+    "SE",
+    "SG",
+    "TR",
+    "TW",
+    "US",
+    "VN",
+    "ZA"
+  ],
+  "local_sha256": {
+    "maestri": "588934ba1b59d61c342fb1257be940a5f380d69404e44621bda05209c18ad834",
+    "annotations": "6a304b562018f7e50431bafa27b040214df7b46e668382bde8780291e6a5db53",
+    "lmop": "11dee73ea9f86a40992f74c2e7235cfe235f816bf133faf66d7f82bca4ca2805",
+    "overlaps": "fc1382b6d5e233f87cab89b22c7ee0453e87d7fbdca524ee2c890e4b82dabf4f",
+    "maestri_groups": "64ac38cb09ea600b794bf54ce507420348fa328117ca235ae207a8a442985c80",
+    "annotation_groups": "2726dc320e5a1f0b888f7d54ed1f436fb75425d85b7a1446066ab645d766d8c0",
+    "review_csv": "06de5de5719986e1a717edfb7d3317f9eaff5efea8b34da745e11478f4522413"
+  },
+  "training_rows_added": 0
+}

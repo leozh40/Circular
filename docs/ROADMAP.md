@@ -9,7 +9,10 @@
 | [006C](../experiments/006c_pipeline/README.md) | Automate extraction, translation and cleaning | Complete for three initial sources |
 | [006D](../experiments/006d_retrain/README.md) | Import eligible examples, retrain and compare against 006 | Complete |
 | [007](../experiments/007_compatibility/README.md) | Build the evidence graph and test material compatibility | Complete |
-| 008 | Check wording stability and activity coverage before comparing neural rankings with simpler methods | Next |
+| [007B](../experiments/007b_collection/README.md) | Collect and screen international reuse evidence | Complete |
+| 007C | Review source overlap, standardise labels and reserve projects before augmenting descriptions | Next |
+| 007D | Retrain and measure gains, losses and stability under rewording | Planned |
+| 008 | Compare advanced neural ranking with simpler methods | Planned |
 
 Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.
 
