@@ -1,5 +1,9 @@
 # Circular
 
+**007 · Material compatibility** — A graph of documented uses moved the correct activity into the top five for one of nine new projects. Similarity search went from 4/9 to 5/9. Changing one word erased that gain. Keep 006 as the reference.
+
+[See the comparison](experiments/007_compatibility/README.md) · [Check the wording test](experiments/007_compatibility/sensitivity.json) · [Try a material](experiments/007_compatibility/README.md#reproduce)
+
 **006D · Retraining and reported destinations** — Adding eight cases improved the Japanese replay by one hit but gave no gain on five fresh questions. In Chile, looking up local history by municipality and waste code found a reported destination in 58.8% of first-five lists, compared with 56.9% for Naive Bayes. Keep 006 as the reference.
 
 [Read both experiments](experiments/006d_retrain/README.md) · [Check scores](experiments/006d_retrain/results.json) · [Roadmap](docs/ROADMAP.md)
@@ -115,7 +119,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/007-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/008-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 

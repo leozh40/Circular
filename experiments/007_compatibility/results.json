@@ -1,0 +1,279 @@
+{
+  "lock_sha256": "db93304f6b882688361e17d33f28ab0d92977b81ae86ac707f6dee2c3cb9b00b",
+  "japan_replay": {
+    "006": {
+      "questions": 16,
+      "covered": 12,
+      "target_conflicts": 0,
+      "semantic_max_cosine": {
+        "before": {
+          "hits_at_1": 6,
+          "hits_at_5": 9,
+          "hit_at_5": 0.5625,
+          "mrr_at_5": 0.4583333333333333
+        },
+        "after": {
+          "hits_at_1": 7,
+          "hits_at_5": 9,
+          "hit_at_5": 0.5625,
+          "mrr_at_5": 0.5
+        },
+        "wins": 0,
+        "losses": 0,
+        "changed_lists": 3,
+        "lists_with_support": 4,
+        "conflicts_displaced": 2,
+        "conflicts_remaining": 0
+      },
+      "minilm_ridge": {
+        "before": {
+          "hits_at_1": 5,
+          "hits_at_5": 8,
+          "hit_at_5": 0.5,
+          "mrr_at_5": 0.390625
+        },
+        "after": {
+          "hits_at_1": 7,
+          "hits_at_5": 8,
+          "hit_at_5": 0.5,
+          "mrr_at_5": 0.4583333333333333
+        },
+        "wins": 0,
+        "losses": 0,
+        "changed_lists": 6,
+        "lists_with_support": 4,
+        "conflicts_displaced": 4,
+        "conflicts_remaining": 0
+      }
+    },
+    "006d": {
+      "questions": 16,
+      "covered": 12,
+      "target_conflicts": 0,
+      "semantic_max_cosine": {
+        "before": {
+          "hits_at_1": 7,
+          "hits_at_5": 10,
+          "hit_at_5": 0.625,
+          "mrr_at_5": 0.5052083333333334
+        },
+        "after": {
+          "hits_at_1": 7,
+          "hits_at_5": 10,
+          "hit_at_5": 0.625,
+          "mrr_at_5": 0.5208333333333334
+        },
+        "wins": 0,
+        "losses": 0,
+        "changed_lists": 5,
+        "lists_with_support": 4,
+        "conflicts_displaced": 3,
+        "conflicts_remaining": 0
+      },
+      "minilm_ridge": {
+        "before": {
+          "hits_at_1": 5,
+          "hits_at_5": 9,
+          "hit_at_5": 0.5625,
+          "mrr_at_5": 0.421875
+        },
+        "after": {
+          "hits_at_1": 7,
+          "hits_at_5": 9,
+          "hit_at_5": 0.5625,
+          "mrr_at_5": 0.4895833333333333
+        },
+        "wins": 0,
+        "losses": 0,
+        "changed_lists": 6,
+        "lists_with_support": 4,
+        "conflicts_displaced": 4,
+        "conflicts_remaining": 0
+      }
+    }
+  },
+  "006d_replay": {
+    "006": {
+      "questions": 5,
+      "covered": 3,
+      "target_conflicts": 0,
+      "semantic_max_cosine": {
+        "before": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.2,
+          "mrr_at_5": 0.06666666666666667
+        },
+        "after": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.2,
+          "mrr_at_5": 0.06666666666666667
+        },
+        "wins": 0,
+        "losses": 0,
+        "changed_lists": 0,
+        "lists_with_support": 0,
+        "conflicts_displaced": 0,
+        "conflicts_remaining": 0
+      },
+      "minilm_ridge": {
+        "before": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "after": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "wins": 0,
+        "losses": 0,
+        "changed_lists": 0,
+        "lists_with_support": 0,
+        "conflicts_displaced": 0,
+        "conflicts_remaining": 0
+      }
+    },
+    "006d": {
+      "questions": 5,
+      "covered": 3,
+      "target_conflicts": 0,
+      "semantic_max_cosine": {
+        "before": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.2,
+          "mrr_at_5": 0.06666666666666667
+        },
+        "after": {
+          "hits_at_1": 0,
+          "hits_at_5": 1,
+          "hit_at_5": 0.2,
+          "mrr_at_5": 0.06666666666666667
+        },
+        "wins": 0,
+        "losses": 0,
+        "changed_lists": 0,
+        "lists_with_support": 0,
+        "conflicts_displaced": 0,
+        "conflicts_remaining": 0
+      },
+      "minilm_ridge": {
+        "before": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "after": {
+          "hits_at_1": 0,
+          "hits_at_5": 0,
+          "hit_at_5": 0.0,
+          "mrr_at_5": 0.0
+        },
+        "wins": 0,
+        "losses": 0,
+        "changed_lists": 0,
+        "lists_with_support": 0,
+        "conflicts_displaced": 0,
+        "conflicts_remaining": 0
+      }
+    }
+  },
+  "new": {
+    "006": {
+      "questions": 9,
+      "covered": 7,
+      "target_conflicts": 0,
+      "semantic_max_cosine": {
+        "before": {
+          "hits_at_1": 2,
+          "hits_at_5": 4,
+          "hit_at_5": 0.4444444444444444,
+          "mrr_at_5": 0.2962962962962963
+        },
+        "after": {
+          "hits_at_1": 3,
+          "hits_at_5": 5,
+          "hit_at_5": 0.5555555555555556,
+          "mrr_at_5": 0.4074074074074074
+        },
+        "wins": 1,
+        "losses": 0,
+        "changed_lists": 1,
+        "lists_with_support": 2,
+        "conflicts_displaced": 0,
+        "conflicts_remaining": 0
+      },
+      "minilm_ridge": {
+        "before": {
+          "hits_at_1": 0,
+          "hits_at_5": 4,
+          "hit_at_5": 0.4444444444444444,
+          "mrr_at_5": 0.14814814814814814
+        },
+        "after": {
+          "hits_at_1": 2,
+          "hits_at_5": 4,
+          "hit_at_5": 0.4444444444444444,
+          "mrr_at_5": 0.3055555555555556
+        },
+        "wins": 0,
+        "losses": 0,
+        "changed_lists": 2,
+        "lists_with_support": 2,
+        "conflicts_displaced": 0,
+        "conflicts_remaining": 0
+      }
+    },
+    "006d": {
+      "questions": 9,
+      "covered": 7,
+      "target_conflicts": 0,
+      "semantic_max_cosine": {
+        "before": {
+          "hits_at_1": 1,
+          "hits_at_5": 4,
+          "hit_at_5": 0.4444444444444444,
+          "mrr_at_5": 0.2314814814814815
+        },
+        "after": {
+          "hits_at_1": 2,
+          "hits_at_5": 5,
+          "hit_at_5": 0.5555555555555556,
+          "mrr_at_5": 0.3425925925925926
+        },
+        "wins": 1,
+        "losses": 0,
+        "changed_lists": 1,
+        "lists_with_support": 2,
+        "conflicts_displaced": 0,
+        "conflicts_remaining": 0
+      },
+      "minilm_ridge": {
+        "before": {
+          "hits_at_1": 0,
+          "hits_at_5": 3,
+          "hit_at_5": 0.3333333333333333,
+          "mrr_at_5": 0.12037037037037036
+        },
+        "after": {
+          "hits_at_1": 1,
+          "hits_at_5": 4,
+          "hit_at_5": 0.4444444444444444,
+          "mrr_at_5": 0.2314814814814815
+        },
+        "wins": 1,
+        "losses": 0,
+        "changed_lists": 2,
+        "lists_with_support": 2,
+        "conflicts_displaced": 0,
+        "conflicts_remaining": 0
+      }
+    }
+  }
+}
