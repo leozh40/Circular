@@ -1,0 +1,546 @@
+{
+  "inputs": {
+    "batch01.csv": "e448b30e703f031c86587e2c68da4b83f163700b7abca735fb53e63692458860"
+  },
+  "mixed_sha256": "4250daeb4bde25e7e50465f43f6304f8debc3391bc475f72191f02811f7cdf18",
+  "historical_records": 1220,
+  "evaluation": {
+    "006": 16,
+    "006D": 5,
+    "007": 9,
+    "007D": 26,
+    "008": 20,
+    "008B": 16,
+    "008C": 16,
+    "008D": 24,
+    "008E": 48
+  },
+  "evaluation_total": 180,
+  "raw_rows": 73,
+  "repeated_ids": 0,
+  "dispositions": {
+    "accepted": 62,
+    "excluded": 2,
+    "overlap": 5,
+    "review": 4
+  },
+  "duplicates": 1,
+  "additional_destinations": 4,
+  "baseline": {
+    "examples": 232,
+    "links": 259,
+    "activities": 110,
+    "singletons": 62,
+    "components": 91
+  },
+  "additions": {
+    "examples": 57,
+    "links": 61,
+    "activities": 24,
+    "singletons": 16,
+    "components": 9
+  },
+  "combined": {
+    "examples": 289,
+    "links": 320,
+    "activities": 117,
+    "singletons": 60,
+    "components": 100
+  },
+  "reinforced_singletons": [
+    "concrete manufacturing",
+    "flooring installation",
+    "food ingredient manufacturing",
+    "growing medium manufacturing",
+    "textile industry",
+    "textile recycling",
+    "textile reuse",
+    "wood product reuse"
+  ],
+  "new_activities": [
+    "animal bedding production",
+    "art production",
+    "cosmetics manufacturing",
+    "food manufacturing",
+    "footwear manufacturing",
+    "insulation manufacturing",
+    "sports surface manufacturing"
+  ],
+  "coverage": {
+    "activated carbon production": {
+      "before": 5,
+      "after": 5
+    },
+    "adhesive production": {
+      "before": 3,
+      "after": 3
+    },
+    "agriculture": {
+      "before": 5,
+      "after": 5
+    },
+    "alcohol production": {
+      "before": 1,
+      "after": 1
+    },
+    "algae cultivation": {
+      "before": 1,
+      "after": 1
+    },
+    "alkali recovery": {
+      "before": 2,
+      "after": 2
+    },
+    "alumina production": {
+      "before": 2,
+      "after": 2
+    },
+    "aluminum profile production": {
+      "before": 1,
+      "after": 1
+    },
+    "aluminum smelting": {
+      "before": 2,
+      "after": 2
+    },
+    "ammonia production": {
+      "before": 1,
+      "after": 1
+    },
+    "animal bedding production": {
+      "before": 0,
+      "after": 1
+    },
+    "animal by-product recovery": {
+      "before": 1,
+      "after": 1
+    },
+    "animal feed": {
+      "before": 9,
+      "after": 9
+    },
+    "architectural cladding manufacturing": {
+      "before": 1,
+      "after": 1
+    },
+    "art production": {
+      "before": 0,
+      "after": 1
+    },
+    "asphalt plant": {
+      "before": 2,
+      "after": 4
+    },
+    "bag manufacturing": {
+      "before": 2,
+      "after": 2
+    },
+    "biofuel production": {
+      "before": 1,
+      "after": 1
+    },
+    "biogas production": {
+      "before": 3,
+      "after": 3
+    },
+    "block production": {
+      "before": 1,
+      "after": 1
+    },
+    "boiler operations": {
+      "before": 2,
+      "after": 2
+    },
+    "brewing": {
+      "before": 3,
+      "after": 3
+    },
+    "brick production": {
+      "before": 4,
+      "after": 6
+    },
+    "building repair": {
+      "before": 1,
+      "after": 1
+    },
+    "bulk handling": {
+      "before": 1,
+      "after": 1
+    },
+    "calcium carbonate production": {
+      "before": 4,
+      "after": 4
+    },
+    "cement production": {
+      "before": 23,
+      "after": 24
+    },
+    "cementitious material manufacturing": {
+      "before": 1,
+      "after": 1
+    },
+    "ceramics production": {
+      "before": 1,
+      "after": 1
+    },
+    "chemical manufacturing": {
+      "before": 1,
+      "after": 1
+    },
+    "chlorine dioxide production": {
+      "before": 1,
+      "after": 1
+    },
+    "citric acid production": {
+      "before": 1,
+      "after": 1
+    },
+    "clinker production": {
+      "before": 2,
+      "after": 2
+    },
+    "coal fired power plant": {
+      "before": 1,
+      "after": 1
+    },
+    "coal gasification plant": {
+      "before": 1,
+      "after": 1
+    },
+    "coal mining": {
+      "before": 1,
+      "after": 1
+    },
+    "coating and finishing": {
+      "before": 1,
+      "after": 1
+    },
+    "coffee residue recovery": {
+      "before": 1,
+      "after": 1
+    },
+    "coffin manufacturing": {
+      "before": 2,
+      "after": 2
+    },
+    "cogeneration plant": {
+      "before": 1,
+      "after": 1
+    },
+    "compound fertilizer": {
+      "before": 3,
+      "after": 3
+    },
+    "concrete manufacturing": {
+      "before": 1,
+      "after": 2
+    },
+    "construction": {
+      "before": 7,
+      "after": 34
+    },
+    "construction materials production": {
+      "before": 10,
+      "after": 12
+    },
+    "container refurbishment": {
+      "before": 1,
+      "after": 1
+    },
+    "cosmetics manufacturing": {
+      "before": 0,
+      "after": 4
+    },
+    "craft manufacturing": {
+      "before": 4,
+      "after": 4
+    },
+    "custom pvc products manufacturing": {
+      "before": 1,
+      "after": 1
+    },
+    "district heating": {
+      "before": 2,
+      "after": 2
+    },
+    "electroplating": {
+      "before": 1,
+      "after": 1
+    },
+    "electroplating wastewater treatment": {
+      "before": 1,
+      "after": 1
+    },
+    "equipment operation": {
+      "before": 1,
+      "after": 1
+    },
+    "fertilizer production": {
+      "before": 6,
+      "after": 6
+    },
+    "fish farm": {
+      "before": 1,
+      "after": 1
+    },
+    "flat glass manufacturing": {
+      "before": 1,
+      "after": 1
+    },
+    "flooring installation": {
+      "before": 1,
+      "after": 2
+    },
+    "flooring product manufacturing": {
+      "before": 4,
+      "after": 6
+    },
+    "food ingredient manufacturing": {
+      "before": 1,
+      "after": 5
+    },
+    "food manufacturing": {
+      "before": 0,
+      "after": 1
+    },
+    "footwear manufacturing": {
+      "before": 0,
+      "after": 1
+    },
+    "fuel manufacturing": {
+      "before": 5,
+      "after": 5
+    },
+    "furniture manufacturing": {
+      "before": 6,
+      "after": 6
+    },
+    "greenhouse cultivation": {
+      "before": 2,
+      "after": 2
+    },
+    "growing medium manufacturing": {
+      "before": 1,
+      "after": 3
+    },
+    "gypsum board manufacturing": {
+      "before": 1,
+      "after": 1
+    },
+    "hardware recycling": {
+      "before": 1,
+      "after": 1
+    },
+    "industrial gas": {
+      "before": 2,
+      "after": 2
+    },
+    "inorganic basic chemicals production": {
+      "before": 1,
+      "after": 1
+    },
+    "insulation manufacturing": {
+      "before": 0,
+      "after": 1
+    },
+    "iron and steel production": {
+      "before": 3,
+      "after": 3
+    },
+    "landscape materials production": {
+      "before": 5,
+      "after": 5
+    },
+    "landscaping products": {
+      "before": 1,
+      "after": 1
+    },
+    "lead recycling": {
+      "before": 2,
+      "after": 2
+    },
+    "livestock farming": {
+      "before": 1,
+      "after": 1
+    },
+    "medical waste treatment": {
+      "before": 1,
+      "after": 1
+    },
+    "metal recycling": {
+      "before": 1,
+      "after": 1
+    },
+    "metallurgical enterprises": {
+      "before": 1,
+      "after": 1
+    },
+    "microalgae cultivation": {
+      "before": 1,
+      "after": 1
+    },
+    "mine reclamation": {
+      "before": 1,
+      "after": 1
+    },
+    "mining": {
+      "before": 3,
+      "after": 3
+    },
+    "nickel and vanadium recovery": {
+      "before": 1,
+      "after": 1
+    },
+    "nickel refining": {
+      "before": 1,
+      "after": 1
+    },
+    "oil recycling": {
+      "before": 1,
+      "after": 1
+    },
+    "oil refinery": {
+      "before": 6,
+      "after": 6
+    },
+    "organic basic chemicals production": {
+      "before": 3,
+      "after": 3
+    },
+    "organic composting": {
+      "before": 2,
+      "after": 3
+    },
+    "packaging reuse": {
+      "before": 1,
+      "after": 1
+    },
+    "pallet manufacturing": {
+      "before": 4,
+      "after": 5
+    },
+    "paper mill": {
+      "before": 3,
+      "after": 3
+    },
+    "particleboard manufacturing": {
+      "before": 4,
+      "after": 5
+    },
+    "pig farming": {
+      "before": 1,
+      "after": 1
+    },
+    "plastic additive production": {
+      "before": 2,
+      "after": 2
+    },
+    "plastic industry": {
+      "before": 2,
+      "after": 2
+    },
+    "plastic recycling": {
+      "before": 4,
+      "after": 4
+    },
+    "power plant": {
+      "before": 11,
+      "after": 11
+    },
+    "pulp and paper mills": {
+      "before": 4,
+      "after": 4
+    },
+    "pulp production": {
+      "before": 1,
+      "after": 1
+    },
+    "salt farming": {
+      "before": 1,
+      "after": 1
+    },
+    "scrap materials trading": {
+      "before": 1,
+      "after": 1
+    },
+    "silica production": {
+      "before": 1,
+      "after": 1
+    },
+    "silicon-aluminum-titanium alloy production": {
+      "before": 1,
+      "after": 1
+    },
+    "solvent recycling": {
+      "before": 2,
+      "after": 2
+    },
+    "sporting goods manufacturing": {
+      "before": 1,
+      "after": 1
+    },
+    "sports surface manufacturing": {
+      "before": 0,
+      "after": 1
+    },
+    "stone and ceramic industry": {
+      "before": 4,
+      "after": 4
+    },
+    "stone wool manufacturing": {
+      "before": 1,
+      "after": 1
+    },
+    "sugarcane farming": {
+      "before": 1,
+      "after": 1
+    },
+    "sulfur processing": {
+      "before": 1,
+      "after": 1
+    },
+    "sulfuric acid production": {
+      "before": 2,
+      "after": 2
+    },
+    "synthetic fiber production": {
+      "before": 2,
+      "after": 2
+    },
+    "textile industry": {
+      "before": 1,
+      "after": 2
+    },
+    "textile recycling": {
+      "before": 1,
+      "after": 2
+    },
+    "textile reuse": {
+      "before": 1,
+      "after": 2
+    },
+    "waste paper trading": {
+      "before": 1,
+      "after": 1
+    },
+    "wastewater treatment": {
+      "before": 3,
+      "after": 3
+    },
+    "water purification agent production": {
+      "before": 1,
+      "after": 1
+    },
+    "wood product reuse": {
+      "before": 1,
+      "after": 2
+    }
+  },
+  "local_sha256": {
+    "ledger": "40775df1127d0e9c725a5a3b011bebf5f80bec42becccdcfbf52648419259bad",
+    "review": "00c81af3d9473c76909cb8679c12828f77358edc93f674042e17761a8ce1a60e",
+    "excluded": "86177d56021d84dcb9ef399eefaec010e652c6c91657b03fea16bcb077d93396",
+    "accepted": "e7359fc5fa08e8fceb4a1d01508d6d8614abb3b8c46596476154b6029c16132b",
+    "train": "2f54d065e9cd1c94fadca7fafc6c234996168a14b0ac0de6ee8313460df34a5a"
+  }
+}
