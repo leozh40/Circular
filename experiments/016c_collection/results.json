@@ -1,0 +1,23 @@
+{
+  "preview_sha256": "1f9c8abb20f5754fd0bc310d5e8d6fa6d5ce6c7ca9eb7ffcecfcd1770473d7c0",
+  "history": 1742,
+  "raw": 83,
+  "repeated_ids": 0,
+  "documents": 54,
+  "dispositions": {
+    "accepted": 46,
+    "excluded": 7,
+    "overlap": 15,
+    "reserved": 6,
+    "review": 9
+  },
+  "train": {
+    "examples": 44,
+    "links": 46,
+    "activities": 21,
+    "singletons": 12,
+    "components": 29
+  },
+  "additional_reserve": 6,
+  "reserve_groups": 4
+}
