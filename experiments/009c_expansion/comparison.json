@@ -1,0 +1,5370 @@
+{
+  "training": {
+    "original": 232,
+    "previous": 398,
+    "full": 509,
+    "reduced": 371,
+    "reduced_plus_batch": 482
+  },
+  "train_sha256": "c6b977b4d6f1593d8c837c87a97a8733c956c8dea8b380051e07ec343f5639b2",
+  "predictions_sha256": "2e8b91652dfe48f98bc768cc71f035ca8b26d726b82e713b58b071ad8e7610f0",
+  "scores": {
+    "all": {
+      "n": 180,
+      "frequency": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          13,
+          16
+        ],
+        "gains": 7,
+        "losses": 4
+      },
+      "exact": {
+        "first": [
+          8,
+          8
+        ],
+        "top5": [
+          17,
+          21
+        ],
+        "gains": 8,
+        "losses": 4
+      },
+      "cosine": {
+        "first": [
+          37,
+          34
+        ],
+        "top5": [
+          105,
+          100
+        ],
+        "gains": 4,
+        "losses": 9
+      },
+      "ridge": {
+        "first": [
+          43,
+          45
+        ],
+        "top5": [
+          93,
+          92
+        ],
+        "gains": 9,
+        "losses": 10
+      },
+      "cosine_graph": {
+        "first": [
+          40,
+          39
+        ],
+        "top5": [
+          105,
+          103
+        ],
+        "gains": 4,
+        "losses": 6
+      },
+      "ridge_graph": {
+        "first": [
+          49,
+          50
+        ],
+        "top5": [
+          92,
+          93
+        ],
+        "gains": 9,
+        "losses": 8
+      },
+      "linear": {
+        "first": [
+          51,
+          49
+        ],
+        "top5": [
+          105,
+          104
+        ],
+        "gains": 5,
+        "losses": 6
+      },
+      "neural": {
+        "first": [
+          52,
+          47
+        ],
+        "top5": [
+          102,
+          107
+        ],
+        "gains": 10,
+        "losses": 5
+      }
+    },
+    "006": {
+      "n": 16,
+      "frequency": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          12,
+          11
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          4,
+          3
+        ],
+        "top5": [
+          11,
+          8
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "cosine_graph": {
+        "first": [
+          5,
+          5
+        ],
+        "top5": [
+          12,
+          12
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          7,
+          5
+        ],
+        "top5": [
+          11,
+          8
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "linear": {
+        "first": [
+          4,
+          5
+        ],
+        "top5": [
+          11,
+          12
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          11,
+          11
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "unclassified": {
+      "n": 56,
+      "frequency": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          9,
+          10
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          6,
+          7
+        ],
+        "top5": [
+          11,
+          13
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          24,
+          23
+        ],
+        "gains": 1,
+        "losses": 2
+      },
+      "ridge": {
+        "first": [
+          8,
+          8
+        ],
+        "top5": [
+          21,
+          19
+        ],
+        "gains": 1,
+        "losses": 3
+      },
+      "cosine_graph": {
+        "first": [
+          8,
+          7
+        ],
+        "top5": [
+          25,
+          26
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          12,
+          10
+        ],
+        "top5": [
+          21,
+          19
+        ],
+        "gains": 1,
+        "losses": 3
+      },
+      "linear": {
+        "first": [
+          7,
+          8
+        ],
+        "top5": [
+          25,
+          24
+        ],
+        "gains": 1,
+        "losses": 2
+      },
+      "neural": {
+        "first": [
+          7,
+          5
+        ],
+        "top5": [
+          22,
+          23
+        ],
+        "gains": 2,
+        "losses": 1
+      }
+    },
+    "006D": {
+      "n": 5,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "007": {
+      "n": 9,
+      "frequency": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          3,
+          3
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          3,
+          3
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          5,
+          4
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "007D": {
+      "n": 26,
+      "frequency": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          4,
+          5
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          2,
+          3
+        ],
+        "top5": [
+          6,
+          8
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          7,
+          8
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          2,
+          3
+        ],
+        "top5": [
+          6,
+          7
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          7,
+          8
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          6,
+          7
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          8,
+          7
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          7,
+          9
+        ],
+        "gains": 2,
+        "losses": 0
+      }
+    },
+    "008": {
+      "n": 20,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          1
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          1,
+          2
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          3,
+          2
+        ],
+        "top5": [
+          9,
+          8
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          4,
+          3
+        ],
+        "top5": [
+          10,
+          9
+        ],
+        "gains": 2,
+        "losses": 3
+      },
+      "cosine_graph": {
+        "first": [
+          4,
+          3
+        ],
+        "top5": [
+          9,
+          8
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge_graph": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "linear": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          9,
+          10
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 2,
+        "losses": 2
+      }
+    },
+    "food": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          13,
+          10
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "ridge": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          11,
+          10
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          12,
+          10
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          11,
+          10
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          11,
+          11
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          12,
+          11
+        ],
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "fibre": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          8,
+          8
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          11,
+          10
+        ],
+        "gains": 1,
+        "losses": 2
+      },
+      "cosine_graph": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          8,
+          8
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          5,
+          5
+        ],
+        "top5": [
+          11,
+          11
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          4,
+          3
+        ],
+        "top5": [
+          9,
+          9
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          11,
+          11
+        ],
+        "gains": 1,
+        "losses": 1
+      }
+    },
+    "minerals": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          6,
+          6
+        ],
+        "top5": [
+          12,
+          11
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          6,
+          6
+        ],
+        "top5": [
+          10,
+          13
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          6,
+          6
+        ],
+        "top5": [
+          12,
+          11
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge_graph": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          10,
+          13
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          9,
+          9
+        ],
+        "top5": [
+          13,
+          14
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          9,
+          8
+        ],
+        "top5": [
+          13,
+          14
+        ],
+        "gains": 1,
+        "losses": 0
+      }
+    },
+    "polymers": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          7,
+          6
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          2,
+          1
+        ],
+        "top5": [
+          6,
+          5
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          7,
+          6
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge_graph": {
+        "first": [
+          2,
+          1
+        ],
+        "top5": [
+          6,
+          5
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          7,
+          5
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "neural": {
+        "first": [
+          4,
+          3
+        ],
+        "top5": [
+          6,
+          6
+        ],
+        "gains": 1,
+        "losses": 1
+      }
+    },
+    "008B": {
+      "n": 16,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          3,
+          4
+        ],
+        "top5": [
+          10,
+          9
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          2,
+          3
+        ],
+        "top5": [
+          8,
+          9
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          4,
+          5
+        ],
+        "top5": [
+          10,
+          9
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge_graph": {
+        "first": [
+          4,
+          5
+        ],
+        "top5": [
+          8,
+          9
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          10,
+          9
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 1,
+        "losses": 1
+      }
+    },
+    "008C": {
+      "n": 16,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          1,
+          4
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          7,
+          8
+        ],
+        "top5": [
+          12,
+          12
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          8,
+          8
+        ],
+        "top5": [
+          12,
+          10
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "cosine_graph": {
+        "first": [
+          6,
+          7
+        ],
+        "top5": [
+          12,
+          12
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          12,
+          10
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "linear": {
+        "first": [
+          8,
+          9
+        ],
+        "top5": [
+          13,
+          12
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          9,
+          8
+        ],
+        "top5": [
+          13,
+          12
+        ],
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "wood": {
+      "n": 48,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          4,
+          0
+        ],
+        "gains": 0,
+        "losses": 4
+      },
+      "exact": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          5,
+          1
+        ],
+        "gains": 0,
+        "losses": 4
+      },
+      "cosine": {
+        "first": [
+          16,
+          14
+        ],
+        "top5": [
+          35,
+          36
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "ridge": {
+        "first": [
+          13,
+          16
+        ],
+        "top5": [
+          27,
+          30
+        ],
+        "gains": 4,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          14,
+          14
+        ],
+        "top5": [
+          35,
+          36
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          12,
+          16
+        ],
+        "top5": [
+          26,
+          30
+        ],
+        "gains": 4,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          17,
+          16
+        ],
+        "top5": [
+          33,
+          35
+        ],
+        "gains": 3,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          18,
+          18
+        ],
+        "top5": [
+          31,
+          36
+        ],
+        "gains": 5,
+        "losses": 0
+      }
+    },
+    "paper": {
+      "n": 4,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "textile": {
+      "n": 4,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          4,
+          3
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          4,
+          3
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "008D": {
+      "n": 24,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          0
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          0
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "cosine": {
+        "first": [
+          8,
+          6
+        ],
+        "top5": [
+          19,
+          20
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "ridge": {
+        "first": [
+          5,
+          7
+        ],
+        "top5": [
+          17,
+          19
+        ],
+        "gains": 3,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          8,
+          7
+        ],
+        "top5": [
+          19,
+          19
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          5,
+          8
+        ],
+        "top5": [
+          16,
+          19
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          10,
+          9
+        ],
+        "top5": [
+          18,
+          20
+        ],
+        "gains": 3,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          10,
+          11
+        ],
+        "top5": [
+          18,
+          21
+        ],
+        "gains": 3,
+        "losses": 0
+      }
+    },
+    "008E": {
+      "n": 48,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          1,
+          2
+        ],
+        "gains": 2,
+        "losses": 1
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          1,
+          2
+        ],
+        "gains": 2,
+        "losses": 1
+      },
+      "cosine": {
+        "first": [
+          11,
+          10
+        ],
+        "top5": [
+          31,
+          28
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "ridge": {
+        "first": [
+          16,
+          16
+        ],
+        "top5": [
+          25,
+          26
+        ],
+        "gains": 2,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          10,
+          10
+        ],
+        "top5": [
+          30,
+          29
+        ],
+        "gains": 1,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          16,
+          16
+        ],
+        "top5": [
+          25,
+          26
+        ],
+        "gains": 2,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          17,
+          15
+        ],
+        "top5": [
+          30,
+          29
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          18,
+          15
+        ],
+        "top5": [
+          29,
+          31
+        ],
+        "gains": 2,
+        "losses": 0
+      }
+    }
+  },
+  "cumulative": {
+    "all": {
+      "n": 180,
+      "frequency": {
+        "first": [
+          1,
+          7
+        ],
+        "top5": [
+          17,
+          16
+        ],
+        "gains": 8,
+        "losses": 9
+      },
+      "exact": {
+        "first": [
+          1,
+          8
+        ],
+        "top5": [
+          20,
+          21
+        ],
+        "gains": 10,
+        "losses": 9
+      },
+      "cosine": {
+        "first": [
+          35,
+          34
+        ],
+        "top5": [
+          87,
+          100
+        ],
+        "gains": 30,
+        "losses": 17
+      },
+      "ridge": {
+        "first": [
+          32,
+          45
+        ],
+        "top5": [
+          77,
+          92
+        ],
+        "gains": 35,
+        "losses": 20
+      },
+      "cosine_graph": {
+        "first": [
+          36,
+          39
+        ],
+        "top5": [
+          88,
+          103
+        ],
+        "gains": 29,
+        "losses": 14
+      },
+      "ridge_graph": {
+        "first": [
+          33,
+          50
+        ],
+        "top5": [
+          78,
+          93
+        ],
+        "gains": 34,
+        "losses": 19
+      },
+      "linear": {
+        "first": [
+          32,
+          49
+        ],
+        "top5": [
+          90,
+          104
+        ],
+        "gains": 26,
+        "losses": 12
+      },
+      "neural": {
+        "first": [
+          40,
+          47
+        ],
+        "top5": [
+          94,
+          107
+        ],
+        "gains": 25,
+        "losses": 12
+      }
+    },
+    "006": {
+      "n": 16,
+      "frequency": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "exact": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "cosine": {
+        "first": [
+          5,
+          3
+        ],
+        "top5": [
+          10,
+          11
+        ],
+        "gains": 2,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          4,
+          3
+        ],
+        "top5": [
+          9,
+          8
+        ],
+        "gains": 2,
+        "losses": 3
+      },
+      "cosine_graph": {
+        "first": [
+          5,
+          5
+        ],
+        "top5": [
+          10,
+          12
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          6,
+          5
+        ],
+        "top5": [
+          9,
+          8
+        ],
+        "gains": 2,
+        "losses": 3
+      },
+      "linear": {
+        "first": [
+          5,
+          5
+        ],
+        "top5": [
+          9,
+          12
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          6,
+          4
+        ],
+        "top5": [
+          10,
+          11
+        ],
+        "gains": 2,
+        "losses": 1
+      }
+    },
+    "unclassified": {
+      "n": 56,
+      "frequency": {
+        "first": [
+          1,
+          7
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "exact": {
+        "first": [
+          0,
+          7
+        ],
+        "top5": [
+          12,
+          13
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "cosine": {
+        "first": [
+          6,
+          4
+        ],
+        "top5": [
+          19,
+          23
+        ],
+        "gains": 7,
+        "losses": 3
+      },
+      "ridge": {
+        "first": [
+          4,
+          8
+        ],
+        "top5": [
+          17,
+          19
+        ],
+        "gains": 8,
+        "losses": 6
+      },
+      "cosine_graph": {
+        "first": [
+          8,
+          7
+        ],
+        "top5": [
+          20,
+          26
+        ],
+        "gains": 7,
+        "losses": 1
+      },
+      "ridge_graph": {
+        "first": [
+          8,
+          10
+        ],
+        "top5": [
+          17,
+          19
+        ],
+        "gains": 8,
+        "losses": 6
+      },
+      "linear": {
+        "first": [
+          5,
+          8
+        ],
+        "top5": [
+          20,
+          24
+        ],
+        "gains": 7,
+        "losses": 3
+      },
+      "neural": {
+        "first": [
+          7,
+          5
+        ],
+        "top5": [
+          21,
+          23
+        ],
+        "gains": 5,
+        "losses": 3
+      }
+    },
+    "006D": {
+      "n": 5,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          1,
+          2
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          1,
+          2
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "007": {
+      "n": 9,
+      "frequency": {
+        "first": [
+          0,
+          3
+        ],
+        "top5": [
+          3,
+          3
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          3
+        ],
+        "top5": [
+          3,
+          3
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "ridge": {
+        "first": [
+          0,
+          2
+        ],
+        "top5": [
+          3,
+          4
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "cosine_graph": {
+        "first": [
+          2,
+          1
+        ],
+        "top5": [
+          3,
+          4
+        ],
+        "gains": 2,
+        "losses": 1
+      },
+      "ridge_graph": {
+        "first": [
+          1,
+          2
+        ],
+        "top5": [
+          3,
+          4
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "linear": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          3,
+          4
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "neural": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 1,
+        "losses": 2
+      }
+    },
+    "007D": {
+      "n": 26,
+      "frequency": {
+        "first": [
+          0,
+          3
+        ],
+        "top5": [
+          4,
+          5
+        ],
+        "gains": 2,
+        "losses": 1
+      },
+      "exact": {
+        "first": [
+          0,
+          3
+        ],
+        "top5": [
+          6,
+          8
+        ],
+        "gains": 3,
+        "losses": 1
+      },
+      "cosine": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          6,
+          8
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          0,
+          3
+        ],
+        "top5": [
+          5,
+          7
+        ],
+        "gains": 3,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          6,
+          8
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          1,
+          3
+        ],
+        "top5": [
+          5,
+          7
+        ],
+        "gains": 3,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          7,
+          7
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          7,
+          9
+        ],
+        "gains": 2,
+        "losses": 0
+      }
+    },
+    "008": {
+      "n": 20,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          1,
+          2
+        ],
+        "gains": 2,
+        "losses": 1
+      },
+      "cosine": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          7,
+          8
+        ],
+        "gains": 4,
+        "losses": 3
+      },
+      "ridge": {
+        "first": [
+          2,
+          3
+        ],
+        "top5": [
+          6,
+          9
+        ],
+        "gains": 6,
+        "losses": 3
+      },
+      "cosine_graph": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          7,
+          8
+        ],
+        "gains": 4,
+        "losses": 3
+      },
+      "ridge_graph": {
+        "first": [
+          2,
+          4
+        ],
+        "top5": [
+          6,
+          10
+        ],
+        "gains": 6,
+        "losses": 2
+      },
+      "linear": {
+        "first": [
+          1,
+          4
+        ],
+        "top5": [
+          7,
+          10
+        ],
+        "gains": 4,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          1,
+          4
+        ],
+        "top5": [
+          9,
+          10
+        ],
+        "gains": 4,
+        "losses": 3
+      }
+    },
+    "food": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          0
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          1
+        ],
+        "gains": 1,
+        "losses": 3
+      },
+      "cosine": {
+        "first": [
+          2,
+          4
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "ridge": {
+        "first": [
+          2,
+          7
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "cosine_graph": {
+        "first": [
+          2,
+          4
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          2,
+          7
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "linear": {
+        "first": [
+          2,
+          4
+        ],
+        "top5": [
+          9,
+          11
+        ],
+        "gains": 3,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          3,
+          4
+        ],
+        "top5": [
+          9,
+          11
+        ],
+        "gains": 3,
+        "losses": 1
+      }
+    },
+    "fibre": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          0,
+          2
+        ],
+        "top5": [
+          6,
+          8
+        ],
+        "gains": 5,
+        "losses": 3
+      },
+      "ridge": {
+        "first": [
+          2,
+          3
+        ],
+        "top5": [
+          5,
+          10
+        ],
+        "gains": 7,
+        "losses": 2
+      },
+      "cosine_graph": {
+        "first": [
+          3,
+          4
+        ],
+        "top5": [
+          6,
+          8
+        ],
+        "gains": 5,
+        "losses": 3
+      },
+      "ridge_graph": {
+        "first": [
+          2,
+          5
+        ],
+        "top5": [
+          6,
+          11
+        ],
+        "gains": 6,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          1,
+          3
+        ],
+        "top5": [
+          5,
+          9
+        ],
+        "gains": 5,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          1,
+          4
+        ],
+        "top5": [
+          5,
+          11
+        ],
+        "gains": 7,
+        "losses": 1
+      }
+    },
+    "minerals": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          5,
+          6
+        ],
+        "top5": [
+          10,
+          11
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "ridge": {
+        "first": [
+          4,
+          6
+        ],
+        "top5": [
+          7,
+          13
+        ],
+        "gains": 6,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          5,
+          6
+        ],
+        "top5": [
+          10,
+          11
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          5,
+          7
+        ],
+        "top5": [
+          7,
+          13
+        ],
+        "gains": 6,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          6,
+          9
+        ],
+        "top5": [
+          12,
+          14
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          6,
+          8
+        ],
+        "top5": [
+          12,
+          14
+        ],
+        "gains": 2,
+        "losses": 0
+      }
+    },
+    "polymers": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          2,
+          1
+        ],
+        "top5": [
+          4,
+          6
+        ],
+        "gains": 5,
+        "losses": 3
+      },
+      "ridge": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          3,
+          5
+        ],
+        "gains": 4,
+        "losses": 2
+      },
+      "cosine_graph": {
+        "first": [
+          2,
+          1
+        ],
+        "top5": [
+          4,
+          6
+        ],
+        "gains": 5,
+        "losses": 3
+      },
+      "ridge_graph": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          3,
+          5
+        ],
+        "gains": 4,
+        "losses": 2
+      },
+      "linear": {
+        "first": [
+          0,
+          4
+        ],
+        "top5": [
+          7,
+          5
+        ],
+        "gains": 2,
+        "losses": 4
+      },
+      "neural": {
+        "first": [
+          0,
+          3
+        ],
+        "top5": [
+          7,
+          6
+        ],
+        "gains": 3,
+        "losses": 4
+      }
+    },
+    "008B": {
+      "n": 16,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          2,
+          4
+        ],
+        "top5": [
+          9,
+          9
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          6,
+          9
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          3,
+          5
+        ],
+        "top5": [
+          9,
+          9
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "ridge_graph": {
+        "first": [
+          4,
+          5
+        ],
+        "top5": [
+          6,
+          9
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          3,
+          4
+        ],
+        "top5": [
+          9,
+          9
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          9,
+          10
+        ],
+        "gains": 2,
+        "losses": 1
+      }
+    },
+    "008C": {
+      "n": 16,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          1,
+          4
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          6,
+          8
+        ],
+        "top5": [
+          8,
+          12
+        ],
+        "gains": 4,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          5,
+          8
+        ],
+        "top5": [
+          7,
+          10
+        ],
+        "gains": 4,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          5,
+          7
+        ],
+        "top5": [
+          8,
+          12
+        ],
+        "gains": 4,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          4,
+          7
+        ],
+        "top5": [
+          7,
+          10
+        ],
+        "gains": 4,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          3,
+          9
+        ],
+        "top5": [
+          9,
+          12
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          4,
+          8
+        ],
+        "top5": [
+          10,
+          12
+        ],
+        "gains": 2,
+        "losses": 0
+      }
+    },
+    "wood": {
+      "n": 48,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          4,
+          0
+        ],
+        "gains": 0,
+        "losses": 4
+      },
+      "exact": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          5,
+          1
+        ],
+        "gains": 0,
+        "losses": 4
+      },
+      "cosine": {
+        "first": [
+          19,
+          14
+        ],
+        "top5": [
+          36,
+          36
+        ],
+        "gains": 4,
+        "losses": 4
+      },
+      "ridge": {
+        "first": [
+          20,
+          16
+        ],
+        "top5": [
+          34,
+          30
+        ],
+        "gains": 4,
+        "losses": 8
+      },
+      "cosine_graph": {
+        "first": [
+          15,
+          14
+        ],
+        "top5": [
+          36,
+          36
+        ],
+        "gains": 3,
+        "losses": 3
+      },
+      "ridge_graph": {
+        "first": [
+          16,
+          16
+        ],
+        "top5": [
+          34,
+          30
+        ],
+        "gains": 4,
+        "losses": 8
+      },
+      "linear": {
+        "first": [
+          18,
+          16
+        ],
+        "top5": [
+          34,
+          35
+        ],
+        "gains": 4,
+        "losses": 3
+      },
+      "neural": {
+        "first": [
+          23,
+          18
+        ],
+        "top5": [
+          36,
+          36
+        ],
+        "gains": 3,
+        "losses": 3
+      }
+    },
+    "paper": {
+      "n": 4,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          0,
+          2
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          0,
+          2
+        ],
+        "top5": [
+          0,
+          2
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          0,
+          2
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          0,
+          2
+        ],
+        "top5": [
+          0,
+          2
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          0,
+          2
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          0,
+          2
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "textile": {
+      "n": 4,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          1,
+          2
+        ],
+        "top5": [
+          2,
+          4
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          0,
+          2
+        ],
+        "top5": [
+          1,
+          3
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          1,
+          2
+        ],
+        "top5": [
+          2,
+          4
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          0,
+          2
+        ],
+        "top5": [
+          1,
+          3
+        ],
+        "gains": 2,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          0,
+          3
+        ],
+        "top5": [
+          1,
+          4
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          0,
+          3
+        ],
+        "top5": [
+          2,
+          4
+        ],
+        "gains": 2,
+        "losses": 0
+      }
+    },
+    "008D": {
+      "n": 24,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          0
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          0
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "cosine": {
+        "first": [
+          10,
+          6
+        ],
+        "top5": [
+          20,
+          20
+        ],
+        "gains": 3,
+        "losses": 3
+      },
+      "ridge": {
+        "first": [
+          10,
+          7
+        ],
+        "top5": [
+          20,
+          19
+        ],
+        "gains": 3,
+        "losses": 4
+      },
+      "cosine_graph": {
+        "first": [
+          8,
+          7
+        ],
+        "top5": [
+          20,
+          19
+        ],
+        "gains": 2,
+        "losses": 3
+      },
+      "ridge_graph": {
+        "first": [
+          8,
+          8
+        ],
+        "top5": [
+          20,
+          19
+        ],
+        "gains": 3,
+        "losses": 4
+      },
+      "linear": {
+        "first": [
+          11,
+          9
+        ],
+        "top5": [
+          20,
+          20
+        ],
+        "gains": 3,
+        "losses": 3
+      },
+      "neural": {
+        "first": [
+          13,
+          11
+        ],
+        "top5": [
+          21,
+          21
+        ],
+        "gains": 2,
+        "losses": 2
+      }
+    },
+    "008E": {
+      "n": 48,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 2,
+        "losses": 3
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 2,
+        "losses": 3
+      },
+      "cosine": {
+        "first": [
+          9,
+          10
+        ],
+        "top5": [
+          24,
+          28
+        ],
+        "gains": 11,
+        "losses": 7
+      },
+      "ridge": {
+        "first": [
+          8,
+          16
+        ],
+        "top5": [
+          21,
+          26
+        ],
+        "gains": 11,
+        "losses": 6
+      },
+      "cosine_graph": {
+        "first": [
+          9,
+          10
+        ],
+        "top5": [
+          24,
+          29
+        ],
+        "gains": 11,
+        "losses": 6
+      },
+      "ridge_graph": {
+        "first": [
+          7,
+          16
+        ],
+        "top5": [
+          22,
+          26
+        ],
+        "gains": 10,
+        "losses": 6
+      },
+      "linear": {
+        "first": [
+          9,
+          15
+        ],
+        "top5": [
+          25,
+          29
+        ],
+        "gains": 8,
+        "losses": 4
+      },
+      "neural": {
+        "first": [
+          10,
+          15
+        ],
+        "top5": [
+          24,
+          31
+        ],
+        "gains": 10,
+        "losses": 3
+      }
+    }
+  },
+  "sensitivity": {
+    "all": {
+      "n": 180,
+      "frequency": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          11,
+          9
+        ],
+        "gains": 7,
+        "losses": 9
+      },
+      "exact": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          16,
+          15
+        ],
+        "gains": 8,
+        "losses": 9
+      },
+      "cosine": {
+        "first": [
+          38,
+          35
+        ],
+        "top5": [
+          106,
+          100
+        ],
+        "gains": 4,
+        "losses": 10
+      },
+      "ridge": {
+        "first": [
+          44,
+          44
+        ],
+        "top5": [
+          101,
+          95
+        ],
+        "gains": 6,
+        "losses": 12
+      },
+      "cosine_graph": {
+        "first": [
+          41,
+          40
+        ],
+        "top5": [
+          105,
+          104
+        ],
+        "gains": 5,
+        "losses": 6
+      },
+      "ridge_graph": {
+        "first": [
+          50,
+          50
+        ],
+        "top5": [
+          101,
+          96
+        ],
+        "gains": 6,
+        "losses": 11
+      },
+      "linear": {
+        "first": [
+          54,
+          49
+        ],
+        "top5": [
+          107,
+          102
+        ],
+        "gains": 2,
+        "losses": 7
+      },
+      "neural": {
+        "first": [
+          49,
+          48
+        ],
+        "top5": [
+          106,
+          110
+        ],
+        "gains": 9,
+        "losses": 5
+      }
+    },
+    "006": {
+      "n": 16,
+      "frequency": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          2,
+          1
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          2,
+          1
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "cosine": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          12,
+          11
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          4,
+          3
+        ],
+        "top5": [
+          12,
+          9
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "cosine_graph": {
+        "first": [
+          5,
+          5
+        ],
+        "top5": [
+          12,
+          12
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          7,
+          6
+        ],
+        "top5": [
+          12,
+          9
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "linear": {
+        "first": [
+          5,
+          5
+        ],
+        "top5": [
+          11,
+          11
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          11,
+          12
+        ],
+        "gains": 1,
+        "losses": 0
+      }
+    },
+    "unclassified": {
+      "n": 56,
+      "frequency": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          4,
+          3
+        ],
+        "gains": 1,
+        "losses": 2
+      },
+      "exact": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          7,
+          7
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "cosine": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          22,
+          21
+        ],
+        "gains": 1,
+        "losses": 2
+      },
+      "ridge": {
+        "first": [
+          5,
+          6
+        ],
+        "top5": [
+          22,
+          19
+        ],
+        "gains": 1,
+        "losses": 4
+      },
+      "cosine_graph": {
+        "first": [
+          8,
+          7
+        ],
+        "top5": [
+          23,
+          24
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          10,
+          10
+        ],
+        "top5": [
+          22,
+          19
+        ],
+        "gains": 1,
+        "losses": 4
+      },
+      "linear": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          22,
+          20
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "neural": {
+        "first": [
+          5,
+          5
+        ],
+        "top5": [
+          23,
+          25
+        ],
+        "gains": 2,
+        "losses": 0
+      }
+    },
+    "006D": {
+      "n": 5,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          1,
+          0
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          1,
+          0
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "007": {
+      "n": 9,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          1,
+          0
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          3
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          3,
+          3
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          3
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "007D": {
+      "n": 26,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "exact": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          5,
+          6
+        ],
+        "gains": 2,
+        "losses": 1
+      },
+      "cosine": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          7,
+          8
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          1,
+          3
+        ],
+        "top5": [
+          6,
+          7
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          7,
+          8
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          2,
+          3
+        ],
+        "top5": [
+          6,
+          7
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          7,
+          6
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          8,
+          9
+        ],
+        "gains": 1,
+        "losses": 0
+      }
+    },
+    "008": {
+      "n": 20,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          1,
+          1
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "exact": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "cosine": {
+        "first": [
+          3,
+          2
+        ],
+        "top5": [
+          10,
+          8
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "ridge": {
+        "first": [
+          4,
+          3
+        ],
+        "top5": [
+          10,
+          8
+        ],
+        "gains": 1,
+        "losses": 3
+      },
+      "cosine_graph": {
+        "first": [
+          4,
+          3
+        ],
+        "top5": [
+          10,
+          8
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          10,
+          9
+        ],
+        "gains": 1,
+        "losses": 2
+      },
+      "linear": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          10,
+          11
+        ],
+        "gains": 2,
+        "losses": 1
+      }
+    },
+    "food": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          0
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "exact": {
+        "first": [
+          1,
+          0
+        ],
+        "top5": [
+          4,
+          1
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "cosine": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          13,
+          10
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "ridge": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          11,
+          10
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          12,
+          10
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          11,
+          10
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          11,
+          11
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          12,
+          12
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "fibre": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          9,
+          8
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          11,
+          9
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "cosine_graph": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          9,
+          8
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge_graph": {
+        "first": [
+          5,
+          5
+        ],
+        "top5": [
+          11,
+          10
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          5,
+          3
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          5,
+          3
+        ],
+        "top5": [
+          11,
+          11
+        ],
+        "gains": 1,
+        "losses": 1
+      }
+    },
+    "minerals": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          12,
+          11
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge": {
+        "first": [
+          6,
+          6
+        ],
+        "top5": [
+          10,
+          13
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          12,
+          11
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "ridge_graph": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          10,
+          13
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          10,
+          9
+        ],
+        "top5": [
+          13,
+          14
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          9,
+          8
+        ],
+        "top5": [
+          13,
+          14
+        ],
+        "gains": 1,
+        "losses": 0
+      }
+    },
+    "polymers": {
+      "n": 17,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          7,
+          7
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          2,
+          1
+        ],
+        "top5": [
+          7,
+          6
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          7,
+          7
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          2,
+          1
+        ],
+        "top5": [
+          7,
+          6
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          8,
+          5
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "neural": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          6,
+          6
+        ],
+        "gains": 1,
+        "losses": 1
+      }
+    },
+    "008B": {
+      "n": 16,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          3,
+          4
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          2,
+          3
+        ],
+        "top5": [
+          9,
+          10
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          4,
+          5
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          4,
+          5
+        ],
+        "top5": [
+          9,
+          10
+        ],
+        "gains": 1,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          5,
+          4
+        ],
+        "top5": [
+          10,
+          9
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          4,
+          4
+        ],
+        "top5": [
+          10,
+          10
+        ],
+        "gains": 1,
+        "losses": 1
+      }
+    },
+    "008C": {
+      "n": 16,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          1,
+          4
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          7,
+          8
+        ],
+        "top5": [
+          12,
+          12
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          9,
+          9
+        ],
+        "top5": [
+          13,
+          11
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "cosine_graph": {
+        "first": [
+          6,
+          7
+        ],
+        "top5": [
+          12,
+          12
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          8,
+          8
+        ],
+        "top5": [
+          13,
+          11
+        ],
+        "gains": 0,
+        "losses": 2
+      },
+      "linear": {
+        "first": [
+          8,
+          9
+        ],
+        "top5": [
+          13,
+          13
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          8,
+          10
+        ],
+        "top5": [
+          13,
+          12
+        ],
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "wood": {
+      "n": 48,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          4,
+          0
+        ],
+        "gains": 0,
+        "losses": 4
+      },
+      "exact": {
+        "first": [
+          1,
+          1
+        ],
+        "top5": [
+          5,
+          1
+        ],
+        "gains": 0,
+        "losses": 4
+      },
+      "cosine": {
+        "first": [
+          17,
+          14
+        ],
+        "top5": [
+          37,
+          37
+        ],
+        "gains": 3,
+        "losses": 3
+      },
+      "ridge": {
+        "first": [
+          16,
+          16
+        ],
+        "top5": [
+          33,
+          32
+        ],
+        "gains": 2,
+        "losses": 3
+      },
+      "cosine_graph": {
+        "first": [
+          14,
+          14
+        ],
+        "top5": [
+          36,
+          38
+        ],
+        "gains": 4,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          14,
+          15
+        ],
+        "top5": [
+          33,
+          32
+        ],
+        "gains": 2,
+        "losses": 3
+      },
+      "linear": {
+        "first": [
+          18,
+          17
+        ],
+        "top5": [
+          36,
+          35
+        ],
+        "gains": 1,
+        "losses": 2
+      },
+      "neural": {
+        "first": [
+          18,
+          19
+        ],
+        "top5": [
+          34,
+          36
+        ],
+        "gains": 4,
+        "losses": 2
+      }
+    },
+    "paper": {
+      "n": 4,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          3
+        ],
+        "gains": 3,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          0,
+          1
+        ],
+        "top5": [
+          2,
+          2
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          3,
+          3
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 0,
+        "losses": 1
+      }
+    },
+    "textile": {
+      "n": 4,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "cosine_graph": {
+        "first": [
+          2,
+          2
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "ridge_graph": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "linear": {
+        "first": [
+          3,
+          3
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      },
+      "neural": {
+        "first": [
+          2,
+          3
+        ],
+        "top5": [
+          4,
+          4
+        ],
+        "gains": 0,
+        "losses": 0
+      }
+    },
+    "008D": {
+      "n": 24,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          0
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          0
+        ],
+        "gains": 0,
+        "losses": 3
+      },
+      "cosine": {
+        "first": [
+          9,
+          6
+        ],
+        "top5": [
+          20,
+          21
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "ridge": {
+        "first": [
+          8,
+          7
+        ],
+        "top5": [
+          20,
+          20
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "cosine_graph": {
+        "first": [
+          8,
+          7
+        ],
+        "top5": [
+          20,
+          21
+        ],
+        "gains": 3,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          7,
+          7
+        ],
+        "top5": [
+          20,
+          20
+        ],
+        "gains": 1,
+        "losses": 1
+      },
+      "linear": {
+        "first": [
+          11,
+          10
+        ],
+        "top5": [
+          21,
+          20
+        ],
+        "gains": 1,
+        "losses": 2
+      },
+      "neural": {
+        "first": [
+          10,
+          10
+        ],
+        "top5": [
+          20,
+          21
+        ],
+        "gains": 3,
+        "losses": 2
+      }
+    },
+    "008E": {
+      "n": 48,
+      "frequency": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 2,
+        "losses": 3
+      },
+      "exact": {
+        "first": [
+          0,
+          0
+        ],
+        "top5": [
+          3,
+          2
+        ],
+        "gains": 2,
+        "losses": 3
+      },
+      "cosine": {
+        "first": [
+          12,
+          11
+        ],
+        "top5": [
+          32,
+          28
+        ],
+        "gains": 0,
+        "losses": 4
+      },
+      "ridge": {
+        "first": [
+          16,
+          16
+        ],
+        "top5": [
+          27,
+          27
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "cosine_graph": {
+        "first": [
+          11,
+          11
+        ],
+        "top5": [
+          30,
+          29
+        ],
+        "gains": 1,
+        "losses": 2
+      },
+      "ridge_graph": {
+        "first": [
+          16,
+          16
+        ],
+        "top5": [
+          27,
+          27
+        ],
+        "gains": 2,
+        "losses": 2
+      },
+      "linear": {
+        "first": [
+          18,
+          15
+        ],
+        "top5": [
+          31,
+          30
+        ],
+        "gains": 0,
+        "losses": 1
+      },
+      "neural": {
+        "first": [
+          18,
+          15
+        ],
+        "top5": [
+          30,
+          31
+        ],
+        "gains": 1,
+        "losses": 0
+      }
+    }
+  },
+  "construction_shortlists": {
+    "original": 11,
+    "previous": 25,
+    "full": 24,
+    "reduced": 4,
+    "reduced_plus_batch": 8
+  }
+}
