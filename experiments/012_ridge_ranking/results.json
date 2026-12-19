@@ -1,0 +1,516 @@
+{
+  "plan": "4fa478d856261f34e23420135c48c5d6e9adab1bc15992805b2b574089c833c5",
+  "ridge_alpha": 1.0,
+  "questions": 180,
+  "groups": 166,
+  "overall": {
+    "hits_at_1": 48,
+    "hits_at_5": 98,
+    "hit_at_5": 0.5444444444444444,
+    "mrr_at_5": 0.3671296296296296
+  },
+  "comparisons": {
+    "509": {
+      "baseline": {
+        "hits_at_1": 47,
+        "hits_at_5": 107,
+        "hit_at_5": 0.5944444444444444,
+        "mrr_at_5": 0.3868518518518519
+      },
+      "paired": {
+        "wins": 5,
+        "losses": 14,
+        "delta_hit_at_5": -0.05,
+        "interval_95": [
+          -0.0972972972972973,
+          -0.0054340481786134065
+        ],
+        "same_first": 115,
+        "mean_shared_at_5": 3.6333333333333333
+      }
+    },
+    "612": {
+      "baseline": {
+        "hits_at_1": 46,
+        "hits_at_5": 96,
+        "hit_at_5": 0.5333333333333333,
+        "mrr_at_5": 0.35324074074074074
+      },
+      "paired": {
+        "wins": 10,
+        "losses": 8,
+        "delta_hit_at_5": 0.011111111111111112,
+        "interval_95": [
+          -0.03867403314917127,
+          0.05820234242564337
+        ],
+        "same_first": 112,
+        "mean_shared_at_5": 4.266666666666667
+      }
+    }
+  },
+  "family": {
+    "fibre": {
+      "509": {
+        "hits_at_1": 4,
+        "hits_at_5": 11,
+        "hit_at_5": 0.6470588235294118,
+        "mrr_at_5": 0.37058823529411766
+      },
+      "612": {
+        "hits_at_1": 3,
+        "hits_at_5": 10,
+        "hit_at_5": 0.5882352941176471,
+        "mrr_at_5": 0.33725490196078434
+      },
+      "ridge_feature": {
+        "hits_at_1": 3,
+        "hits_at_5": 9,
+        "hit_at_5": 0.5294117647058824,
+        "mrr_at_5": 0.3382352941176471
+      }
+    },
+    "food": {
+      "509": {
+        "hits_at_1": 4,
+        "hits_at_5": 11,
+        "hit_at_5": 0.6470588235294118,
+        "mrr_at_5": 0.4313725490196078
+      },
+      "612": {
+        "hits_at_1": 5,
+        "hits_at_5": 12,
+        "hit_at_5": 0.7058823529411765,
+        "mrr_at_5": 0.46568627450980393
+      },
+      "ridge_feature": {
+        "hits_at_1": 6,
+        "hits_at_5": 13,
+        "hit_at_5": 0.7647058823529411,
+        "mrr_at_5": 0.49607843137254903
+      }
+    },
+    "minerals": {
+      "509": {
+        "hits_at_1": 8,
+        "hits_at_5": 14,
+        "hit_at_5": 0.8235294117647058,
+        "mrr_at_5": 0.6176470588235294
+      },
+      "612": {
+        "hits_at_1": 8,
+        "hits_at_5": 14,
+        "hit_at_5": 0.8235294117647058,
+        "mrr_at_5": 0.5823529411764706
+      },
+      "ridge_feature": {
+        "hits_at_1": 7,
+        "hits_at_5": 14,
+        "hit_at_5": 0.8235294117647058,
+        "mrr_at_5": 0.5509803921568628
+      }
+    },
+    "paper": {
+      "509": {
+        "hits_at_1": 2,
+        "hits_at_5": 2,
+        "hit_at_5": 0.5,
+        "mrr_at_5": 0.5
+      },
+      "612": {
+        "hits_at_1": 2,
+        "hits_at_5": 3,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.5625
+      },
+      "ridge_feature": {
+        "hits_at_1": 2,
+        "hits_at_5": 3,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.55
+      }
+    },
+    "polymers": {
+      "509": {
+        "hits_at_1": 3,
+        "hits_at_5": 6,
+        "hit_at_5": 0.35294117647058826,
+        "mrr_at_5": 0.23529411764705882
+      },
+      "612": {
+        "hits_at_1": 3,
+        "hits_at_5": 5,
+        "hit_at_5": 0.29411764705882354,
+        "mrr_at_5": 0.21764705882352942
+      },
+      "ridge_feature": {
+        "hits_at_1": 2,
+        "hits_at_5": 4,
+        "hit_at_5": 0.23529411764705882,
+        "mrr_at_5": 0.15882352941176472
+      }
+    },
+    "textile": {
+      "509": {
+        "hits_at_1": 3,
+        "hits_at_5": 4,
+        "hit_at_5": 1.0,
+        "mrr_at_5": 0.8333333333333334
+      },
+      "612": {
+        "hits_at_1": 2,
+        "hits_at_5": 3,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.625
+      },
+      "ridge_feature": {
+        "hits_at_1": 3,
+        "hits_at_5": 3,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.75
+      }
+    },
+    "unclassified": {
+      "509": {
+        "hits_at_1": 5,
+        "hits_at_5": 23,
+        "hit_at_5": 0.4107142857142857,
+        "mrr_at_5": 0.2125
+      },
+      "612": {
+        "hits_at_1": 8,
+        "hits_at_5": 18,
+        "hit_at_5": 0.32142857142857145,
+        "mrr_at_5": 0.20029761904761906
+      },
+      "ridge_feature": {
+        "hits_at_1": 6,
+        "hits_at_5": 22,
+        "hit_at_5": 0.39285714285714285,
+        "mrr_at_5": 0.2074404761904762
+      }
+    },
+    "wood": {
+      "509": {
+        "hits_at_1": 18,
+        "hits_at_5": 36,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.5055555555555555
+      },
+      "612": {
+        "hits_at_1": 15,
+        "hits_at_5": 31,
+        "hit_at_5": 0.6458333333333334,
+        "mrr_at_5": 0.42430555555555555
+      },
+      "ridge_feature": {
+        "hits_at_1": 19,
+        "hits_at_5": 30,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.47951388888888885
+      }
+    }
+  },
+  "study": {
+    "006": {
+      "509": {
+        "hits_at_1": 4,
+        "hits_at_5": 11,
+        "hit_at_5": 0.6875,
+        "mrr_at_5": 0.415625
+      },
+      "612": {
+        "hits_at_1": 6,
+        "hits_at_5": 10,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.446875
+      },
+      "ridge_feature": {
+        "hits_at_1": 4,
+        "hits_at_5": 10,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.4
+      }
+    },
+    "006D": {
+      "509": {
+        "hits_at_1": 1,
+        "hits_at_5": 1,
+        "hit_at_5": 0.2,
+        "mrr_at_5": 0.2
+      },
+      "612": {
+        "hits_at_1": 1,
+        "hits_at_5": 1,
+        "hit_at_5": 0.2,
+        "mrr_at_5": 0.2
+      },
+      "ridge_feature": {
+        "hits_at_1": 1,
+        "hits_at_5": 1,
+        "hit_at_5": 0.2,
+        "mrr_at_5": 0.2
+      }
+    },
+    "007": {
+      "509": {
+        "hits_at_1": 0,
+        "hits_at_5": 2,
+        "hit_at_5": 0.2222222222222222,
+        "mrr_at_5": 0.1111111111111111
+      },
+      "612": {
+        "hits_at_1": 1,
+        "hits_at_5": 3,
+        "hit_at_5": 0.3333333333333333,
+        "mrr_at_5": 0.17037037037037037
+      },
+      "ridge_feature": {
+        "hits_at_1": 0,
+        "hits_at_5": 4,
+        "hit_at_5": 0.4444444444444444,
+        "mrr_at_5": 0.11851851851851852
+      }
+    },
+    "007D": {
+      "509": {
+        "hits_at_1": 0,
+        "hits_at_5": 9,
+        "hit_at_5": 0.34615384615384615,
+        "mrr_at_5": 0.125
+      },
+      "612": {
+        "hits_at_1": 0,
+        "hits_at_5": 4,
+        "hit_at_5": 0.15384615384615385,
+        "mrr_at_5": 0.05897435897435897
+      },
+      "ridge_feature": {
+        "hits_at_1": 1,
+        "hits_at_5": 7,
+        "hit_at_5": 0.2692307692307692,
+        "mrr_at_5": 0.12115384615384615
+      }
+    },
+    "008": {
+      "509": {
+        "hits_at_1": 4,
+        "hits_at_5": 10,
+        "hit_at_5": 0.5,
+        "mrr_at_5": 0.3125
+      },
+      "612": {
+        "hits_at_1": 3,
+        "hits_at_5": 11,
+        "hit_at_5": 0.55,
+        "mrr_at_5": 0.29
+      },
+      "ridge_feature": {
+        "hits_at_1": 4,
+        "hits_at_5": 10,
+        "hit_at_5": 0.5,
+        "mrr_at_5": 0.2991666666666667
+      }
+    },
+    "008B": {
+      "509": {
+        "hits_at_1": 4,
+        "hits_at_5": 10,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.38958333333333334
+      },
+      "612": {
+        "hits_at_1": 4,
+        "hits_at_5": 10,
+        "hit_at_5": 0.625,
+        "mrr_at_5": 0.36666666666666664
+      },
+      "ridge_feature": {
+        "hits_at_1": 4,
+        "hits_at_5": 9,
+        "hit_at_5": 0.5625,
+        "mrr_at_5": 0.3802083333333333
+      }
+    },
+    "008C": {
+      "509": {
+        "hits_at_1": 8,
+        "hits_at_5": 12,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.5989583333333334
+      },
+      "612": {
+        "hits_at_1": 6,
+        "hits_at_5": 12,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.5260416666666666
+      },
+      "ridge_feature": {
+        "hits_at_1": 9,
+        "hits_at_5": 12,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.6375
+      }
+    },
+    "008D": {
+      "509": {
+        "hits_at_1": 11,
+        "hits_at_5": 21,
+        "hit_at_5": 0.875,
+        "mrr_at_5": 0.6
+      },
+      "612": {
+        "hits_at_1": 9,
+        "hits_at_5": 18,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.4875
+      },
+      "ridge_feature": {
+        "hits_at_1": 11,
+        "hits_at_5": 16,
+        "hit_at_5": 0.6666666666666666,
+        "mrr_at_5": 0.5256944444444445
+      }
+    },
+    "008E": {
+      "509": {
+        "hits_at_1": 15,
+        "hits_at_5": 31,
+        "hit_at_5": 0.6458333333333334,
+        "mrr_at_5": 0.44305555555555554
+      },
+      "612": {
+        "hits_at_1": 16,
+        "hits_at_5": 27,
+        "hit_at_5": 0.5625,
+        "mrr_at_5": 0.4288194444444444
+      },
+      "ridge_feature": {
+        "hits_at_1": 14,
+        "hits_at_5": 29,
+        "hit_at_5": 0.6041666666666666,
+        "mrr_at_5": 0.4079861111111111
+      }
+    }
+  },
+  "seeds": {
+    "7": {
+      "hits_at_1": 48,
+      "hits_at_5": 99,
+      "hit_at_5": 0.55,
+      "mrr_at_5": 0.3671296296296296
+    },
+    "17": {
+      "hits_at_1": 46,
+      "hits_at_5": 96,
+      "hit_at_5": 0.5333333333333333,
+      "mrr_at_5": 0.357962962962963
+    },
+    "27": {
+      "hits_at_1": 46,
+      "hits_at_5": 95,
+      "hit_at_5": 0.5277777777777778,
+      "mrr_at_5": 0.35583333333333333
+    },
+    "37": {
+      "hits_at_1": 48,
+      "hits_at_5": 100,
+      "hit_at_5": 0.5555555555555556,
+      "mrr_at_5": 0.3698148148148148
+    },
+    "47": {
+      "hits_at_1": 48,
+      "hits_at_5": 95,
+      "hit_at_5": 0.5277777777777778,
+      "mrr_at_5": 0.3643518518518518
+    }
+  },
+  "exploratory_coverage": {
+    "612": {
+      "by_support": {
+        "absent": {
+          "questions": 20,
+          "hits": 0,
+          "misses": 20
+        },
+        "one_group": {
+          "questions": 4,
+          "hits": 2,
+          "misses": 2
+        },
+        "multiple_groups": {
+          "questions": 156,
+          "hits": 94,
+          "misses": 62
+        }
+      },
+      "missing_activities": [
+        "animal bedding manufacturing",
+        "bakery",
+        "biochar production",
+        "cat litter manufacturing",
+        "chalk manufacturing",
+        "composite decking manufacturing",
+        "distilling",
+        "equipment remanufacturing",
+        "exhibition construction",
+        "firewood production",
+        "glass bottle manufacturing",
+        "granite polishing facilities",
+        "landfill capping",
+        "landscaping",
+        "leather tanning",
+        "oil extraction facility",
+        "pallet repair",
+        "plastic pipe manufacturing",
+        "skateboard deck manufacturing"
+      ]
+    },
+    "ridge_feature": {
+      "by_support": {
+        "absent": {
+          "questions": 20,
+          "hits": 0,
+          "misses": 20
+        },
+        "one_group": {
+          "questions": 4,
+          "hits": 2,
+          "misses": 2
+        },
+        "multiple_groups": {
+          "questions": 156,
+          "hits": 96,
+          "misses": 60
+        }
+      },
+      "missing_activities": [
+        "animal bedding manufacturing",
+        "bakery",
+        "biochar production",
+        "cat litter manufacturing",
+        "chalk manufacturing",
+        "composite decking manufacturing",
+        "distilling",
+        "equipment remanufacturing",
+        "exhibition construction",
+        "firewood production",
+        "glass bottle manufacturing",
+        "granite polishing facilities",
+        "landfill capping",
+        "landscaping",
+        "leather tanning",
+        "oil extraction facility",
+        "pallet repair",
+        "plastic pipe manufacturing",
+        "skateboard deck manufacturing"
+      ]
+    }
+  },
+  "train": {
+    "examples": 612,
+    "groups": 260,
+    "labels": 137
+  },
+  "predictions_sha256": "8455fe0516cdff410005cdb7d18e31292e201d43301addc7d0b2af08e199eb22"
+}
