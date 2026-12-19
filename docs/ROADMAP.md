@@ -17,9 +17,27 @@
 | [008C](../experiments/008c_material_properties/README.md) | Test whether known material form and condition improve wood and fibre ranking | Complete |
 | [008D](../experiments/008d_wood_training/README.md) | Add wood training examples and compare on fresh projects from separate organisations | Complete |
 | [008E](../experiments/008e_mixed_materials/README.md) | Check performance on a wider mix of materials and test whether limiting the new examples to wood queries prevents losses elsewhere | Complete |
-| 008F | Compare text-only matching with material categories recorded independently of the eventual use, including mixed and unknown materials | Proposed |
+| [009](../experiments/009_expansion/README.md) | Add 57 examples to reach 289 and replay the historical questions | Complete |
+| [009B](../experiments/009b_expansion/README.md) | Reach 398 examples and 102/180 neural top-five hits | Complete |
+| [009C](../experiments/009c_expansion/README.md) | Reach 509 examples and 107/180 neural top-five hits | Complete |
+| [009D](../experiments/009d_expansion/README.md) | Reach 612 examples, set aside another 28 questions and investigate the drop to 96/180 | Complete |
+| [010](../experiments/010_architecture/README.md) | Separate the effects of adding examples and retraining. Equal project weights scored 94/180. | Complete |
+| [011](../experiments/011_material_fit/README.md) | Check nominal dimensions and unknown properties on 19 workshop listings | Separate desk study |
+| [012](../experiments/012_ridge_ranking/README.md) | Add a ridge score to the neural ranker, reaching 98/180 | Complete |
+| [013](../experiments/013_group_support/README.md) | Test on held-out groups. The expanded model got 249/612, compared with 241/612 when counting each group once per use. | Complete |
+| [014](../experiments/014_reranking/README.md) | Rerank ten uses with a second network. It recovered eight historical hits but displaced nine. | Complete |
+| [015](../experiments/015_encoder/README.md) | Compare frozen MiniLM and MPNet on both banks. Both reached 249/612 with the expanded bank. | Complete |
+| 016 | Test independently recorded material properties against a text-only baseline | Proposed |
 
-Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.
+## How the studies connect
+
+The [009A preview](https://github.com/leozh40/Circular/pull/16) is a separate proposal. Its 58 provisional examples are excluded from the training totals. One source URL also appears in the 009D ledger. Screen the preview against the full history before considering any additions.
+
+The 180 historical questions measure progress on a familiar development set. The grouped evaluation in 013–015 holds out connected projects across five folds. A group can include several linked projects. The 28 questions reserved in 009D remain unscored. Neither development score establishes expected performance with new customers.
+
+## Next decision
+
+016 carries forward the earlier 008F proposal. In 008C, adding detail to descriptions alone left the hit count unchanged. For 016, record composition, physical form, treatment and contamination independently of the eventual use. Keep missing values explicit. Compare text alone with text plus these properties on the same held-out groups. Report coverage, first-choice and top-five hits, and conflicting or missing evidence. Keep the 006 reference unchanged while testing.
 
 ## Local pilot
 

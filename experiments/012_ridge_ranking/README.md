@@ -1,6 +1,6 @@
 # 012 · Adding a ridge prediction to the neural ranker
 
-18 December 2026 · [Plan](protocol.md) · [Results](results.json) · [Earlier comparison](../experiments/010_architecture/README.md)
+18 December 2026 · [Plan](protocol.md) · [Results](results.json) · [Earlier comparison](../010_architecture/README.md)
 
 **Keep the 509-example model as the research benchmark.** Giving the neural ranker a prediction learned across the training bank recovered two top-five hits on balance. It still missed nine more than the benchmark. The default is unchanged.
 

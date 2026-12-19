@@ -20,6 +20,12 @@ For the expanded bank, MPNet gained 35 grouped hits and lost 35. The paired 95% 
 
 On the historical questions MPNet gained 13 top-five hits and lost 15. Wood fell from 31 to 28 hits. Both evaluations have informed development. Intervals resample connected groups with predictions held fixed. The 28 separate reserved cases remain untouched.
 
+## Did MPNet need more examples?
+
+Both encoders were already pretrained and stayed frozen. Each converted the material descriptions and activity names into vectors. The extra examples changed which matches were available and trained the small network that ranks them. They did not update either encoder.
+
+On the same 612 grouped questions, expanding the training bank raised MPNet from 239 to 249 top-five hits and MiniLM from 228 to 249. MPNet gained 38 hits and lost 28. The paired 95% interval for its change runs from −1.6 to +5.1 percentage points. On the 180 historical questions MPNet fell from 99 to 94 hits. The added records changed both the volume and mix of materials. Two training sizes cannot establish a learning curve or predict how fine-tuning MPNet would perform.
+
 ## Encoding cost
 
 | Measured quantity | MiniLM | MPNet |
