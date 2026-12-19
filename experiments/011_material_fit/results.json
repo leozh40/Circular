@@ -1,0 +1,408 @@
+{
+  "total": 19,
+  "overall": {
+    "fit": 0,
+    "check": 13,
+    "measure": 2,
+    "reject": 4
+  },
+  "first_five_titles": {
+    "fit": 0,
+    "check": 2,
+    "measure": 1,
+    "reject": 2
+  },
+  "first_five_screened": {
+    "fit": 0,
+    "check": 5,
+    "measure": 0,
+    "reject": 0
+  },
+  "rows": [
+    {
+      "id": "sw05",
+      "title": "Natural edge Oak Blank",
+      "title_rank": 4,
+      "cosine": 0.38459,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 6,
+      "needs_measurements": false,
+      "screened_rank": 1
+    },
+    {
+      "id": "sw15",
+      "title": "Large Beech Blank",
+      "title_rank": 5,
+      "cosine": 0.36697,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 12,
+      "needs_measurements": false,
+      "screened_rank": 2
+    },
+    {
+      "id": "sw18",
+      "title": "2 Small Ash Offcuts",
+      "title_rank": 6,
+      "cosine": 0.34851,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 5,
+      "needs_measurements": false,
+      "screened_rank": 3
+    },
+    {
+      "id": "sw17",
+      "title": "3 Small Ash offcuts",
+      "title_rank": 7,
+      "cosine": 0.34286,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 6,
+      "needs_measurements": false,
+      "screened_rank": 4
+    },
+    {
+      "id": "sw02",
+      "title": "Chunky Ash Offcut",
+      "title_rank": 8,
+      "cosine": 0.34062,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 4,
+      "needs_measurements": false,
+      "screened_rank": 5
+    },
+    {
+      "id": "sw13",
+      "title": "Chunky Ash Offcut",
+      "title_rank": 9,
+      "cosine": 0.34062,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 15,
+      "needs_measurements": false,
+      "screened_rank": 6
+    },
+    {
+      "id": "sw16",
+      "title": "x2 Ash offcuts Mix",
+      "title_rank": 11,
+      "cosine": 0.30821,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 5,
+      "needs_measurements": false,
+      "screened_rank": 7
+    },
+    {
+      "id": "sw10",
+      "title": "Beech turning Blank",
+      "title_rank": 12,
+      "cosine": 0.30177,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 4,
+      "needs_measurements": false,
+      "screened_rank": 8
+    },
+    {
+      "id": "sw01",
+      "title": "Natural edge Sycamore Offcut",
+      "title_rank": 13,
+      "cosine": 0.26787,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 10,
+      "needs_measurements": false,
+      "screened_rank": 9
+    },
+    {
+      "id": "sw03",
+      "title": "Colour Contrast Ash Offcut",
+      "title_rank": 14,
+      "cosine": 0.23708,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 9,
+      "needs_measurements": false,
+      "screened_rank": 10
+    },
+    {
+      "id": "sw07",
+      "title": "Naturally stained Lime Blank",
+      "title_rank": 16,
+      "cosine": 0.12701,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 4,
+      "needs_measurements": false,
+      "screened_rank": 11
+    },
+    {
+      "id": "sw08",
+      "title": "Live edge Lime blank",
+      "title_rank": 17,
+      "cosine": 0.09989,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 9,
+      "needs_measurements": false,
+      "screened_rank": 12
+    },
+    {
+      "id": "sw06",
+      "title": "Medium Lime Blank",
+      "title_rank": 18,
+      "cosine": 0.07,
+      "tier": "check",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?"
+      ],
+      "confirmed": 0,
+      "possible": 6,
+      "needs_measurements": false,
+      "screened_rank": 13
+    },
+    {
+      "id": "rm01",
+      "title": "Solid oak offcuts bundle from Planks",
+      "title_rank": 1,
+      "cosine": 0.69908,
+      "tier": "measure",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation.",
+        "Measurements and counts confirm capacity for 0 of 4 required blanks."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?",
+        "What are the dimensions and counts of the available pieces?"
+      ],
+      "confirmed": 0,
+      "possible": null,
+      "needs_measurements": true,
+      "screened_rank": 14
+    },
+    {
+      "id": "sw12",
+      "title": "2 Ash Blanks",
+      "title_rank": 15,
+      "cosine": 0.16833,
+      "tier": "measure",
+      "status": "check",
+      "reasons": [
+        "Some required lot properties need confirmation.",
+        "Measurements and counts confirm capacity for 0 of 4 required blanks."
+      ],
+      "questions": [
+        "Is the wood free of preservatives, coatings and other treatments?",
+        "Is the wood clean and free of contamination and embedded metal?",
+        "Is there clear, square-ended wood for 4 pieces of 120 \u00d7 105 \u00d7 16 mm along the grain, allowing 3 mm of saw loss per separating cut?",
+        "What is the length along the grain in millimetres for the pieces in group 1?",
+        "What is the width in millimetres for the pieces in group 1?",
+        "What is the thickness in millimetres for the pieces in group 1?"
+      ],
+      "confirmed": 0,
+      "possible": null,
+      "needs_measurements": true,
+      "screened_rank": 15
+    },
+    {
+      "id": "sw09",
+      "title": "Figured Oak offcut",
+      "title_rank": 2,
+      "cosine": 0.52294,
+      "tier": "reject",
+      "status": "reject",
+      "reasons": [
+        "The lot can supply at most 2 blanks and the order requires 4."
+      ],
+      "questions": [],
+      "confirmed": 0,
+      "possible": 2,
+      "screened_rank": null
+    },
+    {
+      "id": "sw11",
+      "title": "Small Quarter Sawn Oak offcut",
+      "title_rank": 3,
+      "cosine": 0.51593,
+      "tier": "reject",
+      "status": "reject",
+      "reasons": [
+        "The lot can supply at most 2 blanks and the order requires 4."
+      ],
+      "questions": [],
+      "confirmed": 0,
+      "possible": 2,
+      "screened_rank": null
+    },
+    {
+      "id": "sw14",
+      "title": "Premium Beech Blank",
+      "title_rank": 10,
+      "cosine": 0.32909,
+      "tier": "reject",
+      "status": "reject",
+      "reasons": [
+        "The lot can supply at most 1 blanks and the order requires 4."
+      ],
+      "questions": [],
+      "confirmed": 0,
+      "possible": 1,
+      "screened_rank": null
+    },
+    {
+      "id": "sw04",
+      "title": "Sycamore Blank",
+      "title_rank": 19,
+      "cosine": 0.00349,
+      "tier": "reject",
+      "status": "reject",
+      "reasons": [
+        "The lot can supply at most 2 blanks and the order requires 4."
+      ],
+      "questions": [],
+      "confirmed": 0,
+      "possible": 2,
+      "screened_rank": null
+    }
+  ],
+  "allow_resaw": {
+    "overall": {
+      "fit": 0,
+      "check": 16,
+      "measure": 2,
+      "reject": 1
+    },
+    "first_five_titles": {
+      "fit": 0,
+      "check": 4,
+      "measure": 1,
+      "reject": 0
+    },
+    "reopened": [
+      "sw04",
+      "sw09",
+      "sw11"
+    ]
+  }
+}
