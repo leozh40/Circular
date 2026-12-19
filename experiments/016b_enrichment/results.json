@@ -1,0 +1,36 @@
+{
+  "inputs": {
+    "results.json": "da61712c2ddbf903de7d43bf77d983526e0df36a7485677dc8968d24a92f5fb6",
+    "train.jsonl": "2af7894bfa8f5871c813a2e7ffb3e963e7526469309740932abdad41994990ef",
+    "ledger.jsonl": "00fbd8e64270af41037560621974493378913069f91da563b06dbc4592cad96a",
+    "material016.py": "ddcdcacde0521e4119a505b6077c8d200d74acad0ec7d2c7a6b6c60f5e69f0ef"
+  },
+  "examples": 612,
+  "distinct_materials": 543,
+  "any_property": 591,
+  "known": {
+    "family": 542,
+    "composition": 103,
+    "form": 144,
+    "stage": 260,
+    "treatment": 12,
+    "condition": 16,
+    "contamination": 2,
+    "prior_use": 37
+  },
+  "unknown": {
+    "family": 70,
+    "composition": 509,
+    "form": 468,
+    "stage": 352,
+    "treatment": 600,
+    "condition": 596,
+    "contamination": 610,
+    "prior_use": 575
+  },
+  "additional_examples": 21,
+  "additional_values": 23,
+  "flagged": 0,
+  "features_sha256": "027e52a053bd4cf7ef05917a9d090b4ad8cd60d03e19b06d2464287031119b4d",
+  "provenance_sha256": "e37313163a59cb1f3bfeb932e778f6794b29a8877d15c131bb9b67661fc13942"
+}
