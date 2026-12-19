@@ -27,17 +27,24 @@
 | [013](../experiments/013_group_support/README.md) | Test on held-out groups. The expanded model got 249/612, compared with 241/612 when counting each group once per use. | Complete |
 | [014](../experiments/014_reranking/README.md) | Rerank ten uses with a second network. It recovered eight historical hits but displaced nine. | Complete |
 | [015](../experiments/015_encoder/README.md) | Compare frozen MiniLM and MPNet on both banks. Both reached 249/612 with the expanded bank. | Complete |
-| 016 | Test independently recorded material properties against a text-only baseline | Proposed |
+| [016A](../experiments/016a_materials/README.md) | Define eight supplier attributes with literal supporting spans | Complete |
+| [016B](../experiments/016b_enrichment/README.md) | Apply the rules to the 612 training questions and recover omitted source attributes | Complete |
+| [016C](../experiments/016c_collection/README.md) | Re-screen 009A and automate source triage | Archive screened, survey replay pending |
+| [017A](../experiments/017a_growth/README.md) | Grow towards 1,000 questions | 78 additions screened, recovered files need replay |
+| [017B](../experiments/017b_growth/README.md) | Grow towards 2,000 with more independent projects | 75 observations staged, full screening pending |
+| 018 | Compare text and structured material features on unchanged groups | Deferred until data validation |
 
 ## How the studies connect
 
-The [009A preview](https://github.com/leozh40/Circular/pull/16) is a separate proposal. Its 58 provisional examples are excluded from the training totals. One source URL also appears in the 009D ledger. Screen the preview against the full history before considering any additions.
+The [009A preview](https://github.com/leozh40/Circular/pull/16) supplied the 83 source observations re-screened in 016C. Its 58 provisional examples must never be added separately. The 44 screened questions from that archive are already part of the 78 projected additions in 017A.
 
 The 180 historical questions measure progress on a familiar development set. The grouped evaluation in 013–015 holds out connected projects across five folds. A group can include several linked projects. The 28 questions reserved in 009D remain unscored. Neither development score establishes expected performance with new customers.
 
 ## Next decision
 
-016 carries forward the earlier 008F proposal. In 008C, adding detail to descriptions alone left the hit count unchanged. For 016, record composition, physical form, treatment and contamination independently of the eventual use. Keep missing values explicit. Compare text alone with text plus these properties on the same held-out groups. Report coverage, first-choice and top-five hits, and conflicting or missing evidence. Keep the 006 reference unchanged while testing.
+Resume from the [017 data checkpoint](DATA_017_HANDOFF.md). Verify the recovered evidence against the local archive, replay the full history and freeze the accepted counts before fitting. Seek sources stating actual input specifications and completed use. Report activity support across independent projects and connected groups. Keep transfers, possible uses, duplicate wordings and all reserves separate.
+
+Once ready, 018 can compare text alone, rules derived from that text and extra source information separately. Preserve the same development groups and 006 reference. Attribute coverage alone cannot establish an accuracy improvement.
 
 ## Local pilot
 

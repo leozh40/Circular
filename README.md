@@ -2,7 +2,11 @@
 
 Circular ranks potential industrial uses for surplus materials using documented examples of reuse. A top-five hit means that at least one recorded use appeared among the first five suggestions. A match still needs a buyer and a material suitability check.
 
-## Research status through 015 · 19 December 2026
+## Data expansion after 015 · 19 December 2026
+
+**612 examples have replayed supplier attributes.** The next batch screened in 78 additions, pending verification of the recovered files. A separate 75 observations await full screening. No training or benchmark changes. See the [data checkpoint](docs/DATA_017_HANDOFF.md) before resuming.
+
+## Research results through 015
 
 **612 training examples · 653 documented links · 137 activities · 260 connected groups.** A further 28 questions are reserved for later evaluation. The project reference remains 006. The experiments below compare research models.
 
@@ -11,7 +15,9 @@ Circular ranks potential industrial uses for surplus materials using documented 
 | [009–009D · Data expansion](experiments/009d_expansion/README.md) | The training bank grew from 232 to 612 examples. The 509-example model led on the 180 historical questions with 107 top-five hits. |
 | [010–014 · Ranking tests](experiments/013_group_support/README.md) | Holding out whole project groups gave the expanded MiniLM model 249/612 top-five hits, up from 228/612 using the earlier bank. The measured gain remains uncertain. |
 | [015 · Encoder comparison](experiments/015_encoder/README.md) | With the expanded bank, MiniLM and MPNet both scored 249/612. MPNet took 8.5 times as long to encode the same descriptions. |
-| [016 · Proposed next test](docs/ROADMAP.md) | Compare text alone with independently recorded material properties while keeping projects separate. |
+| [016A–B · Material evidence](experiments/016b_enrichment/README.md) | Family identified on 542 of 612 questions. Earlier material annotations supplied additional details on 21. |
+| [016C · Collection](experiments/016c_collection/README.md) | Re-screened the 009A archive against 1,742 records and built a manufacturer review queue. |
+| [017A](experiments/017a_growth/README.md) and [017B](experiments/017b_growth/README.md) · Expansion | 690 projected after 017A. Keep using 612 as the verified baseline pending full replay. |
 
 [Full experiment timeline](docs/ROADMAP.md) · [Latest results](experiments/015_encoder/results.json) · [Separate workshop exercise](experiments/011_material_fit/README.md)
 
@@ -170,7 +176,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/016-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/017-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 
