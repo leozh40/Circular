@@ -1,15 +1,16 @@
 """Append reviewed batches without changing any prior decisions or evaluation sets."""
 import argparse
 import json
-from shutil import copytree
 from pathlib import Path
+from shutil import copytree
 from tempfile import TemporaryDirectory
 
-from scripts import collect016 as collect, enrich016 as data
+from scripts import check017, collect016 as collect, enrich016 as data
 from scripts.sources007b import ROOT, sha
 
 base = collect.base
 A = ROOT / 'experiments/017a_growth'
+B = ROOT / 'experiments/017b_growth'
 
 
 def snapshot(bank, ledger, prior, projects, fresh, folder, inputs):
@@ -48,20 +49,38 @@ def build(stage, folder):
     for k, expected in json.loads(lock.read_text()).items():
         if audit[k] != expected:
             raise ValueError('017A screen changed: ' + k)
-    return audit
+    if stage == '017a':
+        return audit
+    if stage != '017b':
+        raise ValueError('Unknown batch')
+    paths = [B / 'europe.csv', B / 'fibre_food.csv', B / 'survey.csv']
+    fresh = [r for p in paths for r in base.second.read(p)]
+    checks = check017.run()
+    if checks != json.loads((B / 'preflight.json').read_text()):
+        raise ValueError('017B preflight changed')
+    # A preliminary collision must never silently pass a more specific matcher.
+    # Preserve the source rows and withhold these reports even if aliases change.
+    flagged = set(checks['matches'])
+    fresh = [dict(r, evidence_type='uncertain') if r['id'] in flagged else r for r in fresh]
+    result, _ = snapshot(*history, fresh, folder / '017b',
+                         [lock, *paths, *collect.OWNERS, B / 'preflight.json'])
+    result['previous_inputs'] = audit['inputs']
+    result['previous_exports'] = audit['local_sha256']
+    return result
 
 
 def run(stage, folder):
     # Recover and check the whole 017A screen before publishing any local output.
     with TemporaryDirectory() as temp:
         result = build(stage, Path(temp))
-        copytree(Path(temp) / stage, folder / stage, dirs_exist_ok=True)
+        for name in (['017a', '017b'] if stage == '017b' else ['017a']):
+            copytree(Path(temp) / name, folder / name, dirs_exist_ok=True)
         return result
 
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser()
-    parser.add_argument('stage', choices=['017a'])
+    parser.add_argument('stage', choices=['017a', '017b'])
     parser.add_argument('--output', type=Path, default=ROOT / 'data')
     args = parser.parse_args()
     print(json.dumps(run(args.stage, args.output), indent=2, ensure_ascii=False))
