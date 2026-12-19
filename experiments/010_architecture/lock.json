@@ -1,0 +1,10 @@
+{
+  "experiments/010_architecture/protocol.md": "a289208b348e9a50d763c57012ebf076b99ee52e52ae7d28878040e835221df1",
+  "experiments/009d_expansion/results.json": "da61712c2ddbf903de7d43bf77d983526e0df36a7485677dc8968d24a92f5fb6",
+  "experiments/009d_expansion/comparison.json": "a0ec3f7cc33b6d977f2ee2fa019257c1cb07ebac0cf50eb0b50a12bbba370c6e",
+  "scripts/ranker008.py": "da27ae02c8f46bd9ce6d31f91c52aebcac3639a1d00893dfc33b2e40702df15e",
+  "scripts/ranking007d.py": "d19dfd716db58efe9559c5355635b5f3b8509fad720ae4e674616e301c3f7264",
+  "scripts/transfer006.py": "8c5908c2253ecdf6974812fd9712f8915e73f6fe86aa966beb5641c923d1b5e2",
+  "scripts/compare009.py": "7b11e812cfcf631592450ecf287382ffb469d41358b52cda8c33b3b4ec9410a0",
+  "scripts/encode003.py": "a9ecc8c76b6b4b909b946695505be3d163305fc4492e83d1c95cb63215859c1c"
+}
