@@ -1,0 +1,8 @@
+{
+  "experiments/008e_mixed_materials/protocol.md": "041f8cc16fc6963cf81d79ded70f6e866c87a74d040c7404253ce91424bbf86c",
+  "experiments/008e_mixed_materials/cases.json": "4250daeb4bde25e7e50465f43f6304f8debc3391bc475f72191f02811f7cdf18",
+  "scripts/wood008e.py": "70d6f6d937ee3938d2d09b42d757e74966b8711f68347b0c9543bdab041f762f",
+  "experiments/008d_wood_training/results.json": "d8b768fe65dd26e86942e0a160f04ffaa1a5426e084a36ba0da5a74e7d5eb535",
+  "experiments/008d_wood_training/lock.json": "d957598fd623210fd98443ecf8bbc1fe9da68c2611202fe0cb25340ae23bb605",
+  "scripts/evaluate008d.py": "3e6a9f177d61334cb9bb7d3b14e5bb5fd466be5928bf3f4f6115bc2ba54738a3"
+}

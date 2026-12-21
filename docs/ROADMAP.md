@@ -16,9 +16,35 @@
 | [008B](../experiments/008b_material_names/README.md) | Test material name normalisation on paired published descriptions | Complete |
 | [008C](../experiments/008c_material_properties/README.md) | Test whether known material form and condition improve wood and fibre ranking | Complete |
 | [008D](../experiments/008d_wood_training/README.md) | Add wood training examples and compare on fresh projects from separate organisations | Complete |
-| 008E | Check performance on a wider mix of materials and test whether limiting the new examples to wood queries prevents losses elsewhere | Proposed |
+| [008E](../experiments/008e_mixed_materials/README.md) | Check performance on a wider mix of materials and test whether limiting the new examples to wood queries prevents losses elsewhere | Complete |
+| [009](../experiments/009_expansion/README.md) | Add 57 examples to reach 289 and replay the historical questions | Complete |
+| [009B](../experiments/009b_expansion/README.md) | Reach 398 examples and 102/180 neural top-five hits | Complete |
+| [009C](../experiments/009c_expansion/README.md) | Reach 509 examples and 107/180 neural top-five hits | Complete |
+| [009D](../experiments/009d_expansion/README.md) | Reach 612 examples, set aside another 28 questions and investigate the drop to 96/180 | Complete |
+| [010](../experiments/010_architecture/README.md) | Separate the effects of adding examples and retraining. Equal project weights scored 94/180. | Complete |
+| [011](../experiments/011_material_fit/README.md) | Check nominal dimensions and unknown properties on 19 workshop listings | Separate desk study |
+| [012](../experiments/012_ridge_ranking/README.md) | Add a ridge score to the neural ranker, reaching 98/180 | Complete |
+| [013](../experiments/013_group_support/README.md) | Test on held-out groups. The expanded model got 249/612, compared with 241/612 when counting each group once per use. | Complete |
+| [014](../experiments/014_reranking/README.md) | Rerank ten uses with a second network. It recovered eight historical hits but displaced nine. | Complete |
+| [015](../experiments/015_encoder/README.md) | Compare frozen MiniLM and MPNet on both banks. Both reached 249/612 with the expanded bank. | Complete |
+| [016A](../experiments/016a_materials/README.md) | Define eight supplier attributes with literal supporting spans | Complete |
+| [016B](../experiments/016b_enrichment/README.md) | Apply the rules to the 612 training questions and recover omitted source attributes | Complete |
+| [016C](../experiments/016c_collection/README.md) | Re-screen 009A and automate source triage | Replayed |
+| [017A](../experiments/017a_growth/README.md) | Grow towards 1,000 questions | 78 additions, 690 total |
+| [017B](../experiments/017b_growth/README.md) | Grow towards 2,000 with more independent projects | 43 additions, 733 total |
+| 018 | Replay the text baseline, then test structured material features on the same groups | Ready for baseline replay |
 
-Competitor research informs the evaluation criteria. Keep the sequence above while testing demand in parallel.
+## How the studies connect
+
+The [009A preview](https://github.com/leozh40/Circular/pull/16) supplied the 83 source observations re-screened in 016C. Its 58 provisional examples must never be added separately. The 44 screened questions from that archive are already part of the 78 additions in 017A.
+
+The 180 historical questions measure progress on a familiar development set. The grouped evaluation in 013–015 holds out connected projects across five folds. A group can include several linked projects. The 28 questions reserved in 009D, 18 in 017A and 10 in 017B remain unscored. Neither development score establishes expected performance with new customers.
+
+## Next decision
+
+Resume from the [017 data checkpoint](DATA_017_HANDOFF.md). The 733-question snapshot is ready for a matched baseline replay. Seek sources stating actual input specifications and completed use. Report activity support across independent projects and connected groups. Keep transfers, possible uses, duplicate wordings and all reserves separate.
+
+After the baseline replay, 018 can compare text alone, rules derived from that text and extra source information separately. Preserve the same development groups and 006 reference. Attribute coverage alone cannot establish an accuracy improvement.
 
 ## Local pilot
 

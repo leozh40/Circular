@@ -1,0 +1,1741 @@
+{
+  "inputs": {
+    "results.json": "4ebb787bcb2fc93f14770019623acb46ccf1e2f69a1ea72fd49931adf530b3af",
+    "batch04.csv": "f6e0dd0b408cfd8828730bfbdeb0e75e0fa029f6550781fff80d4a42bb9e9d00",
+    "protocol.md": "eae93cbfa1c03afbf3f548c54079d5ab774710a83c7ce83ec8a7d1b17c3a0f6e",
+    "ownership.csv": "b983450236de19bc1f3bead0559021bb20a49ed130080c963fb8964fe1d59282",
+    "ownership03.csv": "3afe163a20f5bd2fab2830e6b0bfcd62a7c16a82894a29c73b0850da53c54330"
+  },
+  "historical_records": 1553,
+  "evaluation": {
+    "006": 16,
+    "006D": 5,
+    "007": 9,
+    "007D": 26,
+    "008": 20,
+    "008B": 16,
+    "008C": 16,
+    "008D": 24,
+    "008E": 48
+  },
+  "evaluation_total": 180,
+  "raw_rows": 189,
+  "repeated_ids": 0,
+  "source_documents": 87,
+  "dispositions": {
+    "accepted": 106,
+    "excluded": 3,
+    "overlap": 45,
+    "reserved": 29,
+    "review": 6
+  },
+  "duplicate_links": 1,
+  "additional_destinations": 3,
+  "accepted_projects": 49,
+  "accepted_documents": 47,
+  "baseline": {
+    "examples": 509,
+    "links": 548,
+    "activities": 137,
+    "singletons": 49,
+    "components": 217
+  },
+  "additions": {
+    "examples": 103,
+    "links": 105,
+    "activities": 37,
+    "singletons": 17,
+    "components": 43
+  },
+  "reserve": {
+    "examples": 28,
+    "links": 29,
+    "activities": 12,
+    "singletons": 8,
+    "components": 13
+  },
+  "combined": {
+    "examples": 612,
+    "links": 653,
+    "activities": 137,
+    "singletons": 36,
+    "components": 260
+  },
+  "reinforced_projects": [
+    "adhesive production",
+    "aluminium billet manufacturing",
+    "aluminum profile production",
+    "animal by-product recovery",
+    "architectural cladding manufacturing",
+    "block production",
+    "building repair",
+    "coffin manufacturing",
+    "district heating",
+    "electronics manufacturing",
+    "gypsum board manufacturing",
+    "jewellery manufacturing",
+    "mine reclamation",
+    "pig farming",
+    "pulp production",
+    "silica production",
+    "sports surface manufacturing",
+    "tableware manufacturing"
+  ],
+  "new_activities": [],
+  "coverage": {
+    "abrasive manufacturing": {
+      "before": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "accessory manufacturing": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "activated carbon production": {
+      "before": {
+        "examples": 8,
+        "projects": 5,
+        "groups": 5
+      },
+      "after": {
+        "examples": 8,
+        "projects": 5,
+        "groups": 5
+      }
+    },
+    "adhesive production": {
+      "before": {
+        "examples": 3,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 4,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "agriculture": {
+      "before": {
+        "examples": 6,
+        "projects": 6,
+        "groups": 6
+      },
+      "after": {
+        "examples": 7,
+        "projects": 7,
+        "groups": 7
+      }
+    },
+    "alcohol production": {
+      "before": {
+        "examples": 7,
+        "projects": 4,
+        "groups": 4
+      },
+      "after": {
+        "examples": 7,
+        "projects": 4,
+        "groups": 4
+      }
+    },
+    "algae cultivation": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "alkali recovery": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "alumina production": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "aluminium billet manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "aluminium foil manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "aluminum profile production": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "aluminum smelting": {
+      "before": {
+        "examples": 5,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 5,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "ammonia production": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "animal bedding production": {
+      "before": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "animal by-product recovery": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 6,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "animal feed": {
+      "before": {
+        "examples": 10,
+        "projects": 5,
+        "groups": 5
+      },
+      "after": {
+        "examples": 21,
+        "projects": 6,
+        "groups": 6
+      }
+    },
+    "architectural cladding manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 4,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "art production": {
+      "before": {
+        "examples": 8,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 8,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "asphalt plant": {
+      "before": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 2
+      },
+      "after": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 2
+      }
+    },
+    "bag manufacturing": {
+      "before": {
+        "examples": 6,
+        "projects": 6,
+        "groups": 6
+      },
+      "after": {
+        "examples": 7,
+        "projects": 7,
+        "groups": 7
+      }
+    },
+    "battery recycling": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "beverage manufacturing": {
+      "before": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "biofuel production": {
+      "before": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "biogas production": {
+      "before": {
+        "examples": 5,
+        "projects": 5,
+        "groups": 5
+      },
+      "after": {
+        "examples": 11,
+        "projects": 8,
+        "groups": 8
+      }
+    },
+    "block production": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "boiler operations": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "brewing": {
+      "before": {
+        "examples": 8,
+        "projects": 4,
+        "groups": 4
+      },
+      "after": {
+        "examples": 9,
+        "projects": 5,
+        "groups": 5
+      }
+    },
+    "brick production": {
+      "before": {
+        "examples": 6,
+        "projects": 4,
+        "groups": 3
+      },
+      "after": {
+        "examples": 9,
+        "projects": 6,
+        "groups": 5
+      }
+    },
+    "building repair": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "bulk handling": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "calcium carbonate production": {
+      "before": {
+        "examples": 4,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 4,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "cement production": {
+      "before": {
+        "examples": 25,
+        "projects": 13,
+        "groups": 13
+      },
+      "after": {
+        "examples": 25,
+        "projects": 13,
+        "groups": 13
+      }
+    },
+    "cementitious material manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "ceramics production": {
+      "before": {
+        "examples": 5,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 5,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "chemical manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "chlorine dioxide production": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "citric acid production": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "clinker production": {
+      "before": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "coal fired power plant": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "coal gasification plant": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "coal mining": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "coating and finishing": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "coffee residue recovery": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "coffin manufacturing": {
+      "before": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 5,
+        "projects": 4,
+        "groups": 4
+      }
+    },
+    "cogeneration plant": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "composite surface manufacturing": {
+      "before": {
+        "examples": 12,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 12,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "compound fertilizer": {
+      "before": {
+        "examples": 3,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 3,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "concrete manufacturing": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "construction": {
+      "before": {
+        "examples": 34,
+        "projects": 11,
+        "groups": 8
+      },
+      "after": {
+        "examples": 34,
+        "projects": 11,
+        "groups": 8
+      }
+    },
+    "construction materials production": {
+      "before": {
+        "examples": 14,
+        "projects": 11,
+        "groups": 10
+      },
+      "after": {
+        "examples": 14,
+        "projects": 11,
+        "groups": 10
+      }
+    },
+    "container refurbishment": {
+      "before": {
+        "examples": 6,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 6,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "cosmetics manufacturing": {
+      "before": {
+        "examples": 7,
+        "projects": 4,
+        "groups": 4
+      },
+      "after": {
+        "examples": 7,
+        "projects": 4,
+        "groups": 4
+      }
+    },
+    "craft manufacturing": {
+      "before": {
+        "examples": 9,
+        "projects": 9,
+        "groups": 9
+      },
+      "after": {
+        "examples": 9,
+        "projects": 9,
+        "groups": 9
+      }
+    },
+    "custom pvc products manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "district heating": {
+      "before": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 2
+      }
+    },
+    "electronics manufacturing": {
+      "before": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 5,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "electroplating": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "electroplating wastewater treatment": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "equipment operation": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "eyewear manufacturing": {
+      "before": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "fertilizer production": {
+      "before": {
+        "examples": 6,
+        "projects": 4,
+        "groups": 4
+      },
+      "after": {
+        "examples": 7,
+        "projects": 5,
+        "groups": 5
+      }
+    },
+    "fibreboard manufacturing": {
+      "before": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "fish farm": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "flat glass manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "flooring installation": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "flooring product manufacturing": {
+      "before": {
+        "examples": 9,
+        "projects": 9,
+        "groups": 7
+      },
+      "after": {
+        "examples": 12,
+        "projects": 10,
+        "groups": 8
+      }
+    },
+    "food ingredient manufacturing": {
+      "before": {
+        "examples": 6,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 6,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "food manufacturing": {
+      "before": {
+        "examples": 6,
+        "projects": 4,
+        "groups": 4
+      },
+      "after": {
+        "examples": 6,
+        "projects": 4,
+        "groups": 4
+      }
+    },
+    "footwear manufacturing": {
+      "before": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 7,
+        "projects": 4,
+        "groups": 4
+      }
+    },
+    "fuel manufacturing": {
+      "before": {
+        "examples": 10,
+        "projects": 8,
+        "groups": 8
+      },
+      "after": {
+        "examples": 10,
+        "projects": 8,
+        "groups": 8
+      }
+    },
+    "furniture manufacturing": {
+      "before": {
+        "examples": 11,
+        "projects": 11,
+        "groups": 9
+      },
+      "after": {
+        "examples": 15,
+        "projects": 12,
+        "groups": 10
+      }
+    },
+    "greenhouse cultivation": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "growing medium manufacturing": {
+      "before": {
+        "examples": 3,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 3,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "gypsum board manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 5,
+        "projects": 5,
+        "groups": 3
+      }
+    },
+    "hardware recycling": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "industrial gas": {
+      "before": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "inorganic basic chemicals production": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "insulation manufacturing": {
+      "before": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 4,
+        "projects": 4,
+        "groups": 4
+      }
+    },
+    "iron and steel production": {
+      "before": {
+        "examples": 5,
+        "projects": 4,
+        "groups": 4
+      },
+      "after": {
+        "examples": 5,
+        "projects": 4,
+        "groups": 4
+      }
+    },
+    "jewellery manufacturing": {
+      "before": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "landscape materials production": {
+      "before": {
+        "examples": 9,
+        "projects": 9,
+        "groups": 6
+      },
+      "after": {
+        "examples": 9,
+        "projects": 9,
+        "groups": 6
+      }
+    },
+    "landscaping products": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "lead recycling": {
+      "before": {
+        "examples": 6,
+        "projects": 5,
+        "groups": 3
+      },
+      "after": {
+        "examples": 6,
+        "projects": 5,
+        "groups": 3
+      }
+    },
+    "leather substitute manufacturing": {
+      "before": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "livestock farming": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "medical waste treatment": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "metal recycling": {
+      "before": {
+        "examples": 9,
+        "projects": 5,
+        "groups": 5
+      },
+      "after": {
+        "examples": 9,
+        "projects": 5,
+        "groups": 5
+      }
+    },
+    "metallurgical enterprises": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "microalgae cultivation": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "mine reclamation": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "mining": {
+      "before": {
+        "examples": 3,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 3,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "mushroom farming": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 5,
+        "projects": 4,
+        "groups": 4
+      }
+    },
+    "nickel and vanadium recovery": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "nickel refining": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "oil recycling": {
+      "before": {
+        "examples": 6,
+        "projects": 4,
+        "groups": 4
+      },
+      "after": {
+        "examples": 6,
+        "projects": 4,
+        "groups": 4
+      }
+    },
+    "oil refinery": {
+      "before": {
+        "examples": 6,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 6,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "organic basic chemicals production": {
+      "before": {
+        "examples": 3,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 3,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "organic composting": {
+      "before": {
+        "examples": 9,
+        "projects": 6,
+        "groups": 5
+      },
+      "after": {
+        "examples": 15,
+        "projects": 8,
+        "groups": 7
+      }
+    },
+    "packaging manufacturing": {
+      "before": {
+        "examples": 7,
+        "projects": 6,
+        "groups": 6
+      },
+      "after": {
+        "examples": 7,
+        "projects": 6,
+        "groups": 6
+      }
+    },
+    "packaging reuse": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "pallet manufacturing": {
+      "before": {
+        "examples": 6,
+        "projects": 6,
+        "groups": 6
+      },
+      "after": {
+        "examples": 6,
+        "projects": 6,
+        "groups": 6
+      }
+    },
+    "pallet refurbishment": {
+      "before": {
+        "examples": 3,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 3,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "paper mill": {
+      "before": {
+        "examples": 21,
+        "projects": 9,
+        "groups": 7
+      },
+      "after": {
+        "examples": 33,
+        "projects": 12,
+        "groups": 10
+      }
+    },
+    "particleboard manufacturing": {
+      "before": {
+        "examples": 5,
+        "projects": 5,
+        "groups": 5
+      },
+      "after": {
+        "examples": 5,
+        "projects": 5,
+        "groups": 5
+      }
+    },
+    "pig farming": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "plastic additive production": {
+      "before": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "plastic industry": {
+      "before": {
+        "examples": 13,
+        "projects": 7,
+        "groups": 7
+      },
+      "after": {
+        "examples": 13,
+        "projects": 7,
+        "groups": 7
+      }
+    },
+    "plastic recycling": {
+      "before": {
+        "examples": 11,
+        "projects": 8,
+        "groups": 8
+      },
+      "after": {
+        "examples": 11,
+        "projects": 8,
+        "groups": 8
+      }
+    },
+    "playground equipment manufacturing": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 1
+      }
+    },
+    "power plant": {
+      "before": {
+        "examples": 11,
+        "projects": 6,
+        "groups": 6
+      },
+      "after": {
+        "examples": 11,
+        "projects": 6,
+        "groups": 6
+      }
+    },
+    "pulp and paper mills": {
+      "before": {
+        "examples": 4,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 4,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "pulp production": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "rubber product manufacturing": {
+      "before": {
+        "examples": 4,
+        "projects": 4,
+        "groups": 2
+      },
+      "after": {
+        "examples": 4,
+        "projects": 4,
+        "groups": 2
+      }
+    },
+    "salt farming": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "scrap materials trading": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "silica production": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "silicon-aluminum-titanium alloy production": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "solvent recycling": {
+      "before": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "sporting goods manufacturing": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "sports surface installation": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 1
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 1
+      }
+    },
+    "sports surface manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 4,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "stone and ceramic industry": {
+      "before": {
+        "examples": 4,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 4,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "stone wool manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "sugarcane farming": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "sulfur processing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "sulfuric acid production": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      }
+    },
+    "synthetic fiber production": {
+      "before": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 4,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "tableware manufacturing": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 7,
+        "projects": 4,
+        "groups": 4
+      }
+    },
+    "textile industry": {
+      "before": {
+        "examples": 7,
+        "projects": 6,
+        "groups": 6
+      },
+      "after": {
+        "examples": 7,
+        "projects": 6,
+        "groups": 6
+      }
+    },
+    "textile recycling": {
+      "before": {
+        "examples": 7,
+        "projects": 4,
+        "groups": 4
+      },
+      "after": {
+        "examples": 8,
+        "projects": 5,
+        "groups": 5
+      }
+    },
+    "textile reuse": {
+      "before": {
+        "examples": 4,
+        "projects": 4,
+        "groups": 3
+      },
+      "after": {
+        "examples": 4,
+        "projects": 4,
+        "groups": 3
+      }
+    },
+    "toy manufacturing": {
+      "before": {
+        "examples": 6,
+        "projects": 5,
+        "groups": 4
+      },
+      "after": {
+        "examples": 6,
+        "projects": 5,
+        "groups": 4
+      }
+    },
+    "waste paper trading": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "wastewater treatment": {
+      "before": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    },
+    "water purification agent production": {
+      "before": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      },
+      "after": {
+        "examples": 1,
+        "projects": 1,
+        "groups": 1
+      }
+    },
+    "wood product reuse": {
+      "before": {
+        "examples": 2,
+        "projects": 2,
+        "groups": 2
+      },
+      "after": {
+        "examples": 3,
+        "projects": 3,
+        "groups": 3
+      }
+    }
+  },
+  "local_sha256": {
+    "previous": "c6b977b4d6f1593d8c837c87a97a8733c956c8dea8b380051e07ec343f5639b2",
+    "ledger": "00fbd8e64270af41037560621974493378913069f91da563b06dbc4592cad96a",
+    "batch04": "25ac172f91b5319e73dc18f966b4d33d4fa8c4a20010f383bbcb76c12f04dab7",
+    "accepted": "a18deb130c4f87c482f337c28759e0d61ed4bc19c6b176f5d0e7177d8059e4b6",
+    "train": "2af7894bfa8f5871c813a2e7ffb3e963e7526469309740932abdad41994990ef",
+    "reserve": "590da7970b11897f37ca38fd9ae90bff6a647ba7585039bef1f970e333519da0",
+    "excluded": "39f275272138c5cba11066cbe984016f2f8f4c41d45bb7ff34ee48c4a74c0874",
+    "review": "38f4eaeba62ca4001804807952ec33e0f2c38025d315a32ef77bb86526514688"
+  }
+}

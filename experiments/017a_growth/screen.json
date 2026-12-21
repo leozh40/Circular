@@ -1,0 +1,21 @@
+{
+  "raw": 132,
+  "repeated_ids": 0,
+  "documents": 83,
+  "dispositions": {
+    "accepted": 82,
+    "excluded": 7,
+    "overlap": 15,
+    "reserved": 19,
+    "review": 9
+  },
+  "train": {
+    "examples": 78,
+    "links": 82,
+    "activities": 46,
+    "singletons": 30,
+    "components": 47
+  },
+  "additional_reserve": 18,
+  "reserve_groups": 15
+}

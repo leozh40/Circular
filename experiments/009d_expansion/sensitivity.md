@@ -1,0 +1,3 @@
+# Exploratory follow-up
+
+The primary neural shortlist lost 11 net matches. Test whether many materials sharing a project and activity could contribute. For each of three fixed orderings (0, 1, 2), keep the full previous bank and rank only new questions by the SHA-256 digest of the ordering number, project and material joined by vertical bars. Within each new project, include a question if at least one of its activities has yet to appear. Retain all destinations on an included question. This gives each new project one example per activity unless destinations overlap. Report all three runs, including first-choice hits, top-five hits and wood. This changes training size and mix as well as project representation. Use only the 180 development cases.
