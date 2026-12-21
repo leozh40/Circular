@@ -35,4 +35,11 @@ class GrowthTests(unittest.TestCase):
             used = {key for r in bank for key in r.get('records', [])}
             checks = check017.run()
             self.assertFalse(used.intersection(checks['matches'] + checks['uncertain']))
+            decisions = {r['id']: r['status'] for r in read(b / 'ledger.jsonl')}
+            self.assertEqual(len(growth.PRODUCT_ONLY), 5)
+            self.assertTrue(all(decisions[x] == 'review' for x in growth.PRODUCT_ONLY))
+            self.assertEqual(len(bank), 733)
+            survey = [r for r in bank if any(i.startswith('apc') for i in r.get('records', []))]
+            self.assertEqual(len(survey), 8)
+            self.assertEqual(len({r['component'] for r in survey}), 1)
             self.assertEqual(result, growth.run('017b', root))

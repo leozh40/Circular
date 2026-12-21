@@ -11,6 +11,9 @@ from scripts.sources007b import ROOT, sha
 base = collect.base
 A = ROOT / 'experiments/017a_growth'
 B = ROOT / 'experiments/017b_growth'
+# The listings state a recovered percentage for the whole product. They
+# name the finished material but do not identify the recovered constituent.
+PRODUCT_ONLY = frozenset({'apc0128', 'apc0168', 'apc0185', 'apc0497', 'apc0993'})
 
 
 def snapshot(bank, ledger, prior, projects, fresh, folder, inputs):
@@ -60,10 +63,13 @@ def build(stage, folder):
         raise ValueError('017B preflight changed')
     # A preliminary collision must never silently pass a more specific matcher.
     # Preserve the source rows and withhold these reports even if aliases change.
-    flagged = set(checks['matches'])
+    if not PRODUCT_ONLY.issubset({r['id'] for r in fresh if r['evidence_type'] == 'reported'}):
+        raise ValueError('Recheck survey evidence decisions')
+    flagged = set(checks['matches']) | PRODUCT_ONLY
     fresh = [dict(r, evidence_type='uncertain') if r['id'] in flagged else r for r in fresh]
     result, _ = snapshot(*history, fresh, folder / '017b',
                          [lock, *paths, *collect.OWNERS, B / 'preflight.json'])
+    result['product_only_review'] = sorted(PRODUCT_ONLY)
     result['previous_inputs'] = audit['inputs']
     result['previous_exports'] = audit['local_sha256']
     return result

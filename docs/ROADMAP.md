@@ -29,20 +29,20 @@
 | [015](../experiments/015_encoder/README.md) | Compare frozen MiniLM and MPNet on both banks. Both reached 249/612 with the expanded bank. | Complete |
 | [016A](../experiments/016a_materials/README.md) | Define eight supplier attributes with literal supporting spans | Complete |
 | [016B](../experiments/016b_enrichment/README.md) | Apply the rules to the 612 training questions and recover omitted source attributes | Complete |
-| [016C](../experiments/016c_collection/README.md) | Re-screen 009A and automate source triage | Archive screened, survey replay pending |
-| [017A](../experiments/017a_growth/README.md) | Grow towards 1,000 questions | 78 additions screened, recovered files need replay |
-| [017B](../experiments/017b_growth/README.md) | Grow towards 2,000 with more independent projects | 75 observations staged, full screening pending |
+| [016C](../experiments/016c_collection/README.md) | Re-screen 009A and automate source triage | Replayed |
+| [017A](../experiments/017a_growth/README.md) | Grow towards 1,000 questions | 78 additions, 690 total |
+| [017B](../experiments/017b_growth/README.md) | Grow towards 2,000 with more independent projects | 43 additions, 733 total |
 | 018 | Compare text and structured material features on unchanged groups | Deferred until data validation |
 
 ## How the studies connect
 
-The [009A preview](https://github.com/leozh40/Circular/pull/16) supplied the 83 source observations re-screened in 016C. Its 58 provisional examples must never be added separately. The 44 screened questions from that archive are already part of the 78 projected additions in 017A.
+The [009A preview](https://github.com/leozh40/Circular/pull/16) supplied the 83 source observations re-screened in 016C. Its 58 provisional examples must never be added separately. The 44 screened questions from that archive are already part of the 78 additions in 017A.
 
 The 180 historical questions measure progress on a familiar development set. The grouped evaluation in 013–015 holds out connected projects across five folds. A group can include several linked projects. The 28 questions reserved in 009D remain unscored. Neither development score establishes expected performance with new customers.
 
 ## Next decision
 
-Resume from the [017 data checkpoint](DATA_017_HANDOFF.md). Verify the recovered evidence against the local archive, replay the full history and freeze the accepted counts before fitting. Seek sources stating actual input specifications and completed use. Report activity support across independent projects and connected groups. Keep transfers, possible uses, duplicate wordings and all reserves separate.
+Resume from the [017 data checkpoint](DATA_017_HANDOFF.md). The 733-question snapshot is ready for a matched baseline replay. Seek sources stating actual input specifications and completed use. Report activity support across independent projects and connected groups. Keep transfers, possible uses, duplicate wordings and all reserves separate.
 
 Once ready, 018 can compare text alone, rules derived from that text and extra source information separately. Preserve the same development groups and 006 reference. Attribute coverage alone cannot establish an accuracy improvement.
 

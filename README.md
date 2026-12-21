@@ -17,7 +17,7 @@ Circular ranks potential industrial uses for surplus materials using documented 
 | [015 · Encoder comparison](experiments/015_encoder/README.md) | With the expanded bank, MiniLM and MPNet both scored 249/612. MPNet took 8.5 times as long to encode the same descriptions. |
 | [016A–B · Material evidence](experiments/016b_enrichment/README.md) | Family identified on 542 of 612 questions. Earlier material annotations supplied additional details on 21. |
 | [016C · Collection](experiments/016c_collection/README.md) | Re-screened the 009A archive against 1,742 records and built a manufacturer review queue. |
-| [017A](experiments/017a_growth/README.md) and [017B](experiments/017b_growth/README.md) · Expansion | 690 projected after 017A. Keep using 612 as the verified baseline pending full replay. |
+| [017A](experiments/017a_growth/README.md) and [017B](experiments/017b_growth/README.md) · Expansion | Replayed 733 questions in 340 groups after source review. The last encoder comparison used 612. |
 
 [Full experiment timeline](docs/ROADMAP.md) · [Latest results](experiments/015_encoder/results.json) · [Separate workshop exercise](experiments/011_material_fit/README.md)
 

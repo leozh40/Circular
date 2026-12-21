@@ -1,22 +1,16 @@
 # Circular data checkpoint after 015
 
-19 December 2026 · **Stay in the data branch. Training is on hold.**
+21 December 2026 · **Ready for the next modelling comparison.** No model was trained on the new examples.
 
-| Stage | Evidence | What can be counted |
-|---|---|---|
-| 015 | 612 questions, 653 links, 137 activities, 260 connected groups | Last reproduced training bank |
-| [016A](../experiments/016a_materials/README.md) and [016B](../experiments/016b_enrichment/README.md) | Eight supplier attributes, explicit missing values and literal evidence | 612 aligned records. No extra questions |
-| [016C](../experiments/016c_collection/README.md) | Re-screened 83 observations against 1,742 earlier records | 44 of the 78 additions below |
-| [017A](../experiments/017a_growth/README.md) | Initial full screen of 132 rows from 83 documents | Projected 690 questions, 735 links, 307 groups. Pending file comparison and replay |
-| [017B](../experiments/017b_growth/README.md) | 75 observations from 54 documents, 64 unflagged by a partial check | No confirmed additions yet |
+| Snapshot | Questions | Links | Activities | Connected groups |
+|---|---:|---:|---:|---:|
+| 015 baseline | 612 | 653 | 137 | 260 |
+| [017A](../experiments/017a_growth/results.json) | 690 | 735 | 152 | 307 |
+| [017B](../experiments/017b_growth/results.json) | 733 | 778 | 161 | 340 |
 
-The target is 2,000 verified training questions. Another 1,310 would be needed if 017A reproduces. Count each project and material once, with all supported recipient activities together. Never add listings, aliases, review candidates or reserve counts to the training total.
+The 121 additional questions include 44 from the 009A archive. Never append that preview again. Both recovered 017A files matched the local originals byte for byte. Python reproduced the 016B, 016C, survey and preliminary overlap checks. Two independent builds produced identical files after [source review](../experiments/017b_growth/README.md). The first 612 training and feature rows are byte-identical to their earlier exports. The full suite passed 250 tests.
 
-## Local recovery
-
-The shared Mac disconnected during 016C. The local checkout held staged 008E changes, untracked 009–015 work and ignored research data. The GitHub branch `experiment/016-017-material-evidence` starts at the tested 015 tree on [PR 17](https://github.com/leozh40/Circular/pull/17), commit `4611f01a05ee7c2b91240529a58b119da786932e`. Preserve the working tree and index. Use a separate checkout with access to the original local inputs. Compare the recovered 017A CSVs with the working copies by ID and field. Investigate differences before accepting any new total. Do not combine 009A a second time.
-
-The pre-existing 237 tests passed, then seven focused material and enrichment tests passed locally. The initial 016C and 017A screens completed. The survey scan and 017B partial check used JavaScript during the outage. Python replay of those checks, the final growth exports and the expanded suite are outstanding.
+The original 28 reserved questions were fingerprinted only. The new reserves contain 18 and ten further questions. Their projects, linked groups and record IDs are disjoint from one another and training. Keep the 180 historical questions separate. Reports contain input and output hashes. The 017B training SHA-256 is `d729a19cd58f5a452a351a55e254c2c22ab40245c5affbe6760c86182b5a60b6`.
 
 ## Replay in the project environment
 
@@ -32,13 +26,17 @@ python3.14 -m scripts.check017 > data/017b-preflight.json
 cmp data/017b-preflight.json experiments/017b_growth/preflight.json
 python3.14 -m scripts.grow017 017a --output data/replay > data/017a-check.json
 python3.14 -m scripts.grow017 017b --output data/replay > data/017b-check.json
+cmp data/017a-check.json experiments/017a_growth/results.json
+cmp data/017b-check.json experiments/017b_growth/results.json
 python3.14 -m unittest discover -s tests
 ```
 
-The optional discovery text can be restored separately as described in 016C. Growth uses reviewed CSVs directly. Confirm all accepted claims against their source locators, including anonymous parties and manufacturer claims. Check group membership, document aliases, uncertain decisions and prior-use wording. Freeze aggregate results and hashes after replay. Keep the original 180 development questions, the 28-question reserve and each new reserve disjoint from all fitting. Preserve every decision for later collision checks. Never commit generated rows, raw surveys, predictions or weights.
+Use the reviewed CSV files to rebuild the snapshot. The survey scan requires the [local source text](../experiments/016c_collection/README.md) only for discovery. Keep generated rows, raw surveys, predictions and weights local.
 
-## When to return to the main chat
+## Next decisions
 
-Return once source review, split checks and a second identical replay establish the next bank, the tests pass and this document records the final totals and hashes. Continue collection toward 1,000 and 2,000 with independent projects and poorly supported activities. Avoid letting one survey or stream dominate. The current algorithm recognises mostly information already present in the input. Only 21 questions received extra source details. Prioritise evidence about form, treatment and contamination. Do not infer safety from missing information.
+Use 017B for a new grouped text baseline alongside a separate replay on the original 612. Compare methods within each snapshot. Record fold membership before tuning. No new accuracy measurement is available.
 
-For the later model study, use the same 013–015 held-out groups and keep the original historical benchmark separate. Separate the effects of adding examples, extracting structure from names and adding original source evidence. Only input features enter the model. The project, record ID, company, publication, receiving activity and downstream outputs stay outside. No accuracy gain has been measured here.
+Of 161 activities, 60 have support from just one connected group. Treatment appears on 13 questions and contamination on three. Only 21 questions gain information from earlier material annotations beyond the short description. Target independent sources with explicit supplier properties and repeat observations for sparse activities. There are 267 questions to reach 1,000 and 1,267 to reach 2,000.
+
+Only the original input and approved features may enter a model. Keep project identity, record IDs, companies, publications, receiving activities, downstream outputs and all reserves out of input features.
