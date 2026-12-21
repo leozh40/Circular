@@ -32,19 +32,19 @@
 | [016C](../experiments/016c_collection/README.md) | Re-screen 009A and automate source triage | Replayed |
 | [017A](../experiments/017a_growth/README.md) | Grow towards 1,000 questions | 78 additions, 690 total |
 | [017B](../experiments/017b_growth/README.md) | Grow towards 2,000 with more independent projects | 43 additions, 733 total |
-| 018 | Compare text and structured material features on unchanged groups | Deferred until data validation |
+| 018 | Replay the text baseline, then test structured material features on the same groups | Ready for baseline replay |
 
 ## How the studies connect
 
 The [009A preview](https://github.com/leozh40/Circular/pull/16) supplied the 83 source observations re-screened in 016C. Its 58 provisional examples must never be added separately. The 44 screened questions from that archive are already part of the 78 additions in 017A.
 
-The 180 historical questions measure progress on a familiar development set. The grouped evaluation in 013–015 holds out connected projects across five folds. A group can include several linked projects. The 28 questions reserved in 009D remain unscored. Neither development score establishes expected performance with new customers.
+The 180 historical questions measure progress on a familiar development set. The grouped evaluation in 013–015 holds out connected projects across five folds. A group can include several linked projects. The 28 questions reserved in 009D, 18 in 017A and 10 in 017B remain unscored. Neither development score establishes expected performance with new customers.
 
 ## Next decision
 
 Resume from the [017 data checkpoint](DATA_017_HANDOFF.md). The 733-question snapshot is ready for a matched baseline replay. Seek sources stating actual input specifications and completed use. Report activity support across independent projects and connected groups. Keep transfers, possible uses, duplicate wordings and all reserves separate.
 
-Once ready, 018 can compare text alone, rules derived from that text and extra source information separately. Preserve the same development groups and 006 reference. Attribute coverage alone cannot establish an accuracy improvement.
+After the baseline replay, 018 can compare text alone, rules derived from that text and extra source information separately. Preserve the same development groups and 006 reference. Attribute coverage alone cannot establish an accuracy improvement.
 
 ## Local pilot
 

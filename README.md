@@ -2,13 +2,13 @@
 
 Circular ranks potential industrial uses for surplus materials using documented examples of reuse. A top-five hit means that at least one recorded use appeared among the first five suggestions. A match still needs a buyer and a material suitability check.
 
-## Data expansion after 015 · 19 December 2026
+## Data and model status · 21 December 2026
 
-**612 examples have replayed supplier attributes.** The next batch screened in 78 additions, pending verification of the recovered files. A separate 75 observations await full screening. No training or benchmark changes. See the [data checkpoint](docs/DATA_017_HANDOFF.md) before resuming.
+**733 training examples · 778 documented links · 161 activities · 340 connected groups.** The two verified expansion batches added 78 and 43 examples. The [data checkpoint](docs/DATA_017_HANDOFF.md) records the inputs and replay steps. Across all batches, 56 questions remain reserved and unscored.
 
-## Research results through 015
+The latest model comparison used 612 examples. Accuracy on the expanded bank has yet to be measured. Experiment 018 starts with a text-only baseline on the 733 examples and a separate replay on the original 612. The project reference remains 006.
 
-**612 training examples · 653 documented links · 137 activities · 260 connected groups.** A further 28 questions are reserved for later evaluation. The project reference remains 006. The experiments below compare research models.
+## Research results through 017B
 
 | Result | What we learned |
 |---|---|
@@ -176,7 +176,7 @@ python3 tests/replay.py
 
 ## Start a new experiment
 
-Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/017-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
+Update `main` with `git pull --ff-only`, then create a branch with `git switch -c experiment/018-short-name`. Record the setup and aggregate results in `experiments/`, run the tests, and push the branch. Open a pull request against `main`. For Circular experiment branches we create, review the diff, test results, data exclusions and any review feedback. Resolve issues, check that the remote head matches the tested commit, then merge and verify `main`. Respect branch protection and required checks.
 
 ## Project documents
 
