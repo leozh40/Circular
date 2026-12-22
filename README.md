@@ -2,13 +2,13 @@
 
 Circular ranks potential industrial uses for surplus materials using documented examples of reuse. A top-five hit means that at least one recorded use appeared among the first five suggestions. A match still needs a buyer and a material suitability check.
 
-## Data and model status · 21 December 2026
+## Data and model status · 22 December 2026
 
 **733 training examples · 778 documented links · 161 activities · 340 connected groups.** The two verified expansion batches added 78 and 43 examples. The [data checkpoint](docs/DATA_017_HANDOFF.md) records the inputs and replay steps. Across all batches, 56 questions remain reserved and unscored.
 
-The latest model comparison used 612 examples. Accuracy on the expanded bank has yet to be measured. Experiment 018 starts with a text-only baseline on the 733 examples and a separate replay on the original 612. The project reference remains 006.
+[018A](experiments/018a_baseline/README.md) compared both training banks on the same 733 questions with connected projects held out. The expanded model found a documented use in its first five suggestions for 301 questions (41.1%), up from 284 (38.7%). The gain came from broader activity coverage and remains uncertain. The project reference remains 006.
 
-## Research results through 017B
+## Research results through 018A
 
 | Result | What we learned |
 |---|---|
@@ -18,8 +18,9 @@ The latest model comparison used 612 examples. Accuracy on the expanded bank has
 | [016A–B · Material evidence](experiments/016b_enrichment/README.md) | Family identified on 542 of 612 questions. Earlier material annotations supplied additional details on 21. |
 | [016C · Collection](experiments/016c_collection/README.md) | Re-screened the 009A archive against 1,742 records and built a manufacturer review queue. |
 | [017A](experiments/017a_growth/README.md) and [017B](experiments/017b_growth/README.md) · Expansion | Replayed 733 questions in 340 groups after source review. The last encoder comparison used 612. |
+| [018A · Matched text baseline](experiments/018a_baseline/README.md) | The expanded bank supplied 18 hits for previously unavailable answers and lost one net hit elsewhere. |
 
-[Full experiment timeline](docs/ROADMAP.md) · [Latest results](experiments/015_encoder/results.json) · [Separate workshop exercise](experiments/011_material_fit/README.md)
+[Full experiment timeline](docs/ROADMAP.md) · [Latest results](experiments/018a_baseline/results.json) · [Separate workshop exercise](experiments/011_material_fit/README.md)
 
 The historical and grouped tests ask different questions. Their percentages are not directly comparable. Both informed development.
 

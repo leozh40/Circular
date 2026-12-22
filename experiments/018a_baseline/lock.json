@@ -1,0 +1,11 @@
+{
+  "experiments/018a_baseline/protocol.md": "b227cabf6faf34e9e26dcb478ffdfc847c9fc2932776ecf8d18687892edeac16",
+  "experiments/018a_baseline/folds.json": "5968409c3f60beb4d351e9a664baf198d914e4370fa25fcd845ce7a381ecf32e",
+  "experiments/017b_growth/results.json": "c707a24b33186c1b13e2125ce69008c08b60ad7dac882f81a98edd824e6c6906",
+  "scripts/evaluate015.py": "0820496ebcc4fcaffb78bd812d12e2640ceb51583f55f3330d3c2ce729de3714",
+  "scripts/retrieve014.py": "6d87ebc422929123181ae255d4c7f51c521eee3b99f885c3bceedf0fef1f935e",
+  "scripts/support013.py": "e378bf6d81ac72205f585058265992eed76b1773283400f99a827695ee664496",
+  "scripts/evaluate013.py": "423a0290549cbe4d65993fb50130c97dd4f73832b34c907211c69cfa06ab1f14",
+  "scripts/review010.py": "d63db9f3c6b728267555cef052d9a6792a8f0d531aa19cbfddc336003a2e84dc",
+  "scripts/recipient004.py": "77c85d2f8a05684c2dca93d7a82cf6b0654ebe0ffbe0559531a9f3d8f7863a91"
+}

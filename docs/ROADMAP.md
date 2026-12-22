@@ -32,7 +32,8 @@
 | [016C](../experiments/016c_collection/README.md) | Re-screen 009A and automate source triage | Replayed |
 | [017A](../experiments/017a_growth/README.md) | Grow towards 1,000 questions | 78 additions, 690 total |
 | [017B](../experiments/017b_growth/README.md) | Grow towards 2,000 with more independent projects | 43 additions, 733 total |
-| 018 | Replay the text baseline, then test structured material features on the same groups | Ready for baseline replay |
+| [018A](../experiments/018a_baseline/README.md) | Compare 612 and 733 examples on identical held-out groups and audit property coverage | Complete |
+| 018B | Test material family and lifecycle stage, then the added value of physical form and composition | Proposed |
 
 ## How the studies connect
 
@@ -42,9 +43,7 @@ The 180 historical questions measure progress on a familiar development set. The
 
 ## Next decision
 
-Resume from the [017 data checkpoint](DATA_017_HANDOFF.md). The 733-question snapshot is ready for a matched baseline replay. Seek sources stating actual input specifications and completed use. Report activity support across independent projects and connected groups. Keep transfers, possible uses, duplicate wordings and all reserves separate.
-
-After the baseline replay, 018 can compare text alone, rules derived from that text and extra source information separately. Preserve the same development groups and 006 reference. Attribute coverage alone cannot establish an accuracy improvement.
+Use the [017 data checkpoint](DATA_017_HANDOFF.md) and [018A folds](../experiments/018a_baseline/folds.json). Compare structured features with the 301/733 text baseline on the same questions. Separate properties recovered from existing descriptions from new supplier evidence. Keep label-dependent coverage checks outside the model. Collect more independent treatment and contamination evidence. Keep 006 as the reference.
 
 ## Local pilot
 

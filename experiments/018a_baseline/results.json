@@ -1,0 +1,358 @@
+{
+  "development": {
+    "612": {
+      "n": 180,
+      "hits_at_1": 46,
+      "hits_at_5": 96,
+      "hit_at_5": 0.5333333333333333,
+      "mrr_at_5": 0.35324074074074074,
+      "top_ten": 124,
+      "absent": 20,
+      "seeds": [
+        100,
+        94,
+        100,
+        98,
+        98
+      ]
+    },
+    "733": {
+      "n": 180,
+      "hits_at_1": 49,
+      "hits_at_5": 104,
+      "hit_at_5": 0.5777777777777777,
+      "mrr_at_5": 0.37444444444444447,
+      "top_ten": 130,
+      "absent": 20,
+      "seeds": [
+        104,
+        101,
+        107,
+        102,
+        107
+      ]
+    },
+    "paired": {
+      "wins": 14,
+      "losses": 6,
+      "delta_hit_at_5": 0.044444444444444446,
+      "interval_95": [
+        -0.005649717514124294,
+        0.09340659340659341
+      ],
+      "same_first": 131,
+      "mean_shared_at_5": 3.966666666666667
+    },
+    "newly_available": 0,
+    "newly_available_hits": 0,
+    "net_previously_available": 8,
+    "groups": 166,
+    "mean_group_delta": 0.04087779690189328
+  },
+  "family": {
+    "fibre": {
+      "612": {
+        "hits_at_1": 3,
+        "hits_at_5": 10,
+        "hit_at_5": 0.5882352941176471,
+        "mrr_at_5": 0.33725490196078434
+      },
+      "733": {
+        "hits_at_1": 4,
+        "hits_at_5": 12,
+        "hit_at_5": 0.7058823529411765,
+        "mrr_at_5": 0.3911764705882353
+      }
+    },
+    "food": {
+      "612": {
+        "hits_at_1": 5,
+        "hits_at_5": 12,
+        "hit_at_5": 0.7058823529411765,
+        "mrr_at_5": 0.46568627450980393
+      },
+      "733": {
+        "hits_at_1": 6,
+        "hits_at_5": 13,
+        "hit_at_5": 0.7647058823529411,
+        "mrr_at_5": 0.5147058823529411
+      }
+    },
+    "minerals": {
+      "612": {
+        "hits_at_1": 8,
+        "hits_at_5": 14,
+        "hit_at_5": 0.8235294117647058,
+        "mrr_at_5": 0.5823529411764706
+      },
+      "733": {
+        "hits_at_1": 9,
+        "hits_at_5": 13,
+        "hit_at_5": 0.7647058823529411,
+        "mrr_at_5": 0.6127450980392156
+      }
+    },
+    "paper": {
+      "612": {
+        "hits_at_1": 2,
+        "hits_at_5": 3,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.5625
+      },
+      "733": {
+        "hits_at_1": 2,
+        "hits_at_5": 2,
+        "hit_at_5": 0.5,
+        "mrr_at_5": 0.5
+      }
+    },
+    "polymers": {
+      "612": {
+        "hits_at_1": 3,
+        "hits_at_5": 5,
+        "hit_at_5": 0.29411764705882354,
+        "mrr_at_5": 0.21764705882352942
+      },
+      "733": {
+        "hits_at_1": 3,
+        "hits_at_5": 7,
+        "hit_at_5": 0.4117647058823529,
+        "mrr_at_5": 0.23529411764705882
+      }
+    },
+    "textile": {
+      "612": {
+        "hits_at_1": 2,
+        "hits_at_5": 3,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.625
+      },
+      "733": {
+        "hits_at_1": 3,
+        "hits_at_5": 3,
+        "hit_at_5": 0.75,
+        "mrr_at_5": 0.75
+      }
+    },
+    "unclassified": {
+      "612": {
+        "hits_at_1": 8,
+        "hits_at_5": 18,
+        "hit_at_5": 0.32142857142857145,
+        "mrr_at_5": 0.20029761904761906
+      },
+      "733": {
+        "hits_at_1": 5,
+        "hits_at_5": 21,
+        "hit_at_5": 0.375,
+        "mrr_at_5": 0.1886904761904762
+      }
+    },
+    "wood": {
+      "612": {
+        "hits_at_1": 15,
+        "hits_at_5": 31,
+        "hit_at_5": 0.6458333333333334,
+        "mrr_at_5": 0.42430555555555555
+      },
+      "733": {
+        "hits_at_1": 17,
+        "hits_at_5": 33,
+        "hit_at_5": 0.6875,
+        "mrr_at_5": 0.45868055555555554
+      }
+    }
+  },
+  "grouped_cv": {
+    "612": {
+      "n": 733,
+      "hits_at_1": 118,
+      "hits_at_5": 284,
+      "hit_at_5": 0.3874488403819918,
+      "mrr_at_5": 0.24231468849477036,
+      "top_ten": 367,
+      "absent": 109,
+      "seeds": [
+        282,
+        278,
+        281,
+        283,
+        285
+      ]
+    },
+    "733": {
+      "n": 733,
+      "hits_at_1": 123,
+      "hits_at_5": 301,
+      "hit_at_5": 0.4106412005457026,
+      "mrr_at_5": 0.2579354251932697,
+      "top_ten": 406,
+      "absent": 82,
+      "seeds": [
+        302,
+        301,
+        299,
+        298,
+        302
+      ]
+    },
+    "paired": {
+      "wins": 48,
+      "losses": 31,
+      "delta_hit_at_5": 0.023192360163710776,
+      "interval_95": [
+        -0.002670495423746407,
+        0.05112781954887218
+      ],
+      "same_first": 532,
+      "mean_shared_at_5": 3.888130968622101
+    },
+    "newly_available": 27,
+    "newly_available_hits": 18,
+    "net_previously_available": -1,
+    "groups": 340,
+    "mean_group_delta": 0.0401098166539343
+  },
+  "original": {
+    "612": {
+      "n": 612,
+      "hits_at_1": 102,
+      "hits_at_5": 249,
+      "hit_at_5": 0.4068627450980392,
+      "mrr_at_5": 0.25277777777777777,
+      "top_ten": 318,
+      "absent": 68,
+      "seeds": [
+        245,
+        243,
+        246,
+        248,
+        247
+      ]
+    },
+    "733": {
+      "n": 612,
+      "hits_at_1": 99,
+      "hits_at_5": 250,
+      "hit_at_5": 0.4084967320261438,
+      "mrr_at_5": 0.2532407407407407,
+      "top_ten": 337,
+      "absent": 61,
+      "seeds": [
+        255,
+        251,
+        248,
+        248,
+        251
+      ]
+    },
+    "paired": {
+      "wins": 29,
+      "losses": 28,
+      "delta_hit_at_5": 0.0016339869281045752,
+      "interval_95": [
+        -0.02578842776596728,
+        0.030675342180639654
+      ],
+      "same_first": 449,
+      "mean_shared_at_5": 3.90359477124183
+    },
+    "newly_available": 7,
+    "newly_available_hits": 4,
+    "net_previously_available": -3,
+    "groups": 260,
+    "mean_group_delta": 0.00023976023976023995
+  },
+  "added": {
+    "612": {
+      "n": 121,
+      "hits_at_1": 16,
+      "hits_at_5": 35,
+      "hit_at_5": 0.2892561983471074,
+      "mrr_at_5": 0.1893939393939394,
+      "top_ten": 49,
+      "absent": 41,
+      "seeds": [
+        37,
+        35,
+        35,
+        35,
+        38
+      ]
+    },
+    "733": {
+      "n": 121,
+      "hits_at_1": 24,
+      "hits_at_5": 51,
+      "hit_at_5": 0.4214876033057851,
+      "mrr_at_5": 0.2816804407713499,
+      "top_ten": 69,
+      "absent": 21,
+      "seeds": [
+        47,
+        50,
+        51,
+        50,
+        51
+      ]
+    },
+    "paired": {
+      "wins": 19,
+      "losses": 3,
+      "delta_hit_at_5": 0.1322314049586777,
+      "interval_95": [
+        0.06716417910447761,
+        0.20512820512820512
+      ],
+      "same_first": 83,
+      "mean_shared_at_5": 3.809917355371901
+    },
+    "newly_available": 20,
+    "newly_available_hits": 14,
+    "net_previously_available": 2,
+    "groups": 80,
+    "mean_group_delta": 0.1696875
+  },
+  "property_audit": {
+    "n_rows": 733,
+    "fields": {
+      "family": {
+        "known_rows": 638,
+        "supported_rows": 561,
+        "two_group_rows": 469
+      },
+      "stage": {
+        "known_rows": 316,
+        "supported_rows": 263,
+        "two_group_rows": 190
+      },
+      "composition": {
+        "known_rows": 126,
+        "supported_rows": 89,
+        "two_group_rows": 37
+      },
+      "form": {
+        "known_rows": 170,
+        "supported_rows": 116,
+        "two_group_rows": 77
+      },
+      "treatment": {
+        "known_rows": 13,
+        "supported_rows": 0,
+        "two_group_rows": 0
+      },
+      "contamination": {
+        "known_rows": 3,
+        "supported_rows": 0,
+        "two_group_rows": 0
+      },
+      "core": {
+        "known_rows": 274,
+        "supported_rows": 185,
+        "two_group_rows": 106
+      }
+    }
+  },
+  "lock": "b10c019821e76bbbabc7ffbe8752dc9ef989ed9a8e9979366e1a4309c851bc6e",
+  "predictions_sha256": "f46af81bf321ef1ee9eb285acd2b41f9b5581b7062b58a663e6ed053655f4f83"
+}
