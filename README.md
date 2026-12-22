@@ -8,13 +8,15 @@ On the prepared Mac, open **Circular.command** or run `python3.14 -m scripts.pre
 
 ## Data and model status · 22 December 2026
 
-**733 training examples · 778 documented links · 161 activities · 340 connected groups.** The two verified expansion batches added 78 and 43 examples. The [data checkpoint](docs/DATA_017_HANDOFF.md) records the inputs and replay steps. Across all batches, 56 questions remain reserved and unscored.
+**Live model · 733 training examples · 778 documented links · 161 activities · 340 connected groups.** The two verified expansion batches added 78 and 43 examples. The [data checkpoint](docs/DATA_017_HANDOFF.md) records the inputs and replay steps. Through 017B, 56 questions were reserved.
 
 [018A](experiments/018a_baseline/README.md) compared both training banks on the same 733 questions with connected projects held out. The expanded model found a documented use in its first five suggestions for 301 questions (41.1%), up from 284 (38.7%). The gain came from broader activity coverage and remains uncertain.
 
 [018B](experiments/018b_properties/README.md) added material family, lifecycle stage, form and composition. The simple linear adjustment and the neural network both reached **313/733 (42.7%)**. Neither reached the 338-hit target. The project reference remains 006.
 
-## Research and software through 019
+**[020 research bank](experiments/020_intake/README.md) · 769 examples · 814 links · 164 activities · 375 connected groups.** The new data has passed screening and awaits a consolidated model comparison. All 66 reserved questions remain unscored.
+
+## Research and software through 020
 
 | Result | What we learned |
 |---|---|
@@ -27,8 +29,9 @@ On the prepared Mac, open **Circular.command** or run `python3.14 -m scripts.pre
 | [018A · Matched text baseline](experiments/018a_baseline/README.md) | The expanded bank supplied 18 hits for previously unavailable answers and lost one net hit elsewhere. |
 | [018B · Material properties](experiments/018b_properties/README.md) | The neural adjustment gained 27 top-five hits and lost 15 against text. It tied the linear adjustment. |
 | [019 · Local predictor](experiments/019_predictor/README.md) | Saved the 018A text ensemble for reuse. All 180 historical shortlists replayed exactly. The first screen separates weaker suggestions. |
+| [020 · Model audit and public intake](experiments/020_intake/README.md) | Compared seven methods on the same 733 questions. Screened 56 new observations and admitted 36 to a separate research bank. |
 
-[Full experiment timeline](docs/ROADMAP.md) · [Latest results](experiments/018b_properties/results.json) · [Separate workshop exercise](experiments/011_material_fit/README.md)
+[Full experiment timeline](docs/ROADMAP.md) · [Latest results](experiments/020_intake/README.md) · [Separate workshop exercise](experiments/011_material_fit/README.md)
 
 The historical and grouped tests ask different questions. Their percentages are not directly comparable. Both informed development.
 
