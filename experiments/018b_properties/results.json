@@ -1,0 +1,486 @@
+{
+  "development": {
+    "text": {
+      "n": 180,
+      "hits_at_1": 49,
+      "hits_at_5": 104,
+      "hit_at_5": 0.5777777777777777,
+      "mrr_at_5": 0.37444444444444447,
+      "top_ten": 130,
+      "absent": 20,
+      "seeds": [
+        104,
+        101,
+        107,
+        102,
+        107
+      ]
+    },
+    "family_stage": {
+      "n": 180,
+      "hits_at_1": 48,
+      "hits_at_5": 105,
+      "hit_at_5": 0.5833333333333334,
+      "mrr_at_5": 0.37592592592592594,
+      "top_ten": 132,
+      "absent": 20,
+      "seeds": [
+        105,
+        105,
+        105,
+        105,
+        105
+      ],
+      "paired": {
+        "wins": 4,
+        "losses": 3,
+        "delta_hit_at_5": 0.005555555555555556,
+        "interval_95": [
+          -0.022727272727272728,
+          0.034482758620689655
+        ],
+        "same_first": 162,
+        "mean_shared_at_5": 4.6
+      },
+      "top_ten_gains": 2,
+      "top_ten_losses": 0
+    },
+    "four_linear": {
+      "n": 180,
+      "hits_at_1": 47,
+      "hits_at_5": 104,
+      "hit_at_5": 0.5777777777777777,
+      "mrr_at_5": 0.3718518518518519,
+      "top_ten": 132,
+      "absent": 20,
+      "seeds": [
+        104,
+        104,
+        104,
+        104,
+        104
+      ],
+      "paired": {
+        "wins": 3,
+        "losses": 3,
+        "delta_hit_at_5": 0.0,
+        "interval_95": [
+          -0.027624309392265192,
+          0.027624309392265192
+        ],
+        "same_first": 159,
+        "mean_shared_at_5": 4.527777777777778
+      },
+      "top_ten_gains": 3,
+      "top_ten_losses": 1
+    },
+    "four_neural": {
+      "n": 180,
+      "hits_at_1": 42,
+      "hits_at_5": 103,
+      "hit_at_5": 0.5722222222222222,
+      "mrr_at_5": 0.3547222222222222,
+      "top_ten": 132,
+      "absent": 20,
+      "seeds": [
+        103,
+        103,
+        103,
+        103,
+        103
+      ],
+      "paired": {
+        "wins": 7,
+        "losses": 8,
+        "delta_hit_at_5": -0.005555555555555556,
+        "interval_95": [
+          -0.04762537993920972,
+          0.03571428571428571
+        ],
+        "same_first": 142,
+        "mean_shared_at_5": 4.155555555555556
+      },
+      "top_ten_gains": 3,
+      "top_ten_losses": 1
+    },
+    "availability": {
+      "n": 180,
+      "hits_at_1": 48,
+      "hits_at_5": 104,
+      "hit_at_5": 0.5777777777777777,
+      "mrr_at_5": 0.3712962962962963,
+      "top_ten": 130,
+      "absent": 20,
+      "seeds": [
+        103,
+        102,
+        104,
+        104,
+        104
+      ],
+      "paired": {
+        "wins": 2,
+        "losses": 2,
+        "delta_hit_at_5": 0.0,
+        "interval_95": [
+          -0.022598870056497175,
+          0.022598870056497175
+        ],
+        "same_first": 173,
+        "mean_shared_at_5": 4.738888888888889
+      },
+      "top_ten_gains": 2,
+      "top_ten_losses": 2
+    },
+    "shuffled": {
+      "n": 180,
+      "hits_at_1": 50,
+      "hits_at_5": 101,
+      "hit_at_5": 0.5611111111111111,
+      "mrr_at_5": 0.37212962962962964,
+      "top_ten": 128,
+      "absent": 20,
+      "seeds": [
+        100,
+        100,
+        103,
+        101,
+        101
+      ],
+      "paired": {
+        "wins": 2,
+        "losses": 5,
+        "delta_hit_at_5": -0.016666666666666666,
+        "interval_95": [
+          -0.047058823529411764,
+          0.011299435028248588
+        ],
+        "same_first": 164,
+        "mean_shared_at_5": 4.5777777777777775
+      },
+      "top_ten_gains": 0,
+      "top_ten_losses": 2
+    },
+    "reviewed": {
+      "n": 180,
+      "hits_at_1": 40,
+      "hits_at_5": 103,
+      "hit_at_5": 0.5722222222222222,
+      "mrr_at_5": 0.3499074074074074,
+      "top_ten": 131,
+      "absent": 20,
+      "seeds": [
+        103,
+        103,
+        104,
+        103,
+        103
+      ],
+      "paired": {
+        "wins": 7,
+        "losses": 8,
+        "delta_hit_at_5": -0.005555555555555556,
+        "interval_95": [
+          -0.04736842105263158,
+          0.0368469785575048
+        ],
+        "same_first": 141,
+        "mean_shared_at_5": 4.15
+      },
+      "top_ten_gains": 3,
+      "top_ten_losses": 2
+    },
+    "steps": {
+      "four_linear_vs_family_stage": {
+        "wins": 1,
+        "losses": 2,
+        "delta_hit_at_5": -0.005555555555555556,
+        "interval_95": [
+          -0.02702702702702703,
+          0.011560693641618497
+        ],
+        "same_first": 169,
+        "mean_shared_at_5": 4.816666666666666
+      },
+      "four_neural_vs_four_linear": {
+        "wins": 5,
+        "losses": 6,
+        "delta_hit_at_5": -0.005555555555555556,
+        "interval_95": [
+          -0.042328042328042326,
+          0.029239766081871343
+        ],
+        "same_first": 153,
+        "mean_shared_at_5": 4.483333333333333
+      },
+      "reviewed_vs_four_neural": {
+        "wins": 1,
+        "losses": 1,
+        "delta_hit_at_5": 0.0,
+        "interval_95": [
+          -0.016483516483516484,
+          0.01639344262295082
+        ],
+        "same_first": 173,
+        "mean_shared_at_5": 4.95
+      }
+    }
+  },
+  "grouped_cv": {
+    "text": {
+      "n": 733,
+      "hits_at_1": 123,
+      "hits_at_5": 301,
+      "hit_at_5": 0.4106412005457026,
+      "mrr_at_5": 0.2579354251932697,
+      "top_ten": 406,
+      "absent": 82,
+      "seeds": [
+        302,
+        301,
+        299,
+        298,
+        302
+      ]
+    },
+    "family_stage": {
+      "n": 733,
+      "hits_at_1": 129,
+      "hits_at_5": 310,
+      "hit_at_5": 0.4229195088676671,
+      "mrr_at_5": 0.2673715325147794,
+      "top_ten": 410,
+      "absent": 82,
+      "seeds": [
+        310,
+        310,
+        310,
+        310,
+        310
+      ],
+      "paired": {
+        "wins": 19,
+        "losses": 10,
+        "delta_hit_at_5": 0.01227830832196453,
+        "interval_95": [
+          -0.0015082956259426848,
+          0.02621231979030144
+        ],
+        "same_first": 647,
+        "mean_shared_at_5": 4.541609822646658
+      },
+      "top_ten_gains": 13,
+      "top_ten_losses": 9
+    },
+    "four_linear": {
+      "n": 733,
+      "hits_at_1": 126,
+      "hits_at_5": 313,
+      "hit_at_5": 0.42701227830832195,
+      "mrr_at_5": 0.2670532060027285,
+      "top_ten": 412,
+      "absent": 82,
+      "seeds": [
+        313,
+        313,
+        313,
+        313,
+        313
+      ],
+      "paired": {
+        "wins": 19,
+        "losses": 7,
+        "delta_hit_at_5": 0.01637107776261937,
+        "interval_95": [
+          0.0038608797927564,
+          0.029585798816568046
+        ],
+        "same_first": 633,
+        "mean_shared_at_5": 4.478854024556616
+      },
+      "top_ten_gains": 16,
+      "top_ten_losses": 10
+    },
+    "four_neural": {
+      "n": 733,
+      "hits_at_1": 126,
+      "hits_at_5": 313,
+      "hit_at_5": 0.42701227830832195,
+      "mrr_at_5": 0.26650750341064117,
+      "top_ten": 418,
+      "absent": 82,
+      "seeds": [
+        314,
+        312,
+        312,
+        311,
+        312
+      ],
+      "paired": {
+        "wins": 27,
+        "losses": 15,
+        "delta_hit_at_5": 0.01637107776261937,
+        "interval_95": [
+          -0.004273656680932002,
+          0.03483150144322499
+        ],
+        "same_first": 572,
+        "mean_shared_at_5": 4.120054570259208
+      },
+      "top_ten_gains": 27,
+      "top_ten_losses": 15
+    },
+    "availability": {
+      "n": 733,
+      "hits_at_1": 120,
+      "hits_at_5": 306,
+      "hit_at_5": 0.417462482946794,
+      "mrr_at_5": 0.25632105502501135,
+      "top_ten": 402,
+      "absent": 82,
+      "seeds": [
+        306,
+        306,
+        306,
+        306,
+        305
+      ],
+      "paired": {
+        "wins": 11,
+        "losses": 6,
+        "delta_hit_at_5": 0.0068212824010914054,
+        "interval_95": [
+          -0.005555555555555556,
+          0.01969108490382962
+        ],
+        "same_first": 657,
+        "mean_shared_at_5": 4.683492496589359
+      },
+      "top_ten_gains": 8,
+      "top_ten_losses": 12
+    },
+    "shuffled": {
+      "n": 733,
+      "hits_at_1": 124,
+      "hits_at_5": 304,
+      "hit_at_5": 0.4147339699863574,
+      "mrr_at_5": 0.2566621191450659,
+      "top_ten": 404,
+      "absent": 82,
+      "seeds": [
+        306,
+        305,
+        302,
+        304,
+        303
+      ],
+      "paired": {
+        "wins": 12,
+        "losses": 9,
+        "delta_hit_at_5": 0.004092769440654843,
+        "interval_95": [
+          -0.008759169765126116,
+          0.01643208566467297
+        ],
+        "same_first": 639,
+        "mean_shared_at_5": 4.607094133697135
+      },
+      "top_ten_gains": 6,
+      "top_ten_losses": 8
+    },
+    "reviewed": {
+      "n": 733,
+      "hits_at_1": 124,
+      "hits_at_5": 313,
+      "hit_at_5": 0.42701227830832195,
+      "mrr_at_5": 0.2649840836743974,
+      "top_ten": 414,
+      "absent": 82,
+      "seeds": [
+        314,
+        313,
+        313,
+        312,
+        313
+      ],
+      "paired": {
+        "wins": 25,
+        "losses": 13,
+        "delta_hit_at_5": 0.01637107776261937,
+        "interval_95": [
+          -0.0016600518296304957,
+          0.03337788353873779
+        ],
+        "same_first": 566,
+        "mean_shared_at_5": 4.125511596180082
+      },
+      "top_ten_gains": 24,
+      "top_ten_losses": 16
+    },
+    "steps": {
+      "four_linear_vs_family_stage": {
+        "wins": 6,
+        "losses": 3,
+        "delta_hit_at_5": 0.004092769440654843,
+        "interval_95": [
+          -0.005089220596100549,
+          0.013157894736842105
+        ],
+        "same_first": 703,
+        "mean_shared_at_5": 4.848567530695771
+      },
+      "four_neural_vs_four_linear": {
+        "wins": 10,
+        "losses": 10,
+        "delta_hit_at_5": 0.0,
+        "interval_95": [
+          -0.014577549473749332,
+          0.013004324474425654
+        ],
+        "same_first": 660,
+        "mean_shared_at_5": 4.512960436562073
+      },
+      "reviewed_vs_four_neural": {
+        "wins": 2,
+        "losses": 2,
+        "delta_hit_at_5": 0.0,
+        "interval_95": [
+          -0.005532503457814661,
+          0.00546448087431694
+        ],
+        "same_first": 718,
+        "mean_shared_at_5": 4.935879945429741
+      }
+    }
+  },
+  "plan": "f77156fb678e863e8e19879dd751fcb01b9a4712722842150ac262b2495f8a13",
+  "text_cache": "9d131104f2ebc72959987fa301ee64454443b45890e4e1b6153c32c9e5bc673a",
+  "training": [
+    {
+      "outer_fold": null,
+      "eligible": 651
+    },
+    {
+      "outer_fold": 0,
+      "eligible": 524
+    },
+    {
+      "outer_fold": 1,
+      "eligible": 486
+    },
+    {
+      "outer_fold": 2,
+      "eligible": 432
+    },
+    {
+      "outer_fold": 3,
+      "eligible": 511
+    },
+    {
+      "outer_fold": 4,
+      "eligible": 503
+    }
+  ],
+  "changed_profiles": 18,
+  "predictions_sha256": "cd643fef7f4de2e86ffe8dc613fc95d007278a595cde6296ead23fd8f54738c3"
+}

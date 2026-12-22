@@ -6,9 +6,11 @@ Circular ranks potential industrial uses for surplus materials using documented 
 
 **733 training examples · 778 documented links · 161 activities · 340 connected groups.** The two verified expansion batches added 78 and 43 examples. The [data checkpoint](docs/DATA_017_HANDOFF.md) records the inputs and replay steps. Across all batches, 56 questions remain reserved and unscored.
 
-[018A](experiments/018a_baseline/README.md) compared both training banks on the same 733 questions with connected projects held out. The expanded model found a documented use in its first five suggestions for 301 questions (41.1%), up from 284 (38.7%). The gain came from broader activity coverage and remains uncertain. The project reference remains 006.
+[018A](experiments/018a_baseline/README.md) compared both training banks on the same 733 questions with connected projects held out. The expanded model found a documented use in its first five suggestions for 301 questions (41.1%), up from 284 (38.7%). The gain came from broader activity coverage and remains uncertain.
 
-## Research results through 018A
+[018B](experiments/018b_properties/README.md) added material family, lifecycle stage, form and composition. The simple linear adjustment and the neural network both reached **313/733 (42.7%)**. Neither reached the 338-hit target. The project reference remains 006.
+
+## Research results through 018B
 
 | Result | What we learned |
 |---|---|
@@ -19,8 +21,9 @@ Circular ranks potential industrial uses for surplus materials using documented 
 | [016C · Collection](experiments/016c_collection/README.md) | Re-screened the 009A archive against 1,742 records and built a manufacturer review queue. |
 | [017A](experiments/017a_growth/README.md) and [017B](experiments/017b_growth/README.md) · Expansion | Replayed 733 questions in 340 groups after source review. The last encoder comparison used 612. |
 | [018A · Matched text baseline](experiments/018a_baseline/README.md) | The expanded bank supplied 18 hits for previously unavailable answers and lost one net hit elsewhere. |
+| [018B · Material properties](experiments/018b_properties/README.md) | The neural adjustment gained 27 top-five hits and lost 15 against text. It tied the linear adjustment. |
 
-[Full experiment timeline](docs/ROADMAP.md) · [Latest results](experiments/018a_baseline/results.json) · [Separate workshop exercise](experiments/011_material_fit/README.md)
+[Full experiment timeline](docs/ROADMAP.md) · [Latest results](experiments/018b_properties/results.json) · [Separate workshop exercise](experiments/011_material_fit/README.md)
 
 The historical and grouped tests ask different questions. Their percentages are not directly comparable. Both informed development.
 
