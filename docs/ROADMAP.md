@@ -34,7 +34,9 @@
 | [017B](../experiments/017b_growth/README.md) | Grow towards 2,000 with more independent projects | 43 additions, 733 total |
 | [018A](../experiments/018a_baseline/README.md) | Compare 612 and 733 examples on identical held-out groups and audit property coverage | Complete |
 | [018B](../experiments/018b_properties/README.md) | Test material family and lifecycle stage, then the added value of physical form and composition | Complete |
-| 018C | Audit near misses by material family and independent support, then check sensitivity to missing fields | Proposed |
+| 018C | Audit near misses by material family and independent support, then check sensitivity to missing fields | Deferred |
+| [019](../experiments/019_predictor/README.md) | Run local predictions without refitting and show evidence for multiple possible uses | Working local preview |
+| 020 | Screen a dated lot against a recurring recipient requirement and record the decision | Proposed |
 
 ## How the studies connect
 
@@ -44,7 +46,9 @@ The 180 historical questions measure progress on a familiar development set. The
 
 ## Next decision
 
-Both 018B adjustments reached 313/733, below the 338-hit target. Keep 006 as the reference. Before any more tuning, examine the 105 questions where the neural adjustment placed the first recorded use sixth to tenth. Look for missing material details and distinguish them from wording differences. Use the [017 checkpoint](DATA_017_HANDOFF.md) and [018A folds](../experiments/018a_baseline/folds.json). Keep answer-based diagnostics out of training and leave the 56 reserved questions sealed.
+Keep 006 as the reference. The 018B neural adjustment tied the simpler approach and missed its target. Use the cached 018A text model to explore possible activities. Defer the 105-case near-miss audit and broad collection until a concrete failure justifies them. Keep all 56 reserved questions sealed.
+
+For the next decision, obtain a recurring requirement and two dated supply examples. Use the [011 checker](../experiments/011_material_fit/README.md) where applicable. Record accepted, rejected and unresolved options separately, with evidence and time spent. Prioritise missing specifications or missing suppliers when they limit the shortlist. Reopen training if independently confirmed, feasible options repeatedly rank poorly despite adequate input information.
 
 ## Local pilot
 
