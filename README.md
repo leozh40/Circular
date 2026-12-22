@@ -2,6 +2,10 @@
 
 Circular ranks potential industrial uses for surplus materials using documented examples of reuse. A top-five hit means that at least one recorded use appeared among the first five suggestions. A match still needs a buyer and a material suitability check.
 
+## Try Circular locally
+
+On the prepared Mac, open **Circular.command** or run `python3.14 -m scripts.predict019` in the repository. Enter a material such as **spent coffee grounds** to see potential uses and supporting examples. Type `+` to inspect weaker suggestions. [Setup and limitations](experiments/019_predictor/README.md) cover the required local data and weights.
+
 ## Data and model status · 22 December 2026
 
 **733 training examples · 778 documented links · 161 activities · 340 connected groups.** The two verified expansion batches added 78 and 43 examples. The [data checkpoint](docs/DATA_017_HANDOFF.md) records the inputs and replay steps. Across all batches, 56 questions remain reserved and unscored.
@@ -10,7 +14,7 @@ Circular ranks potential industrial uses for surplus materials using documented 
 
 [018B](experiments/018b_properties/README.md) added material family, lifecycle stage, form and composition. The simple linear adjustment and the neural network both reached **313/733 (42.7%)**. Neither reached the 338-hit target. The project reference remains 006.
 
-## Research results through 018B
+## Research and software through 019
 
 | Result | What we learned |
 |---|---|
@@ -22,6 +26,7 @@ Circular ranks potential industrial uses for surplus materials using documented 
 | [017A](experiments/017a_growth/README.md) and [017B](experiments/017b_growth/README.md) · Expansion | Replayed 733 questions in 340 groups after source review. The last encoder comparison used 612. |
 | [018A · Matched text baseline](experiments/018a_baseline/README.md) | The expanded bank supplied 18 hits for previously unavailable answers and lost one net hit elsewhere. |
 | [018B · Material properties](experiments/018b_properties/README.md) | The neural adjustment gained 27 top-five hits and lost 15 against text. It tied the linear adjustment. |
+| [019 · Local predictor](experiments/019_predictor/README.md) | Saved the 018A text ensemble for reuse. All 180 historical shortlists replayed exactly. The first screen separates weaker suggestions. |
 
 [Full experiment timeline](docs/ROADMAP.md) · [Latest results](experiments/018b_properties/results.json) · [Separate workshop exercise](experiments/011_material_fit/README.md)
 
