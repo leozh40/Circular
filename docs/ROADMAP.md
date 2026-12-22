@@ -33,17 +33,18 @@
 | [017A](../experiments/017a_growth/README.md) | Grow towards 1,000 questions | 78 additions, 690 total |
 | [017B](../experiments/017b_growth/README.md) | Grow towards 2,000 with more independent projects | 43 additions, 733 total |
 | [018A](../experiments/018a_baseline/README.md) | Compare 612 and 733 examples on identical held-out groups and audit property coverage | Complete |
-| 018B | Test material family and lifecycle stage, then the added value of physical form and composition | Proposed |
+| [018B](../experiments/018b_properties/README.md) | Test material family and lifecycle stage, then the added value of physical form and composition | Complete |
+| 018C | Audit near misses by material family and independent support, then check sensitivity to missing fields | Proposed |
 
 ## How the studies connect
 
 The [009A preview](https://github.com/leozh40/Circular/pull/16) supplied the 83 source observations re-screened in 016C. Its 58 provisional examples must never be added separately. The 44 screened questions from that archive are already part of the 78 additions in 017A.
 
-The 180 historical questions measure progress on a familiar development set. The grouped evaluation in 013–015 holds out connected projects across five folds. A group can include several linked projects. The 28 questions reserved in 009D, 18 in 017A and 10 in 017B remain unscored. Neither development score establishes expected performance with new customers.
+The 180 historical questions measure progress on a familiar development set. The grouped evaluation in 013–015 and 018 holds out connected projects across five folds. A group can include several linked projects. The 28 questions reserved in 009D, 18 in 017A and 10 in 017B remain unscored. Neither development score establishes expected performance with new customers.
 
 ## Next decision
 
-Use the [017 data checkpoint](DATA_017_HANDOFF.md) and [018A folds](../experiments/018a_baseline/folds.json). Compare structured features with the 301/733 text baseline on the same questions. Separate properties recovered from existing descriptions from new supplier evidence. Keep label-dependent coverage checks outside the model. Collect more independent treatment and contamination evidence. Keep 006 as the reference.
+Both 018B adjustments reached 313/733, below the 338-hit target. Keep 006 as the reference. Before any more tuning, examine the 105 questions where the neural adjustment placed the first recorded use sixth to tenth. Look for missing material details and distinguish them from wording differences. Use the [017 checkpoint](DATA_017_HANDOFF.md) and [018A folds](../experiments/018a_baseline/folds.json). Keep answer-based diagnostics out of training and leave the 56 reserved questions sealed.
 
 ## Local pilot
 
