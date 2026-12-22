@@ -1,0 +1,195 @@
+{
+  "inputs": {
+    "america.csv": "0d7d027c0971467b70c6c2d701f583af670326da9a63aae5b76b2d48d9c157f7",
+    "asia.csv": "4d4ba8d95a25a61afcd6491963b0adccafd26e9af62fc19270dc17efc6c4e8fc",
+    "europe.csv": "f09409e4af4b376e106e29a82189175a093f928361861cd5f5f495c2ce186b69",
+    "ownership.csv": "b983450236de19bc1f3bead0559021bb20a49ed130080c963fb8964fe1d59282",
+    "ownership03.csv": "3afe163a20f5bd2fab2830e6b0bfcd62a7c16a82894a29c73b0850da53c54330",
+    "results.json": "c707a24b33186c1b13e2125ce69008c08b60ad7dac882f81a98edd824e6c6906"
+  },
+  "history": 1949,
+  "raw": 56,
+  "repeated_ids": 0,
+  "documents": 56,
+  "dispositions": {
+    "accepted": 36,
+    "overlap": 8,
+    "reserved": 10,
+    "review": 2
+  },
+  "train": {
+    "examples": 36,
+    "links": 36,
+    "activities": 26,
+    "singletons": 21,
+    "components": 35
+  },
+  "additional_reserve": 10,
+  "reserve_groups": 10,
+  "baseline": {
+    "examples": 733,
+    "links": 778,
+    "activities": 161,
+    "singletons": 52,
+    "components": 340
+  },
+  "combined": {
+    "examples": 769,
+    "links": 814,
+    "activities": 164,
+    "singletons": 47,
+    "components": 375
+  },
+  "projects": 450,
+  "new_activities": [
+    "bitumen manufacturing",
+    "ferrite manufacturing",
+    "panel manufacturing"
+  ],
+  "reinforced": [
+    "acoustic panel manufacturing",
+    "biomethane production",
+    "custom pvc products manufacturing",
+    "furniture refurbishment",
+    "glass fibre recovery",
+    "glass recycling",
+    "irrigation hose manufacturing",
+    "paint recycling"
+  ],
+  "one_project": 54,
+  "profile": {
+    "examples": 769,
+    "distinct_materials": 668,
+    "any_property": 740,
+    "known": {
+      "family": 666,
+      "composition": 133,
+      "form": 177,
+      "stage": 339,
+      "treatment": 13,
+      "condition": 21,
+      "contamination": 3,
+      "prior_use": 55
+    },
+    "unknown": {
+      "family": 103,
+      "composition": 636,
+      "form": 592,
+      "stage": 430,
+      "treatment": 756,
+      "condition": 748,
+      "contamination": 766,
+      "prior_use": 714
+    },
+    "additional_examples": 21,
+    "additional_values": 23,
+    "flagged": 0,
+    "features_sha256": "e12b692a8f5124c810e99fe5a5fe13edae483b9bfb46b92f7aa753fd1af7713d",
+    "provenance_sha256": "0d6f5ab39d54894e9095a9d517ee2cb2dfde616906f9d0bc3b75bb4e3d6ac468"
+  },
+  "local_sha256": {
+    "train": "318582dd3c24e1bfbdab3c07ba38ce9b67f9100ade091df8dab1be7ca828ee54",
+    "ledger": "12cb85dc9cd933b9165aaa2d14659891ff9c0c4cfd781bf71d241d30157389f1",
+    "additions": "93ab9a16cd9b6d8333d47f74da6f5f7ff57ab16c04badab04471424943dfe009",
+    "new_reserve": "fd0b74a7f2b6f70aee39847c0d17bae03f0487c908556ef178db94daa115c3e2"
+  },
+  "connected_support": {
+    "changes": {
+      "acoustic panel manufacturing": [
+        1,
+        2
+      ],
+      "aggregate recycling": [
+        2,
+        3
+      ],
+      "aluminium billet manufacturing": [
+        3,
+        4
+      ],
+      "animal feed": [
+        8,
+        11
+      ],
+      "asphalt plant": [
+        5,
+        6
+      ],
+      "beverage manufacturing": [
+        4,
+        5
+      ],
+      "biomethane production": [
+        1,
+        2
+      ],
+      "coating and finishing": [
+        2,
+        3
+      ],
+      "construction": [
+        8,
+        9
+      ],
+      "custom pvc products manufacturing": [
+        1,
+        2
+      ],
+      "flooring product manufacturing": [
+        8,
+        9
+      ],
+      "food manufacturing": [
+        7,
+        10
+      ],
+      "furniture refurbishment": [
+        1,
+        3
+      ],
+      "glass fibre recovery": [
+        1,
+        2
+      ],
+      "glass recycling": [
+        1,
+        5
+      ],
+      "insulation manufacturing": [
+        5,
+        6
+      ],
+      "irrigation hose manufacturing": [
+        1,
+        2
+      ],
+      "oil refinery": [
+        2,
+        3
+      ],
+      "paint recycling": [
+        1,
+        4
+      ],
+      "pallet refurbishment": [
+        2,
+        3
+      ],
+      "playground equipment manufacturing": [
+        2,
+        3
+      ],
+      "rubber product manufacturing": [
+        2,
+        3
+      ],
+      "sulfuric acid production": [
+        2,
+        3
+      ]
+    },
+    "one_or_two_before": 92,
+    "one_or_two_after_original": 82,
+    "one_or_two_after_all": 85
+  }
+}

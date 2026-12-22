@@ -36,17 +36,18 @@
 | [018B](../experiments/018b_properties/README.md) | Test material family and lifecycle stage, then the added value of physical form and composition | Complete |
 | 018C | Audit near misses by material family and independent support, then check sensitivity to missing fields | Deferred |
 | [019](../experiments/019_predictor/README.md) | Run local predictions without refitting and show evidence for multiple possible uses | Working local preview |
-| 020 | Screen a dated lot against a recurring recipient requirement and record the decision | Proposed |
+| [020](../experiments/020_intake/README.md) | Compare seven methods and screen public cases for underrepresented activities | Complete |
+| 020B | Screen a dated lot against a recurring recipient requirement and record the decision | Proposed |
 
 ## How the studies connect
 
 The [009A preview](https://github.com/leozh40/Circular/pull/16) supplied the 83 source observations re-screened in 016C. Its 58 provisional examples must never be added separately. The 44 screened questions from that archive are already part of the 78 additions in 017A.
 
-The 180 historical questions measure progress on a familiar development set. The grouped evaluation in 013–015 and 018 holds out connected projects across five folds. A group can include several linked projects. The 28 questions reserved in 009D, 18 in 017A and 10 in 017B remain unscored. Neither development score establishes expected performance with new customers.
+The 180 historical questions measure progress on a familiar development set. The grouped evaluation in 013–015 and 018 holds out connected projects across five folds. A group can include several linked projects. The 28 questions reserved in 009D, 18 in 017A, 10 in 017B and 10 in 020 remain unscored. Neither development score establishes expected performance with new customers.
 
 ## Next decision
 
-Keep 006 as the reference. The 018B neural adjustment tied the simpler approach and missed its target. Use the cached 018A text model to explore possible activities. Defer the 105-case near-miss audit and broad collection until a concrete failure justifies them. Keep all 56 reserved questions sealed.
+Keep 006 as the reference. The 018B neural adjustment tied the simpler approach and missed its target. Use the cached 018A text model to explore possible activities. Continue collecting independent public cases for sparse activities. Defer the 105-case audit and compare accumulated additions in one matched evaluation before updating the app. Keep all 66 reserved questions sealed.
 
 For the next decision, obtain a recurring requirement and two dated supply examples. Use the [011 checker](../experiments/011_material_fit/README.md) where applicable. Record accepted, rejected and unresolved options separately, with evidence and time spent. Prioritise missing specifications or missing suppliers when they limit the shortlist. Reopen training if independently confirmed, feasible options repeatedly rank poorly despite adequate input information.
 
